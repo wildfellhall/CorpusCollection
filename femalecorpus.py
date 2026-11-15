@@ -1,6 +1,6 @@
 """
 
-Currently reaching towards new checkpoint length of 1000. 
+Currently reaching towards new checkpoint length of 1000.
 
 Will eventually transfer names, genre information, page count, pseudonyms, and other relevant pieces of information into a CSV file to look at the statistics and spread of the dataset as it stands now.
 
