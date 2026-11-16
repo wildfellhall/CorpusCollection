@@ -748,5 +748,4 @@ sources = [
     "https://www.gutenberg.org/files/75274/75274-0.txt", #A crown of shame, volume 1 (of 3) by Florence Marryat
     "https://www.gutenberg.org/files/75275/75275-0.txt", #A crown of shame, volume 2 (of 3) by Florence Marryat
     "https://www.gutenberg.org/files/75276/75276-0.txt", #A crown of shame, volume 3 (of 3) by Florence Marryat
-
 ]
