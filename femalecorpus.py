@@ -798,4 +798,12 @@ sources = [
     "https://www.gutenberg.org/files/22916/22916-0.txt", #Left at home : or, The heart's resting place by Mary L. Code
     "https://www.gutenberg.org/files/75403/75403-0.txt", #Aunt Anne, Vol. 1 (of 2) by Mrs. W. K. Clifford
     "https://www.gutenberg.org/files/75404/75404-0.txt", #Aunt Anne, Vol. 2 (of 2) by Mrs. W. K. Clifford
+    "https://www.gutenberg.org/files/42408/42408-0.txt", #Growing Up: A Story of the Girlhood of Judith Mackenzie by Mrs. Nathaniel Conklin
+    "https://www.gutenberg.org/files/10322/10322-0.txt", #Miss Prudence: A Story of Two Girls' Lives. by Mrs. Nathaniel Conklin
+    "https://www.gutenberg.org/files/37003/37003-0.txt", #Tessa Wadsworth's Discipline: A Story of the Development of a Young Girl's Life
+    "https://www.gutenberg.org/files/1927/1927-0.txt",   #Elinor Wyllys; Or, The Young Folk of Longbridge: A Tale. Volume 1 by Cooper
+    "https://www.gutenberg.org/files/1928/1928-0.txt",   #Elinor Wyllys; Or, The Young Folk of Longbridge: A Tale. Volume 2 by Cooper
+    "https://www.gutenberg.org/files/62824/62824-0.txt", #When the Sea Gives Up Its Dead: A Thrilling Detective Story by Mrs. George Corbett
+    "https://www.gutenberg.org/files/56876/56876-0.txt", #New Amazonia: A Foretaste of the Future by Mrs. George Corbett
+    "https://www.gutenberg.org/files/58082/58082-0.txt", #The Adventures of an Ugly Girl by Mrs. George Corbett
 ]
