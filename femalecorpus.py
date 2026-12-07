@@ -748,4 +748,29 @@ sources = [
     "https://www.gutenberg.org/files/75274/75274-0.txt", #A crown of shame, volume 1 (of 3) by Florence Marryat
     "https://www.gutenberg.org/files/75275/75275-0.txt", #A crown of shame, volume 2 (of 3) by Florence Marryat
     "https://www.gutenberg.org/files/75276/75276-0.txt", #A crown of shame, volume 3 (of 3) by Florence Marryat
+    "https://www.gutenberg.org/files/73972/73972-0.txt", #A bankrupt heart, Vol. 1 (of 3) by Florence Marryat
+    "https://www.gutenberg.org/files/73973/73973-0.txt", #A bankrupt heart, Vol. 2 (of 3) by Florence Marryat
+    "https://www.gutenberg.org/files/73974/73974-0.txt", #A bankrupt heart, Vol. 3 (of 3) by Florence Marryat
+    "https://www.gutenberg.org/files/78292/78292-0.txt", #A broken blossom vol. 1 of 3 by Florence Marryat
+    "https://www.gutenberg.org/files/76780/76780-0.txt", #A broken blossom, vol. 2 of 3 by Florence Marryat
+    "https://www.gutenberg.org/files/76781/76781-0.txt", #A broken blossom, vol. 3 of 3 by Florence Marryat
+    "https://www.gutenberg.org/files/78596/78596-0.txt", #A fatal silence, vol. 2 (of 3) by Florence Marryat
+    "https://www.gutenberg.org/files/78598/78598-0.txt", #A fatal silence, vol. 3 (of 3) by Florence Marryat
+    "https://www.gutenberg.org/files/25656/25656-0.txt", #The Mystery of a Turkish Bath by Rita
+    "https://www.gutenberg.org/files/71164/71164-0.txt", #Two bad blue eyes by Rita
+    "https://www.gutenberg.org/files/76994/76994-0.txt", #Neesby Court : or, Our pretty cousin by Ethel S. Cann
+    "https://www.gutenberg.org/files/40083/40083-0.txt", #Mollie's Prince: A Novel by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/16080/16080-0.txt", #Uncle Max by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/28717/28717-0.txt", #Wee Wifie by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/28463/28463-0.txt", #Not Like Other Girls by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/22883/22883-0.txt", #Doctor Luttrell's First Patient by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/28651/28651-0.txt", #Our Bessie by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/35901/35901-0.txt", #Heriot's Choice: A Tale by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/6850/6850-0.txt",   #Esther : a book for girls by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/48228/48228-0.txt", #Averil by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/74805/74805-0.txt", #Queenie's whim, Volume 1 (of 3) : A novel by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/74806/74806-0.txt", #Queenie's whim, Volume 2 (of 3) : A novel by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/74807/74807-0.txt", #Queenie's whim, Volume 3 (of 3) : A novel by Rosa Nouchette Carey
+    "https://www.gutenberg.org/files/63361/63361-0.txt", #Cottage Folk by Alice Vansittart Strettel Carr
+    "https://www.gutenberg.org/files/63202/63202-0.txt", #Margaret Maliphant by Alice Vansittart Strettel Carr
 ]
