@@ -773,4 +773,29 @@ sources = [
     "https://www.gutenberg.org/files/74807/74807-0.txt", #Queenie's whim, Volume 3 (of 3) : A novel by Rosa Nouchette Carey
     "https://www.gutenberg.org/files/63361/63361-0.txt", #Cottage Folk by Alice Vansittart Strettel Carr
     "https://www.gutenberg.org/files/63202/63202-0.txt", #Margaret Maliphant by Alice Vansittart Strettel Carr
+    "https://www.gutenberg.org/files/63418/63418-0.txt", #Poor Blossom: The Story of a Horse by Edith Carrington
+    "https://www.gutenberg.org/files/43449/43449-0.txt", #Mrs. Severn: A Novel, Vol. 1 (of 3) by Mary Elizabeth Carter
+    "https://www.gutenberg.org/files/38525/38525-0.txt", #The Sylph, Volume I and II by Duchess of Devonshire Georgiana Spencer Cavendish
+    "https://www.gutenberg.org/files/15799/15799-0.txt", #Walter Harland : or, Memories of the past by Harriet S. Caswell
+    "https://www.gutenberg.org/files/6909/6909-0.txt",   #Old Caravan Days by Mary Hartwell Catherwood
+    "https://www.gutenberg.org/files/41273/41273-0.txt", #The Story of Tonty by Mary Hartwell Catherwood
+    "https://www.gutenberg.org/files/18631/18631-0.txt", #The Lady of Fort St. John by Mary Hartwell Catherwood
+    "https://www.gutenberg.org/files/50418/50418-0.txt", #The Romance of Dollard by Mary Hartwell Catherwood
+    "https://www.gutenberg.org/files/18423/18423-0.txt", #Old Kaskaskia by Mary Hartwell Catherwood
+    "https://www.gutenberg.org/files/76984/76984-0.txt", #Rocky Fork by Mary Hartwell Catherwood
+    "https://www.gutenberg.org/files/19020/19020-0.txt", #The Danvers Jewels, and Sir Charles Danvers by Mary Cholmondeley
+    "https://www.gutenberg.org/files/14885/14885-0.txt", #Red Pottage by Mary Cholmondeley
+    "https://www.gutenberg.org/files/40408/40408-0.txt", #A Devotee: An Episode in the Life of a Butterfly by Mary Cholmondeley
+    "https://www.gutenberg.org/files/37973/37973-0.txt", #Diana Tempest, Volume I by Mary Cholmondeley
+    "https://www.gutenberg.org/files/37974/37974-0.txt", #Diana Tempest, Volume II by Mary Cholmondeley
+    "https://www.gutenberg.org/files/37975/37975-0.txt", #Diana Tempest, Volume III by Mary Cholmondeley
+    "https://www.gutenberg.org/files/41329/41329-0.txt", #Mrs. Dorriman: A Novel. Volume 1 of 3 by Mrs. Henry Wayland Chetwynd
+    "https://www.gutenberg.org/files/41330/41330-0.txt", #Mrs. Dorriman: A Novel. Volume 2 of 3 by Mrs. Henry Wayland Chetwynd
+    "https://www.gutenberg.org/files/41331/41331-0.txt", #Mrs. Dorriman: A Novel. Volume 3 of 3 by Mrs. Henry Wayland Chetwynd
+    "https://www.gutenberg.org/files/8151/8151-0.txt",   #Miss Merivale's Mistake by Mrs. Henry Clarke
+    "https://www.gutenberg.org/files/38791/38791-0.txt", #The Bushranger's Secret by Mrs. Henry Clarke
+    "https://www.gutenberg.org/files/71769/71769-0.txt", #A tragedy of love and hate : or, a woman's vow by Bertha M. Clay
+    "https://www.gutenberg.org/files/22916/22916-0.txt", #Left at home : or, The heart's resting place by Mary L. Code
+    "https://www.gutenberg.org/files/75403/75403-0.txt", #Aunt Anne, Vol. 1 (of 2) by Mrs. W. K. Clifford
+    "https://www.gutenberg.org/files/75404/75404-0.txt", #Aunt Anne, Vol. 2 (of 2) by Mrs. W. K. Clifford
 ]
