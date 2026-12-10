@@ -823,4 +823,29 @@ sources = [
     "https://www.gutenberg.org/files/45925/45925-0.txt", #An American Girl in London by Sara Jeannette Duncan
     "https://www.gutenberg.org/files/15966/15966-0.txt", #A Voyage of Consolation by Sara Jeannette Duncan
     "https://www.gutenberg.org/files/4547/4547-0.txt",   #The Story of Sonny Sahib by Sara Jeannette Duncan
+    "https://www.gutenberg.org/files/18051/18051-0.txt", #Hilda: A Story of Calcutta by Sara Jeannette Duncan
+    "https://www.gutenberg.org/files/5102/5102-0.txt",   #The Path of a Star by Sara Jeannette Duncan
+    "https://www.gutenberg.org/files/53036/53036-0.txt", #His Honour, and a Lady by Sara Jeannette Duncan
+    "https://www.gutenberg.org/files/14490/14490-0.txt", #A Daughter of To-Day by Sara Jeannette Duncan
+    "https://www.gutenberg.org/files/20080/20080-0.txt", #Little Pollie : or, A bunch of violets by Gertrude P. Dyer
+    "https://www.gutenberg.org/files/48260/48260-0.txt", #Geoffrey the Lollard by Frances Eastwood
+    "https://www.gutenberg.org/files/12442/12442-0.txt", #In the Days of My Youth: A Novel by Amelia B. Edwards
+    "https://www.gutenberg.org/files/8383/8383-0.txt",   #Monsieur Maurice by Amelia B. Edwards
+    "https://www.gutenberg.org/files/37707/37707-0.txt", #A Night on the Borders of the Black Forest by Amelia B. Edwards
+    "https://www.gutenberg.org/files/67733/67733-0.txt", #A Girton Girl by Annie Edwards
+    "https://www.gutenberg.org/files/43077/43077-0.txt", #A Clerk of Oxford, and His Adventures in the Barons' War by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/70089/70089-0.txt", #Drifted ashore; or, a child without a name by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/42230/42230-0.txt", #Esther's Charge: A Story for Girls by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/15958/15958-0.txt", #French and English: A Story of the Struggle in America by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/54994/54994-0.txt", #Squib and His Friends by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/13227/13227-0.txt", #The Lord of Dynevor: A Tale of the Times of Edward the First by Everett-Green
+    "https://www.gutenberg.org/files/13404/13404-0.txt", #Tom Tufton's Travels by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/15670/15670-0.txt", #The Secret Chamber at Chad by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/68596/68596-0.txt", #Eustace Marchmont: A friend of the people by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/16654/16654-0.txt", #The Lost Treasure of Trevlyn: A Story of the Days of the Gunpowder Plot
+    "https://www.gutenberg.org/files/13183/13183-0.txt", #In the Days of Chivalry: A Tale of the Times of the Black Prince by Everett-Green
+    "https://www.gutenberg.org/files/54940/54940-0.txt", #Monica: A Novel, Volume 1 (of 3) by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/54941/54941-0.txt", #Monica: A Novel, Volume 2 (of 3) by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/54942/54942-0.txt", #Monica: A Novel, Volume 3 (of 3) by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/63182/63182-0.txt", #Pat the Lighthouse Boy by Evelyn Everett-Green
 ]
