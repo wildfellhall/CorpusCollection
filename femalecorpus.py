@@ -806,4 +806,21 @@ sources = [
     "https://www.gutenberg.org/files/62824/62824-0.txt", #When the Sea Gives Up Its Dead: A Thrilling Detective Story by Mrs. George Corbett
     "https://www.gutenberg.org/files/56876/56876-0.txt", #New Amazonia: A Foretaste of the Future by Mrs. George Corbett
     "https://www.gutenberg.org/files/58082/58082-0.txt", #The Adventures of an Ugly Girl by Mrs. George Corbett
+    "https://www.gutenberg.org/files/30498/30498-0.txt", #Two maiden aunts by Mary H. Debenham
+    "https://www.gutenberg.org/files/65018/65018-0.txt", #A Fool in Spots by Hallie Erminie Rives
+    "https://www.gutenberg.org/files/68207/68207-0.txt", #As the hart panteth by Hallie Erminie Rives
+    "https://www.gutenberg.org/files/68586/68586-0.txt", #Smoking flax by Hallie Erminie Rives
+    "https://www.gutenberg.org/files/54093/54093-0.txt", #A Valiant Ignorance; vol. 1 of 3 by Mary Angela Dickens
+    "https://www.gutenberg.org/files/54094/54094-0.txt", #A Valiant Ignorance; vol. 2 of 3 by Mary Angela Dickens
+    "https://www.gutenberg.org/files/55550/55550-0.txt", #A Valiant Ignorance; vol. 3 of 3 by Mary Angela Dickens
+    "https://www.gutenberg.org/files/67437/67437-0.txt", #Dr. Paull's Theory: A Romance by Alice M. Diehl
+    "https://www.gutenberg.org/files/65755/65755-0.txt", #Jill, Vol. 1 (of 2) by E. A. Dillwyn
+    "https://www.gutenberg.org/files/65758/65758-0.txt", #Jill, Vol. 2 (of 2) by E. A. Dillwyn
+    "https://www.gutenberg.org/files/28237/28237-0.txt", #A Vanished Hand by Sarah Doudney
+    "https://www.gutenberg.org/files/73473/73473-0.txt", #Louie's married life by Sarah Doudney
+    "https://www.gutenberg.org/files/54596/54596-0.txt", #Nelly Channell by Sarah Doudney
+    "https://www.gutenberg.org/files/56513/56513-0.txt", #The Simple Adventures of a Memsahib by Sara Jeannette Duncan
+    "https://www.gutenberg.org/files/45925/45925-0.txt", #An American Girl in London by Sara Jeannette Duncan
+    "https://www.gutenberg.org/files/15966/15966-0.txt", #A Voyage of Consolation by Sara Jeannette Duncan
+    "https://www.gutenberg.org/files/4547/4547-0.txt",   #The Story of Sonny Sahib by Sara Jeannette Duncan
 ]
