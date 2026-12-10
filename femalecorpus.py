@@ -848,4 +848,29 @@ sources = [
     "https://www.gutenberg.org/files/54941/54941-0.txt", #Monica: A Novel, Volume 2 (of 3) by Evelyn Everett-Green
     "https://www.gutenberg.org/files/54942/54942-0.txt", #Monica: A Novel, Volume 3 (of 3) by Evelyn Everett-Green
     "https://www.gutenberg.org/files/63182/63182-0.txt", #Pat the Lighthouse Boy by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/70305/70305-0.txt", #Torwood's trust : A novel (Vol. 1 of 3) by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/70306/70306-0.txt", #Torwood's trust : A novel (Vol. 2 of 3) by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/70307/70307-0.txt", #Torwood's trust : A novel (Vol. 3 of 3) by Evelyn Everett-Green
+    "https://www.gutenberg.org/files/19360/19360-0.txt", #Six to Sixteen: A Story for Girls by Juliana Horatia Ewing
+    "https://www.gutenberg.org/files/5601/5601-0.txt",   #Jan of the Windmill: A Story of the Plains by Juliana Horatia Ewing
+    "https://www.gutenberg.org/files/17772/17772-0.txt", #Mrs. Overtheway's Remembrances by Juliana Horatia Ewing
+    "https://www.gutenberg.org/files/18077/18077-0.txt", #We and the World: A Book for Boys. Part I by Juliana Horatia Ewing
+    "https://www.gutenberg.org/files/18156/18156-0.txt", #We and the World: A Book for Boys. Part II by Juliana Horatia Ewing
+    "https://www.gutenberg.org/files/19859/19859-0.txt", #A Flat Iron for a Farthing; or, Some Passages in the Life of an only Son by Ewing
+    "https://www.gutenberg.org/files/33880/33880-0.txt", #The Land of Lost Toys by Juliana Horatia Ewing
+    "https://www.gutenberg.org/files/69638/69638-0.txt", #Nineteen hundred? A forecast and a story by Marianne Farningham
+    "https://www.gutenberg.org/files/63121/63121-0.txt", #True Love: A Story of English Domestic Life by Sarah E. Farro
+    "https://www.gutenberg.org/files/9963/9963-0.txt",   #Elsie's Girlhood by Martha Finley
+    "https://www.gutenberg.org/files/6440/6440-0.txt",   #Elsie Dinsmore by Martha Finley
+    "https://www.gutenberg.org/files/14875/14875-0.txt", #Elsie's children by Martha Finley
+    "https://www.gutenberg.org/files/17496/17496-0.txt", #Elsie at Home by Martha Finley
+    "https://www.gutenberg.org/files/14874/14874-0.txt", #Elsie's Womanhood by Martha Finley
+    "https://www.gutenberg.org/files/18058/18058-0.txt", #Elsie's Vacation and After Events by Martha Finley
+    "https://www.gutenberg.org/files/45944/45944-0.txt", #Elsie Yachting with the Raymonds by Martha Finley
+    "https://www.gutenberg.org/files/45963/45963-0.txt", #Mildred at Home: With Something About Her Relatives and Friends. by Martha Finley
+    "https://www.gutenberg.org/files/45651/45651-0.txt", #Mildred and Elsie by Martha Finley
+    "https://www.gutenberg.org/files/48249/48249-0.txt", #Signing the Contract, and What It Cost by Martha Finley
+    "https://www.gutenberg.org/files/46010/46010-0.txt", #Elsie's Journey on Inland Waters by Martha Finley
+    "https://www.gutenberg.org/files/46250/46250-0.txt", #The Thorn in the Nest by Martha Finley
+    "https://www.gutenberg.org/files/14280/14280-0.txt", #Holidays at Roselands by Martha Finley
 ]
