@@ -873,4 +873,29 @@ sources = [
     "https://www.gutenberg.org/files/46010/46010-0.txt", #Elsie's Journey on Inland Waters by Martha Finley
     "https://www.gutenberg.org/files/46250/46250-0.txt", #The Thorn in the Nest by Martha Finley
     "https://www.gutenberg.org/files/14280/14280-0.txt", #Holidays at Roselands by Martha Finley
+    "https://www.gutenberg.org/files/46317/46317-0.txt", #Ella Clinton; or, By Their Fruits Ye Shall Know Them by Martha Finley
+    "https://www.gutenberg.org/files/14534/14534-0.txt", #Christmas with Grandma Elsie by Martha Finley
+    "https://www.gutenberg.org/files/14488/14488-0.txt", #Elsie's Kith and Kin by Martha Finley
+    "https://www.gutenberg.org/files/14566/14566-0.txt", #Elsie's Motherhood by Martha Finley
+    "https://www.gutenberg.org/files/32225/32225-0.txt", #Elsie at Viamede by Martha Finley
+    "https://www.gutenberg.org/files/46537/46537-0.txt", #Mildred at Roselands by Martha Finley
+    "https://www.gutenberg.org/files/42870/42870-0.txt", #Mildred Keith by Martha Finley
+    "https://www.gutenberg.org/files/48356/48356-0.txt", #Elsie at Ion by Martha Finley
+    "https://www.gutenberg.org/files/14910/14910-0.txt", #Elsie at the World's Fair by Martha Finley
+    "https://www.gutenberg.org/files/38353/38353-0.txt", #Elsie's Widowhood by Martha Finley
+    "https://www.gutenberg.org/files/14379/14379-0.txt", #Elsie at Nantucket by Martha Finley
+    "https://www.gutenberg.org/files/46437/46437-0.txt", #The Tragedy of Wild River Valley by Martha Finley
+    "https://www.gutenberg.org/files/38978/38978-0.txt", #Mildred's New Daughter by Martha Finley
+    "https://www.gutenberg.org/files/13379/13379-0.txt", #The Two Elsies by Martha Finley
+    "https://www.gutenberg.org/files/14883/14883-0.txt", #Grandmother Elsie by Martha Finley
+    "https://www.gutenberg.org/files/67184/67184-0.txt", #Elsie and the Raymonds by Martha Finley
+    "https://www.gutenberg.org/files/67309/67309-0.txt", #Elsie's Friends at Woodburn by Martha Finley
+    "https://www.gutenberg.org/files/32163/32163-0.txt", #Elsie on the Hudson by Martha Finley
+    "https://www.gutenberg.org/files/67058/67058-0.txt", #Mildred's Married Life, and a Winter with Elsie Dinsmore by Martha Finley
+    "https://www.gutenberg.org/files/32103/32103-0.txt", #Elsie in the South by Martha Finley
+    "https://www.gutenberg.org/files/52572/52572-0.txt", #Stories of a governess by Annie Fisler
+    "https://www.gutenberg.org/files/2950/2950-0.txt",   #The Midnight Queen by May Agnes Fleming
+    "https://www.gutenberg.org/files/19512/19512-0.txt", #Kate Danton, or, Captain Danton's Daughters: A Novel by May Agnes Fleming
+    "https://www.gutenberg.org/files/41672/41672-0.txt", #A Changed Heart: A Novel by May Agnes Fleming
+    "https://www.gutenberg.org/files/35462/35462-0.txt", #Sharing Her Crime: A Novel by May Agnes Fleming
 ]
