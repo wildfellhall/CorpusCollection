@@ -898,4 +898,29 @@ sources = [
     "https://www.gutenberg.org/files/19512/19512-0.txt", #Kate Danton, or, Captain Danton's Daughters: A Novel by May Agnes Fleming
     "https://www.gutenberg.org/files/41672/41672-0.txt", #A Changed Heart: A Novel by May Agnes Fleming
     "https://www.gutenberg.org/files/35462/35462-0.txt", #Sharing Her Crime: A Novel by May Agnes Fleming
+    "https://www.gutenberg.org/files/15875/15875-0.txt", #The Unseen Bridegroom; Or, Wedded For a Week by May Agnes Fleming
+    "https://www.gutenberg.org/files/33664/33664-0.txt", #Norine's Revenge, and, Sir Noel's Heir by May Agnes Fleming
+    "https://www.gutenberg.org/files/7063/7063-0.txt",   #A Terrible Secret: A Novel by May Agnes Fleming
+    "https://www.gutenberg.org/files/43489/43489-0.txt", #The Gypsy Queen's Vow by May Agnes Fleming
+    "https://www.gutenberg.org/files/35035/35035-0.txt", #The Actress' Daughter: A Novel by May Agnes Fleming
+    "https://www.gutenberg.org/files/72860/72860-0.txt", #The queen of the isle : A novel by May Agnes Fleming
+    "https://www.gutenberg.org/files/35931/35931-0.txt", #Sir Noel's Heir: A Novel by May Agnes Fleming
+    "https://www.gutenberg.org/files/15317/15317-0.txt", #The Baronet's Bride; Or, A Woman's Vengeance by May Agnes Fleming
+    "https://www.gutenberg.org/files/29219/29219-0.txt", #The first violin: A novel by Jessie Fothergill
+    "https://www.gutenberg.org/files/76077/76077-0.txt", #Probation : a novel by Jessie Fothergill
+    "https://www.gutenberg.org/files/69428/69428-0.txt", #The Wellfields: A novel. Vol. 1 of 3 by Jessie Fothergill
+    "https://www.gutenberg.org/files/69498/69498-0.txt", #The Wellfields: A novel. Vol. 2 of 3 by Jessie Fothergill
+    "https://www.gutenberg.org/files/69489/69489-0.txt", #The Wellfields: A novel. Vol. 3 of 3 by Jessie Fothergill
+    "https://www.gutenberg.org/files/75051/75051-0.txt", #Borderland : a country-town chronicle by Jessie Fothergill
+    "https://www.gutenberg.org/files/76215/76215-0.txt", #Oriole's daughter, a novel, Volume 1 (of 3) by Jessie Fothergill
+    "https://www.gutenberg.org/files/76220/76220-0.txt", #Oriole's daughter, a novel, Volume 2 (of 3) by Jessie Fothergill
+    "https://www.gutenberg.org/files/76769/76769-0.txt", #Oriole's daughter, a novel, Volume 3 (of 3) by Jessie Fothergill
+    "https://www.gutenberg.org/files/74380/74380-0.txt", #Concerning Isabel Carnaby by Ellen Thorneycroft Fowler
+    "https://www.gutenberg.org/files/52243/52243-0.txt", #Daughters of Belgravia; vol. 1 of 3 by Mrs. Alexander Fraser
+    "https://www.gutenberg.org/files/52505/52505-0.txt", #Daughters of Belgravia; vol. 2 of 3 by Mrs. Alexander Fraser
+    "https://www.gutenberg.org/files/52606/52606-0.txt", #Daughters of Belgravia; vol. 3 of 3 by Mrs. Alexander Fraser
+    "https://www.gutenberg.org/files/14118/14118-0.txt", #Legend of Moulin Huet by Lizzie A. Freeth
+    "https://www.gutenberg.org/files/73389/73389-0.txt", #Miss Con by Agnes Giberne
+    "https://www.gutenberg.org/files/71978/71978-0.txt", #Old comrades by Agnes Giberne
+    "https://www.gutenberg.org/files/74626/74626-0.txt", #Everybody's business by Agnes Giberne
 ]
