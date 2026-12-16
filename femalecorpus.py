@@ -997,4 +997,20 @@ sources = [
     "https://www.gutenberg.org/files/74428/74428-0.txt", #Straight forward; or, walking in the light : a story for school girls of all…
     "https://www.gutenberg.org/files/13314/13314-0.txt", #Barford Abbey, a Novel: In a Series of Letters by Mrs. Gunning
     "https://www.gutenberg.org/files/28074/28074-0.txt", #The Buccaneer: A Tale by Mrs. S. C. Hall
+    "https://www.gutenberg.org/files/50078/50078-0.txt", #The Forlorn Hope: A Tale of Old Chelsea by Mrs. S. C. Hall
+    "https://www.gutenberg.org/files/43743/43743-0.txt", #Munster Village by Lady Mary Hamilton
+    "https://www.gutenberg.org/files/36880/36880-0.txt", #Niece Catherine by Mary Hampden
+    "https://www.gutenberg.org/files/12476/12476-0.txt", #Ships that pass in the night by Beatrice Harraden
+    "https://www.gutenberg.org/files/37296/37296-0.txt", #Samboe; or, The African Boy by Mary Ann Hedge
+    "https://www.gutenberg.org/files/78540/78540-0.txt", #A visit to the elephant by Mary Ann Hedge
+    "https://www.gutenberg.org/files/75351/75351-0.txt", #Won over : The story of a boy's life by Nellie Hellis
+    "https://www.gutenberg.org/files/74581/74581-0.txt", #Left with a trust by Nellie Hellis
+    "https://www.gutenberg.org/files/76454/76454-0.txt", #Little King Davie : or, "Kings and priests unto God" by Nellie Hellis
+    "https://www.gutenberg.org/files/15982/15982-0.txt", #Woman As She Should Be; Or, Agnes Wiltshire by Mary E. Herbert
+    "https://www.gutenberg.org/files/19936/19936-0.txt", #Willie the Waif by Minie Herbert
+    "https://www.gutenberg.org/files/21975/21975-0.txt", #The Barbadoes Girl: A Tale for Young People by Mrs. Hofland
+    "https://www.gutenberg.org/files/19702/19702-0.txt", #The Rector of St. Mark's by Mary Jane Holmes
+    "https://www.gutenberg.org/files/15321/15321-0.txt", #Tracy Park: A Novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/15275/15275-0.txt", #Bessie's Fortune: A Novel by Mary Jane Holmes
+
 ]
