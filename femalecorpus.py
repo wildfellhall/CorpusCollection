@@ -973,4 +973,29 @@ sources = [
     "https://www.gutenberg.org/files/77161/77161-0.txt", #Sophie Kennedy's experience : or, The stepmother by Lucy Ellen Guernsey
     "https://www.gutenberg.org/files/76970/76970-0.txt", #The orphan nieces : or, Duty and inclination by Lucy Ellen Guernsey
     "https://www.gutenberg.org/files/71244/71244-0.txt", #Nelly : or, The best inheritance. by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/77799/77799-0.txt", #The mission-box : or, Doing good and getting good by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/76918/76918-0.txt", #Lady Betty's governess : or, The Corbet chronicles by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/76232/76232-0.txt", #Abbey : or, Taking it easy by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/74189/74189-0.txt", #Guy Falconer : or, The chronicles of the old Moat House by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/71950/71950-0.txt", #The red plant by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/76760/76760-0.txt", #On the mountain : or, Lost and found by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/74849/74849-0.txt", #The Christmas earnings : Or, Ethel Fletcher's temptation by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/75191/75191-0.txt", #Opposite neighbours : or, The two lives, and their end by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/77450/77450-0.txt", #Upward and onward : or, The history of Rob. Merritt by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/76453/76453-0.txt", #Through unknown ways : An Old-World story by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/75954/75954-0.txt", #The Widow Davis and the young milliners : A story for young ladies by Guernsey
+    "https://www.gutenberg.org/files/75576/75576-0.txt", #The old Stanfield house : or, The sin of covetousness by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/79054/79054-0.txt", #Oldham : or, Beside all waters by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/73365/73365-0.txt", #The Chevalier's daughter : or, An exile for the truth by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/71823/71823-0.txt", #Percy's holidays : or, borrowing trouble. by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/75338/75338-0.txt", #The heiress of McGregor : or, Living for self by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/72021/72021-0.txt", #The dark night : or, The fear of man bringeth a snare by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/77998/77998-0.txt", #Homes made and marred : a book for working men and their wives. by Guernsey
+    "https://www.gutenberg.org/files/75955/75955-0.txt", #Lolla : or,The sin of greediness by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/77219/77219-0.txt", #Kitty's Christmas tree : or, the net of the flatterer by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/74876/74876-0.txt", #Lady Lucy's secret : or, the gold thimble by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/77449/77449-0.txt", #Ethel's trial : in becoming a missionary by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/74428/74428-0.txt", #Straight forward; or, walking in the light : a story for school girls of all…
+    "https://www.gutenberg.org/files/13314/13314-0.txt", #Barford Abbey, a Novel: In a Series of Letters by Mrs. Gunning
+    "https://www.gutenberg.org/files/28074/28074-0.txt", #The Buccaneer: A Tale by Mrs. S. C. Hall
 ]
