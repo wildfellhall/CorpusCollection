@@ -923,4 +923,29 @@ sources = [
     "https://www.gutenberg.org/files/73389/73389-0.txt", #Miss Con by Agnes Giberne
     "https://www.gutenberg.org/files/71978/71978-0.txt", #Old comrades by Agnes Giberne
     "https://www.gutenberg.org/files/74626/74626-0.txt", #Everybody's business by Agnes Giberne
+    "https://www.gutenberg.org/files/70919/70919-0.txt", #Miles Murchison by Agnes Giberne
+    "https://www.gutenberg.org/files/72933/72933-0.txt", #Miss Devereux, spinster by Agnes Giberne
+    "https://www.gutenberg.org/files/73910/73910-0.txt", #The Andersons : Brother and sister by Agnes Giberne
+    "https://www.gutenberg.org/files/75102/75102-0.txt", #Nigel Browning by Agnes Giberne
+    "https://www.gutenberg.org/files/78624/78624-0.txt", #Life-tangles : or, The journal of Rhoda Frith by Agnes Giberne
+    "https://www.gutenberg.org/files/73389/73389-0.txt", #Miss Con by Agnes Giberne
+    "https://www.gutenberg.org/files/73596/73596-0.txt", #The old house in the city : Or, not forsaken by Agnes Giberne
+    "https://www.gutenberg.org/files/70740/70740-0.txt", #The Dalrymples by Agnes Giberne
+    "https://www.gutenberg.org/files/76696/76696-0.txt", #Little Eyebright and her pund o' care by Agnes Giberne
+    "https://www.gutenberg.org/files/71192/71192-0.txt", #Five thousand pounds by Agnes Giberne
+    "https://www.gutenberg.org/files/78795/78795-0.txt", #Number Three, Winifred Place by Agnes Giberne
+    "https://www.gutenberg.org/files/71132/71132-0.txt", #A quiet valley by Agnes Giberne
+    "https://www.gutenberg.org/files/76528/76528-0.txt", #Miss Primrose by Agnes Giberne
+    "https://www.gutenberg.org/files/71133/71133-0.txt", #Won at last : or, Mrs. Briscoe's nephews by Agnes Giberne
+    "https://www.gutenberg.org/files/73955/73955-0.txt", #Marigold's decision by Agnes Giberne
+    "https://www.gutenberg.org/files/73528/73528-0.txt", #Ready, aye ready! by Agnes Giberne
+    "https://www.gutenberg.org/files/70292/70292-0.txt", #Least said, soonest mended by Agnes Giberne
+    "https://www.gutenberg.org/files/71381/71381-0.txt", #Daisy of "Old Meadow." by Agnes Giberne
+    "https://www.gutenberg.org/files/78805/78805-0.txt", #Willie and Lucy abroad by Agnes Giberne
+    "https://www.gutenberg.org/files/18991/18991-0.txt", #The Late Miss Hollingford by Rosa M. Gilbert
+    "https://www.gutenberg.org/files/15538/15538-0.txt", #Hetty Gray; or, Nobody's bairn by Rosa M. Gilbert
+    "https://www.gutenberg.org/files/77023/77023-0.txt", #Stick to the raft by Mrs. George Gladstone
+    "https://www.gutenberg.org/files/76233/76233-0.txt", #Waiting for sailing orders : Fisher-life at the Land's End. by Gladstone
+    "https://www.gutenberg.org/files/77762/77762-0.txt", #Tom Gillies : the knots he tied and untied by Mrs. George Gladstone
+    "https://www.gutenberg.org/files/71753/71753-0.txt", #College girls by Abbe Carter Goodloe
 ]
