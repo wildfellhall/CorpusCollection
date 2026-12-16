@@ -40,7 +40,6 @@ sources = [
     "https://www.gutenberg.org/files/3499/3499-0.txt",   #Jo's Boys by Louisa May Alcott
     "https://www.gutenberg.org/files/84/84-0.txt",       #Frankenstein; or, the modern prometheus by Mary Wollstonecraft Shelley
     "https://www.gutenberg.org/files/18247/18247-0.txt", #The Last Man by Mary Wollstonecraft Shelley
-    "https://www.gutenberg.org/files/15238/15238-0.txt", #Mathilda by Mary Wollstonecraft Shelley
     "https://www.gutenberg.org/files/64329/64329-0.txt", #Falkner: A Novel by Mary Wollstonecraft Shelley
     "https://www.gutenberg.org/files/394/394-0.txt",     #Cranford by Elizabeth Cleghorn Gaskell
     "https://www.gutenberg.org/files/4276/4276-0.txt",   #North and South by Elizabeth Cleghorn Gaskell
@@ -94,7 +93,6 @@ sources = [
     "https://www.gutenberg.org/files/36158/36158-0.txt", #Daisy Burns (Volume 2) by Julia Kavanagh
     "https://www.gutenberg.org/files/36160/36160-0.txt", #Rachel Gray: A Tale Founded on Fact by Julia Kavanagh
     "https://www.gutenberg.org/files/1952/1952-0.txt",   #The Yellow Wallpaper by Charlotte Perkins Gilman
-    "https://www.gutenberg.org/files/3016/3016-0.txt",   #What Diantha Did by Charlotte Perkins Gilman
     "https://www.gutenberg.org/files/6053/6053-0.txt",   #Evelina, Or, the History of a Young Lady's Entrance into the World by Fanny Burney
     "https://www.gutenberg.org/files/40619/40619-0.txt", #Camilla; or, A Picture of Youth by Fanny Burney
     "https://www.gutenberg.org/files/171/171-0.txt",     #Charlotte Temple by Mrs. Rowson
@@ -333,7 +331,7 @@ sources = [
     "https://www.gutenberg.org/files/53645/53645-0.txt", #Heart and Cross by Mrs. Oliphant
     "https://www.gutenberg.org/files/66376/66376-0.txt", #Young Musgrave by Mrs. Oliphant
     "https://www.gutenberg.org/files/63903/63903-0.txt", #The Duke's Daughter; and, The Fugitives; vol. 3/3 by Mrs. Oliphant
-    "https://www.gutenberg.org/files/66376/66376-0.txt", #Sir Tom by Mrs. Oliphant
+    "https://www.gutenberg.org/files/30692/30692-0.txt", #Sir Tom by Mrs. Oliphant
     "https://www.gutenberg.org/files/47618/47618-0.txt", #At His Gates: A Novel. Vol. 1 (of 3) by Mrs. Oliphant
     "https://www.gutenberg.org/files/74734/74734-0.txt", #Caleb Field : A tale of the Puritans by Mrs. Oliphant
     "https://www.gutenberg.org/files/61782/61782-0.txt", #A Poor Gentleman by Mrs. Oliphant
@@ -693,7 +691,7 @@ sources = [
     "https://www.gutenberg.org/files/38212/38212-0.txt", #The Making of William Edwards; or, The Story of the Bridge of Beauty by Banks
     "https://www.gutenberg.org/files/18957/18957-0.txt", #Strangers at Lisconnel by Jane Barlow
     "https://www.gutenberg.org/files/75492/75492-0.txt", #The Dancing Faun by Florence Farr
-    "https://www.gutenberg.org/files/36686/36686-0.txt", #Gladys, the Reaper by Anne Beale
+    "https://www.gutenberg.org/files/15315/15315-0.txt", #Gladys, the Reaper by Anne Beale
     "https://www.gutenberg.org/files/50751/50751-0.txt", #The Teacup Club by Elisa Armstrong Bengough
     "https://www.gutenberg.org/files/7963/7963-0.txt",   #The Eskdale Herd-boy by Mrs. Blackford
     "https://www.gutenberg.org/files/37533/37533-0.txt", #Bungay Castle: A Novel. v. 1/2 by Mrs. Bonhote
@@ -927,7 +925,6 @@ sources = [
     "https://www.gutenberg.org/files/73910/73910-0.txt", #The Andersons : Brother and sister by Agnes Giberne
     "https://www.gutenberg.org/files/75102/75102-0.txt", #Nigel Browning by Agnes Giberne
     "https://www.gutenberg.org/files/78624/78624-0.txt", #Life-tangles : or, The journal of Rhoda Frith by Agnes Giberne
-    "https://www.gutenberg.org/files/73389/73389-0.txt", #Miss Con by Agnes Giberne
     "https://www.gutenberg.org/files/73596/73596-0.txt", #The old house in the city : Or, not forsaken by Agnes Giberne
     "https://www.gutenberg.org/files/70740/70740-0.txt", #The Dalrymples by Agnes Giberne
     "https://www.gutenberg.org/files/76696/76696-0.txt", #Little Eyebright and her pund o' care by Agnes Giberne
@@ -947,8 +944,6 @@ sources = [
     "https://www.gutenberg.org/files/76233/76233-0.txt", #Waiting for sailing orders : Fisher-life at the Land's End. by Gladstone
     "https://www.gutenberg.org/files/77762/77762-0.txt", #Tom Gillies : the knots he tied and untied by Mrs. George Gladstone
     "https://www.gutenberg.org/files/71753/71753-0.txt", #College girls by Abbe Carter Goodloe
-    "https://www.gutenberg.org/files/49806/49806-0.txt", #Addie's Husband; or, Through clouds to sunshine by Mrs. Gordon Smythies
-    "https://www.gutenberg.org/files/9387/9387-0.txt",   #Theresa Marchmont, or, the Maid of Honour: A Tale by Mrs. Gore
     "https://www.gutenberg.org/files/26186/26186-0.txt", #When the Birds Begin to Sing by Winifred Graham
     "https://www.gutenberg.org/files/8676/8676-0.txt",   #The Heavenly Twins by Sarah Grand
     "https://www.gutenberg.org/files/28088/28088-0.txt", #The Beth Book by Sarah Grand
