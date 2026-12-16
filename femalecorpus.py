@@ -1,6 +1,6 @@
 """
 
-Nearly at 1000 book checkpoint, going to finish going through British literature lists and do a scope of American literature lists to more accurately represent broader women's published works as they existed in English. 
+Completed 1000 book checkpoint, going to finish going through British literature lists and do a scope of American literature lists to more accurately represent broader women's published works as they existed in English. 
 Will eventually transfer names, genre information, page count, pseudonyms, and other relevant pieces of information into a CSV file to look at the statistics and spread of the dataset as it stands now.
 
 
