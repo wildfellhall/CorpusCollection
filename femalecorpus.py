@@ -948,4 +948,29 @@ sources = [
     "https://www.gutenberg.org/files/76233/76233-0.txt", #Waiting for sailing orders : Fisher-life at the Land's End. by Gladstone
     "https://www.gutenberg.org/files/77762/77762-0.txt", #Tom Gillies : the knots he tied and untied by Mrs. George Gladstone
     "https://www.gutenberg.org/files/71753/71753-0.txt", #College girls by Abbe Carter Goodloe
+    "https://www.gutenberg.org/files/49806/49806-0.txt", #Addie's Husband; or, Through clouds to sunshine by Mrs. Gordon Smythies
+    "https://www.gutenberg.org/files/9387/9387-0.txt",   #Theresa Marchmont, or, the Maid of Honour: A Tale by Mrs. Gore
+    "https://www.gutenberg.org/files/26186/26186-0.txt", #When the Birds Begin to Sing by Winifred Graham
+    "https://www.gutenberg.org/files/8676/8676-0.txt",   #The Heavenly Twins by Sarah Grand
+    "https://www.gutenberg.org/files/28088/28088-0.txt", #The Beth Book by Sarah Grand
+    "https://www.gutenberg.org/files/6855/6855-0.txt",   #Ideala by Sarah Grand
+    "https://www.gutenberg.org/files/66280/66280-0.txt", #An Uncrowned King: A Romance of High Politics by Sydney C. Grier
+    "https://www.gutenberg.org/files/66115/66115-0.txt", #His Excellency's English Governess by Sydney C. Grier
+    "https://www.gutenberg.org/files/66325/66325-0.txt", #A Crowned Queen: The Romance of a Minister of State by Sydney C. Grier
+    "https://www.gutenberg.org/files/78044/78044-0.txt", #Claribel : or, Rest at last by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/79640/79640-0.txt", #Myra Sherwood's cross, and how she bore it by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/76596/76596-0.txt", #Winifred : or, An English maiden in the seventeenth century by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/77348/77348-0.txt", #The sign of the cross : or, Edah Champlin by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/71876/71876-0.txt", #The Fairchilds : or, "Do what you can" by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/79094/79094-0.txt", #Kitty Maynard : or, "To obey is better than sacrifice." by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/72426/72426-0.txt", #Lady Rosamond's book : or, Dawnings of light by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/72826/72826-0.txt", #The foster-sisters : A story in the days of Wesley and Whitfield by Guernsey
+    "https://www.gutenberg.org/files/77220/77220-0.txt", #Tabby's travels : or the holiday adventures of a kitten by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/75471/75471-0.txt", #Rhoda's education : or, Too much of a good thing. by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/73099/73099-0.txt", #The hidden treasure : or, Found at last by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/72722/72722-0.txt", #Loveday's history : A tale of many changes by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/74888/74888-0.txt", #No talent, and Phil's pansies by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/77161/77161-0.txt", #Sophie Kennedy's experience : or, The stepmother by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/76970/76970-0.txt", #The orphan nieces : or, Duty and inclination by Lucy Ellen Guernsey
+    "https://www.gutenberg.org/files/71244/71244-0.txt", #Nelly : or, The best inheritance. by Lucy Ellen Guernsey
 ]
