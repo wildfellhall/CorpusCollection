@@ -1007,5 +1007,22 @@ sources = [
     "https://www.gutenberg.org/files/19702/19702-0.txt", #The Rector of St. Mark's by Mary Jane Holmes
     "https://www.gutenberg.org/files/15321/15321-0.txt", #Tracy Park: A Novel by Mary Jane Holmes
     "https://www.gutenberg.org/files/15275/15275-0.txt", #Bessie's Fortune: A Novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/12835/12835-0.txt", #'Lena Rivers by Mary Jane Holmes
+    "https://www.gutenberg.org/files/40702/40702-0.txt", #Gretchen: A Novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/12104/12104-0.txt", #Ethelyn's Mistake by Mary Jane Holmes
+    "https://www.gutenberg.org/files/13878/13878-0.txt", #The English Orphans; Or, A Home in the New World by Mary Jane Holmes
+    "https://www.gutenberg.org/files/14089/14089-0.txt", #Homestead on the Hillside by Mary Jane Holmes
+    "https://www.gutenberg.org/files/15607/15607-0.txt", #Family Pride; Or, Purified by Suffering by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70808/70808-0.txt", #Edith Lyle : A novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/4721/4721-0.txt",   #Darkness and Daylight: A Novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/11280/11280-0.txt", #Maggie Miller: The Story of Old Hagar's Secret by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70234/70234-0.txt", #Hugh Worthington : A novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/3619/3619-0.txt",   #Cousin Maude by Mary Jane Holmes
+    "https://www.gutenberg.org/files/6352/6352-0.txt",   #Dora Deane; Or, The East India Uncle by Mary Jane Holmes
+    "https://www.gutenberg.org/files/69785/69785-0.txt", #West Lawn, and The rector of St. Mark's by Mary Jane Holmes
+    "https://www.gutenberg.org/files/69870/69870-0.txt", #Rose Mather: A tale by Mary Jane Holmes
+    "https://www.gutenberg.org/files/37476/37476-0.txt", #Jessie Graham by Mary Jane Holmes
+    "https://www.gutenberg.org/files/16150/16150-0.txt", #Miss McDonald by Mary Jane Holmes
+
 
 ]
