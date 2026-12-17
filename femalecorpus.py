@@ -1023,6 +1023,31 @@ sources = [
     "https://www.gutenberg.org/files/69870/69870-0.txt", #Rose Mather: A tale by Mary Jane Holmes
     "https://www.gutenberg.org/files/37476/37476-0.txt", #Jessie Graham by Mary Jane Holmes
     "https://www.gutenberg.org/files/16150/16150-0.txt", #Miss McDonald by Mary Jane Holmes
+    "https://www.gutenberg.org/files/37467/37467-0.txt", #Daisy Thornton by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70870/70870-0.txt", #Marian Grey : or, The heiress of Redstone Hall by Mary Jane Holmes
+    "https://www.gutenberg.org/files/74902/74902-0.txt", #Madeline by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70473/70473-0.txt", #Forrest House : A novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70474/70474-0.txt", #Queenie Hetherton by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70163/70163-0.txt", #Millbank; or, Roger Irving's ward. A novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70883/70883-0.txt", #Doctor Hathern's daughters : A story of Virginia, in four parts by Holmes
+    "https://www.gutenberg.org/files/70986/70986-0.txt", #Mildred : A novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/79070/79070-0.txt", #Meadow Brook by Mary Jane Holmes
+    "https://www.gutenberg.org/files/69954/69954-0.txt", #The Cameron pride; or, purified by suffering : A novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70021/70021-0.txt", #Edna Browning; or, the Leighton homestead. A novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70185/70185-0.txt", #Chateau d'Or, Norah, and Kitty Craig by Mary Jane Holmes
+    "https://www.gutenberg.org/files/75309/75309-0.txt", #Paul Ralston : A novel by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70966/70966-0.txt", #The Tracy diamonds by Mary Jane Holmes
+    "https://www.gutenberg.org/files/70191/70191-0.txt", #Glen's Creek by Mary Jane Holmes
+    "https://www.gutenberg.org/files/28040/28040-0.txt", #Robin Tremayne by Emily Sarah Holt
+    "https://www.gutenberg.org/files/23276/23276-0.txt", #The White Rose of Langley by Emily Sarah Holt
+    "https://www.gutenberg.org/files/25834/25834-0.txt", #It Might Have Been: The Story of the Gunpowder Plot by Emily Sarah Holt
+    "https://www.gutenberg.org/files/23766/23766-0.txt", #Out in the Forty-Five by Emily Sarah Holt
+    "https://www.gutenberg.org/files/25691/25691-0.txt", #Joyce Morrell's Harvest by Emily Sarah Holt
+    "https://www.gutenberg.org/files/21235/21235-0.txt", #The Maidens' Lodge; or, None of Self and All of Thee by Emily Sarah Holt
+    "https://www.gutenberg.org/files/27958/27958-0.txt", #In Convent Walls by Emily Sarah Holt
+    "https://www.gutenberg.org/files/27962/27962-0.txt", #One Snowy Night by Emily Sarah Holt
+    "https://www.gutenberg.org/files/22942/22942-0.txt", #Clare Avery: A Story of the Spanish Armada by Emily Sarah Holt
+    "https://www.gutenberg.org/files/23120/23120-0.txt", #The King's Daughters by Emily Sarah Holt
 
 
 ]
