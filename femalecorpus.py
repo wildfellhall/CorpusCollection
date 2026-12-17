@@ -1073,6 +1073,10 @@ sources = [
     "https://www.gutenberg.org/files/22002/22002-0.txt", #A Simple Story by Mrs. Inchbald
     "https://www.gutenberg.org/files/3787/3787-0.txt",   #Nature and Art by Mrs. Inchbald
     "https://www.gutenberg.org/files/70138/70138-0.txt", #Wanderings of a beauty : A tale of the real and the ideal by Mrs. Edwin James
+    "https://www.gutenberg.org/files/37908/37908-0.txt", #Adeline Mowbray; or, The Mother and Daughter by Amelia Opie
+    "https://www.gutenberg.org/files/35294/35294-0.txt", #A Wife's Duty: A Tale by Amelia Opie
+    "https://www.gutenberg.org/files/40180/40180-0.txt", #A Woman's Love by Amelia Opie
+    "https://www.gutenberg.org/files/49621/49621-0.txt", #The Father and Daughter: A Tale, in Prose by Amelia Opie
 
 
 ]
