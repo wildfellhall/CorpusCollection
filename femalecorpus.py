@@ -1077,6 +1077,10 @@ sources = [
     "https://www.gutenberg.org/files/35294/35294-0.txt", #A Wife's Duty: A Tale by Amelia Opie
     "https://www.gutenberg.org/files/40180/40180-0.txt", #A Woman's Love by Amelia Opie
     "https://www.gutenberg.org/files/49621/49621-0.txt", #The Father and Daughter: A Tale, in Prose by Amelia Opie
+    "https://www.gutenberg.org/files/68607/68607-0.txt", #Don Sebastian : or, The house of the Braganza: An historical romance. vol. 1
+    "https://www.gutenberg.org/files/68608/68608-0.txt", #Don Sebastian : or, The house of the Braganza: An historical romance. vol. 2
+    "https://www.gutenberg.org/files/72264/72264-0.txt", #Don Sebastian : or, The house of the Braganza: An historical romance. vol. 3
+    "https://www.gutenberg.org/files/72343/72343-0.txt", #Don Sebastian : or, The house of the Braganza: An historical romance. vol. 4
 
 
 ]
