@@ -1048,6 +1048,15 @@ sources = [
     "https://www.gutenberg.org/files/27962/27962-0.txt", #One Snowy Night by Emily Sarah Holt
     "https://www.gutenberg.org/files/22942/22942-0.txt", #Clare Avery: A Story of the Spanish Armada by Emily Sarah Holt
     "https://www.gutenberg.org/files/23120/23120-0.txt", #The King's Daughters by Emily Sarah Holt
+    "https://www.gutenberg.org/files/23623/23623-0.txt", #The White Lady of Hazelwood: A Tale of the Fourteenth Century by Emily Sarah Holt
+    "https://www.gutenberg.org/files/44463/44463-0.txt", #Red and White: A Tale of the Wars of the Roses by Emily Sarah Holt
+    "https://www.gutenberg.org/files/23187/23187-0.txt", #Mistress Margery by Emily Sarah Holt
+    "https://www.gutenberg.org/files/23122/23122-0.txt", #The Well in the Desert by Emily Sarah Holt
+    "https://www.gutenberg.org/files/44464/44464-0.txt", #Under One Sceptre, or Mortimer's Mission: The Story of the Lord of the Marches
+    "https://www.gutenberg.org/files/24085/24085-0.txt", #Earl Hubert's Daughter by Emily Sarah Holt
+    "https://www.gutenberg.org/files/44115/44115-0.txt", #Lady Sybil's Choice: A Tale of the Crusades by Emily Sarah Holt
+    "https://www.gutenberg.org/files/23119/23119-0.txt", #A Forgotten Hero; Or, Not for Him by Emily Sarah Holt
+    "https://www.gutenberg.org/files/23121/23121-0.txt", #Our Little Lady by Emily Sarah Holt
 
 
 ]
