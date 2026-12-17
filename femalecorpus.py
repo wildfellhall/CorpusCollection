@@ -1057,6 +1057,22 @@ sources = [
     "https://www.gutenberg.org/files/44115/44115-0.txt", #Lady Sybil's Choice: A Tale of the Crusades by Emily Sarah Holt
     "https://www.gutenberg.org/files/23119/23119-0.txt", #A Forgotten Hero; Or, Not for Him by Emily Sarah Holt
     "https://www.gutenberg.org/files/23121/23121-0.txt", #Our Little Lady by Emily Sarah Holt
+    "https://www.gutenberg.org/files/24105/24105-0.txt", #For the Master's Sake: A Story of the Days of Queen Mary by Emily Sarah Holt
+    "https://www.gutenberg.org/files/21234/21234-0.txt", #The Gold that Glitters by Emily Sarah Holt
+    "https://www.gutenberg.org/files/69096/69096-0.txt", #Ashcliffe Hall: A tale of the last century by Emily Sarah Holt
+    "https://www.gutenberg.org/files/21233/21233-0.txt", #"All's Well"; or, Alice's Victory by Emily Sarah Holt
+    "https://www.gutenberg.org/files/72560/72560-0.txt", #Sink or swim? : a novel; vol. 1/3 by Mrs. Houstoun
+    "https://www.gutenberg.org/files/72561/72561-0.txt", #Sink or swim? : a novel; vol. 2/3 by Mrs. Houstoun
+    "https://www.gutenberg.org/files/72562/72562-0.txt", #Sink or swim? : a novel; vol. 3/3 by Mrs. Houstoun
+    "https://www.gutenberg.org/files/64405/64405-0.txt", #Lady Maclairn, the victim of villany : A novel, volume 1 (of 4) by Mrs. Hunter
+    "https://www.gutenberg.org/files/71165/71165-0.txt", #Lady Maclairn, the victim of villany : A novel, volume 2 (of 4) by Mrs. Hunter
+    "https://www.gutenberg.org/files/71396/71396-0.txt", #Lady Maclairn, the victim of villany : A novel, volume 3 (of 4) by Mrs. Hunter
+    "https://www.gutenberg.org/files/71673/71673-0.txt", #Lady Maclairn, the victim of villany : A novel, volume 4 (of 4) by Mrs. Hunter
+    "https://www.gutenberg.org/files/73786/73786-0.txt", #Mabel Wynn : or, "Those boys" by Faye Huntington
+    "https://www.gutenberg.org/files/12303/12303-0.txt", #Fated to Be Free: A Novel by Jean Ingelow
+    "https://www.gutenberg.org/files/22002/22002-0.txt", #A Simple Story by Mrs. Inchbald
+    "https://www.gutenberg.org/files/3787/3787-0.txt",   #Nature and Art by Mrs. Inchbald
+    "https://www.gutenberg.org/files/70138/70138-0.txt", #Wanderings of a beauty : A tale of the real and the ideal by Mrs. Edwin James
 
 
 ]
