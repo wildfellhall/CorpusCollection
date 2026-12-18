@@ -1110,6 +1110,19 @@ sources = [
     "https://www.gutenberg.org/files/31869/31869-0.txt", #The Lamplighter by Maria S. Cummins
     "https://www.gutenberg.org/files/12431/12431-0.txt", #The Coquette, or, The History of Eliza Wharton by Hannah Webster Foster
     "https://www.gutenberg.org/files/55558/55558-0.txt", #The Boarding School; Lessons of a Preceptress to Her Pupils by Foster
+    "https://www.gutenberg.org/files/74683/74683-0.txt", #A dangerous friend : or, Tom's three months in London. by Emma Leslie
+    "https://www.gutenberg.org/files/73098/73098-0.txt", #A gypsy against her will : or, Worth her weight in gold by Emma Leslie
+    "https://www.gutenberg.org/files/74703/74703-0.txt", #Milly's errand : or, Saved to save by Emma Leslie
+    "https://www.gutenberg.org/files/71477/71477-0.txt", #Brave Bessie Westland : A story of Quaker persecution by Emma Leslie
+    "https://www.gutenberg.org/files/73792/73792-0.txt", #Eric, a waif : A story of last century by Emma Leslie
+    "https://www.gutenberg.org/files/35526/35526-0.txt", #Cora and The Doctor; or, Revelations of A Physician's Wife by Madeline Leslie
+    "https://www.gutenberg.org/files/23683/23683-0.txt", #Bertie's Home; or, the Way to be Happy by Madeline Leslie
+    "https://www.gutenberg.org/files/33811/33811-0.txt", #The Pearl of Love; or, Josey's Gift by Madeline Leslie
+    "https://www.gutenberg.org/files/28682/28682-0.txt", #Minnie's Pet Cat by Madeline Leslie
+    "https://www.gutenberg.org/files/26619/26619-0.txt", #Minnie's Pet Lamb by Madeline Leslie
+    "https://www.gutenberg.org/files/26618/26618-0.txt", #Minnie's Pet Monkey by Madeline Leslie
+    "https://www.gutenberg.org/files/33517/33517-0.txt", #Little Frankie on a Journey by Madeline Leslie
+    "https://www.gutenberg.org/files/26497/26497-0.txt", #Bertie and the Gardeners; or, The Way to be Happy by Madeline Leslie
 
 
 ]
