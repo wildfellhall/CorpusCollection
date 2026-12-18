@@ -1081,6 +1081,23 @@ sources = [
     "https://www.gutenberg.org/files/68608/68608-0.txt", #Don Sebastian : or, The house of the Braganza: An historical romance. vol. 2
     "https://www.gutenberg.org/files/72264/72264-0.txt", #Don Sebastian : or, The house of the Braganza: An historical romance. vol. 3
     "https://www.gutenberg.org/files/72343/72343-0.txt", #Don Sebastian : or, The house of the Braganza: An historical romance. vol. 4
+    "https://www.gutenberg.org/files/74536/74536-0.txt", #William Sedley : or, the evil day deferred by Mary Ann Kilner
+    "https://www.gutenberg.org/files/29725/29725-0.txt", #The Fairchild Family by Mary Martha Sherwood
+    "https://www.gutenberg.org/files/12315/12315-0.txt", #Shanty the Blacksmith; a Tale of Other Times by Mary Martha Sherwood
+    "https://www.gutenberg.org/files/34181/72343-0.txt", #Irene Iddesleigh by Amanda McKittrick Ros
+    "https://www.gutenberg.org/files/18049/18049-0.txt", #The Diary of an Ennuyée by Mrs. Jameson
+    "https://www.gutenberg.org/files/17681/17681-0.txt", #Lippa : a novel by Beatrice Kemp
+    "https://www.gutenberg.org/files/68754/68754-0.txt", #Glenarvon, Volume 1 (of 3) by Lady Caroline Lamb
+    "https://www.gutenberg.org/files/68773/68773-0.txt", #Glenarvon, Volume 2 (of 3) by Lady Caroline Lamb
+    "https://www.gutenberg.org/files/68776/68776-0.txt", #Glenarvon, Volume 3 (of 3) by Lady Caroline Lamb
+    "https://www.gutenberg.org/files/58443/58443-0.txt", #Grania, The Story of an Island (Complete) by Emily Lawless
+    "https://www.gutenberg.org/files/21797/21797-0.txt", #A sailor's lass by Emma Leslie
+    "https://www.gutenberg.org/files/19136/19136-0.txt", #Hayslope Grange: A Tale of the Civil War by Emma Leslie
+    "https://www.gutenberg.org/files/20307/20307-0.txt", #Kate's ordeal by Emma Leslie
+    "https://www.gutenberg.org/files/61457/61457-0.txt", #Charley's Log: A Story of Schoolboy Life by Emma Leslie
+    "https://www.gutenberg.org/files/74190/74190-0.txt", #The seed she sowed : A tale of the great dock strike. by Emma Leslie
+    "https://www.gutenberg.org/files/76694/76694-0.txt", #Hidden seed : or A year in a girl's life by Emma Leslie
+    "https://www.gutenberg.org/files/73829/73829-0.txt", #Elsie's scholarship : and why she surrendered it by Emma Leslie
 
 
 ]
