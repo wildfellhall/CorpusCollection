@@ -1103,6 +1103,7 @@ sources = [
     "https://www.gutenberg.org/files/48744/48744-0.txt", #The Missionary: An Indian Tale; vol. III by Lady Sydney Morgan
     "https://www.gutenberg.org/files/54683/54683-0.txt", #The Wild Irish Girl: A National Tale by Lady Sydney Morgan
     "https://www.gutenberg.org/files/21443/21443-0.txt", #Vesty of the Basins by Sarah Pratt McLean Greene
+    "https://www.gutenberg.org/files/19708/19708-0.txt", #Cape Cod Folks by Sarah Pratt McLean Greene
 
 
 ]
