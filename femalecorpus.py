@@ -1108,6 +1108,8 @@ sources = [
     "https://www.gutenberg.org/files/74636/74636-0.txt", #A daughter of strife by Jane Helen Findlater
     "https://www.gutenberg.org/files/37218/37218-0.txt", #Olinda's Adventures: or the Amours of a Young Lady by Catharine Trotter
     "https://www.gutenberg.org/files/31869/31869-0.txt", #The Lamplighter by Maria S. Cummins
+    "https://www.gutenberg.org/files/12431/12431-0.txt", #The Coquette, or, The History of Eliza Wharton by Hannah Webster Foster
+    "https://www.gutenberg.org/files/55558/55558-0.txt", #The Boarding School; Lessons of a Preceptress to Her Pupils by Foster
 
 
 ]
