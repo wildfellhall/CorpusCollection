@@ -1123,6 +1123,31 @@ sources = [
     "https://www.gutenberg.org/files/26618/26618-0.txt", #Minnie's Pet Monkey by Madeline Leslie
     "https://www.gutenberg.org/files/33517/33517-0.txt", #Little Frankie on a Journey by Madeline Leslie
     "https://www.gutenberg.org/files/26497/26497-0.txt", #Bertie and the Gardeners; or, The Way to be Happy by Madeline Leslie
+    "https://www.gutenberg.org/files/33521/33521-0.txt", #Little Frankie at His Plays by Madeline Leslie
+    "https://www.gutenberg.org/files/78964/78964-0.txt", #Lazy Robert; or, The Colonel's servant by Madeline Leslie
+    "https://www.gutenberg.org/files/73213/73213-0.txt", #Ida's new shoes by Madeline Leslie
+    "https://www.gutenberg.org/files/34830/34830-0.txt", #Little Frankie and his Mother by Madeline Leslie
+    "https://www.gutenberg.org/files/70168/70168-0.txt", #Up the ladder; or, striving and thriving by Madeline Leslie
+    "https://www.gutenberg.org/files/33522/33522-0.txt", #Little Frankie and His Cousin by Madeline Leslie
+    "https://www.gutenberg.org/files/25201/25201-0.txt", #The Lost Kitty by Madeline Leslie
+    "https://www.gutenberg.org/files/26617/26617-0.txt", #Minnie's Pet Parrot by Madeline Leslie
+    "https://www.gutenberg.org/files/26620/26620-0.txt", #Minnie's Pet Horse by Madeline Leslie
+    "https://www.gutenberg.org/files/72280/72280-0.txt", #Gem of neatness : Or, the cousins by Madeline Leslie
+    "https://www.gutenberg.org/files/33775/33775-0.txt", #Little Robins Learning to Fly by Madeline Leslie
+    "https://www.gutenberg.org/files/26616/26616-0.txt", #Minnie's Pet Dog by Madeline Leslie
+    "https://www.gutenberg.org/files/78578/78578-0.txt", #The load of chips by Madeline Leslie
+    "https://www.gutenberg.org/files/78705/78705-0.txt", #Out of the depths : or, The Rector's trial by Madeline Leslie
+    "https://www.gutenberg.org/files/77089/77089-0.txt", #Stopping the leak by Madeline Leslie
+    "https://www.gutenberg.org/files/69973/69973-0.txt", #Ingleside; or, Without Christ and with Him by Madeline Leslie
+    "https://www.gutenberg.org/files/43390/43390-0.txt", #The Factory Boy by Madeline Leslie
+    "https://www.gutenberg.org/files/71822/71822-0.txt", #The pearl of charity : or, the chain and seals. by Madeline Leslie
+    "https://www.gutenberg.org/files/35746/35746-0.txt", #The Pearl of Peace; or, The Little Peacemaker by Madeline Leslie
+    "https://www.gutenberg.org/files/74051/74051-0.txt", #The chest of tools by Madeline Leslie
+    "https://www.gutenberg.org/files/33523/33523-0.txt", #Little Frankie at School by Madeline Leslie
+    "https://www.gutenberg.org/files/35047/35047-0.txt", #Little Robins' Love One to Another by Madeline Leslie
+    "https://www.gutenberg.org/files/77532/77532-0.txt", #Bessie and the squirrels by Madeline Leslie
+    "https://www.gutenberg.org/files/73659/73659-0.txt", #Lily's birthday by Madeline Leslie
+    "https://www.gutenberg.org/files/74545/74545-0.txt", #The golden rule by Madeline Leslie
 
 
 ]
