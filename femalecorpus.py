@@ -1098,6 +1098,11 @@ sources = [
     "https://www.gutenberg.org/files/74190/74190-0.txt", #The seed she sowed : A tale of the great dock strike. by Emma Leslie
     "https://www.gutenberg.org/files/76694/76694-0.txt", #Hidden seed : or A year in a girl's life by Emma Leslie
     "https://www.gutenberg.org/files/73829/73829-0.txt", #Elsie's scholarship : and why she surrendered it by Emma Leslie
+    "https://www.gutenberg.org/files/48742/48742-0.txt", #The Missionary: An Indian Tale; vol. I by Lady Sydney Morgan
+    "https://www.gutenberg.org/files/48743/48743-0.txt", #The Missionary: An Indian Tale; vol. II by Lady Sydney Morgan
+    "https://www.gutenberg.org/files/48744/48744-0.txt", #The Missionary: An Indian Tale; vol. III by Lady Sydney Morgan
+    "https://www.gutenberg.org/files/54683/54683-0.txt", #The Wild Irish Girl: A National Tale by Lady Sydney Morgan
+    "https://www.gutenberg.org/files/21443/21443-0.txt", #Vesty of the Basins by Sarah Pratt McLean Greene
 
 
 ]
