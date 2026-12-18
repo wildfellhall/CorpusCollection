@@ -1106,6 +1106,7 @@ sources = [
     "https://www.gutenberg.org/files/19708/19708-0.txt", #Cape Cod Folks by Sarah Pratt McLean Greene
     "https://www.gutenberg.org/files/26050/26050-0.txt", #A Description of Millenium Hall by Sarah Scott
     "https://www.gutenberg.org/files/74636/74636-0.txt", #A daughter of strife by Jane Helen Findlater
+    "https://www.gutenberg.org/files/37218/37218-0.txt", #Olinda's Adventures: or the Amours of a Young Lady by Catharine Trotter
 
 
 ]
