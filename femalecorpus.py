@@ -1212,7 +1212,18 @@ sources = [
     "https://www.gutenberg.org/files/54490/54490-0.txt", #Sweet Clover: A Romance of the White City by Clara Louise Burnham
     "https://www.gutenberg.org/files/36313/36313-0.txt", #Witch Winnie's Mystery, or The Old Oak Cabinet: The Story of a King's Daughter
     "https://www.gutenberg.org/files/34551/34551-0.txt", #Witch Winnie: The Story of a "King's Daughter" by Elizabeth W. Champney
-
+    "https://www.gutenberg.org/files/10549/10549-0.txt", #A Romance of the Republic by Lydia Maria Child
+    "https://www.gutenberg.org/files/9982/9982-0.txt",   #Philothea: A Grecian Romance by Lydia Maria Child
+    "https://www.gutenberg.org/files/67918/67918-0.txt", #Little Pilgrim at Aunt Lou's by Ella Rodman Church
+    "https://www.gutenberg.org/files/11723/11723-0.txt", #Among the Trees at Elmridge by Ella Rodman Church
+    "https://www.gutenberg.org/files/11427/11427-0.txt", #A Grandmother's Recollections by Ella Rodman Church
+    "https://www.gutenberg.org/files/33647/33647-0.txt", #Alida : or, Miscellaneous sketches of occurrences during the late American war…
+    "https://www.gutenberg.org/files/67432/67432-0.txt", #An Experiment in Altruism by Margaret Pollock Sherwood
+    "https://www.gutenberg.org/files/41917/41917-0.txt", #The Confounding of Camelia by Anne Douglas Sedgwick
+    "https://www.gutenberg.org/files/42109/42109-0.txt", #The Dull Miss Archinard by Anne Douglas Sedgwick
+    "https://www.gutenberg.org/files/18052/18052-0.txt", #Medoline Selwyn's Work by Mrs. J. J. Colter
+    "https://www.gutenberg.org/files/31837/31837-0.txt", #Little Wolf: A Tale of the Western Frontier by Mary Ann Mann Cornelius
+    "https://www.gutenberg.org/files/39709/39709-0.txt", #Mariposilla: A Novel by Mary Stewart Daggett
     
 
 
