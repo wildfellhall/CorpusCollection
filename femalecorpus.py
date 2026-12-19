@@ -1173,6 +1173,32 @@ sources = [
     "https://www.gutenberg.org/files/1273/1273-0.txt",   #The Autobiography of a Slander by Edna Lyall
     "https://www.gutenberg.org/files/1665/1665-0.txt",   #Derrick Vaughan, Novelist by Edna Lyall
     "https://www.gutenberg.org/files/78660/78660-0.txt", #Knight-errant by Edna Lyall
+    "https://www.gutenberg.org/files/78456/78456-0.txt", #Donovan, Volume 1 (of 3) : A novel by Edna Lyall
+    "https://www.gutenberg.org/files/78457/78457-0.txt", #Donovan, Volume 2 (of 3) : A novel by Edna Lyall
+    "https://www.gutenberg.org/files/78458/78458-0.txt", #Donovan, Volume 3 (of 3) : A novel by Edna Lyall
+    "https://www.gutenberg.org/files/57072/57072-0.txt", #Autobiography of a Child by Hannah Lynch
+    "https://www.gutenberg.org/files/65098/65098-0.txt", #Daughters of Men by Hannah Lynch
+    "https://www.gutenberg.org/files/79755/79755-0.txt", #Twilight : A story of two villages by Annette Lyster
+    "https://www.gutenberg.org/files/76620/76620-0.txt", #Mother's golden guineas by Annette Lyster
+    "https://www.gutenberg.org/files/74427/74427-0.txt", #Clarice Egerton's life story : or, What she could by Annette Lyster
+    "https://www.gutenberg.org/files/71699/71699-0.txt", #Ralph Trulock's Christmas Roses by Annette Lyster
+    "https://www.gutenberg.org/files/71484/71484-0.txt", #Heedless Hetty by Annette Lyster
+    "https://www.gutenberg.org/files/79549/79549-0.txt", #Mrs. Rule's foundlings by Annette Lyster
+    "https://www.gutenberg.org/files/77248/77248-0.txt", #Fan's silken string by Annette Lyster
+    "https://www.gutenberg.org/files/76173/76173-0.txt", #Footprints : A story of the snow by Annette Lyster
+    "https://www.gutenberg.org/files/72020/72020-0.txt", #Janet's boys by Annette Lyster
+    "https://www.gutenberg.org/files/73812/73812-0.txt", #The boy who never lost a chance by Annette Lyster
+    "https://www.gutenberg.org/files/33055/33055-0.txt", #Her Season in Bath: A Story of Bygone Days by Emma Marshall
+    "https://www.gutenberg.org/files/33257/33257-0.txt", #Under the Mendips: A Tale by Emma Marshall
+    "https://www.gutenberg.org/files/25026/25026-0.txt", #Bristol Bells: A Story of the Eighteenth Century by Emma Marshall
+    "https://www.gutenberg.org/files/62548/62548-0.txt", #No. XIII; or, The Story of the Lost Vestal by Emma Marshall
+    "https://www.gutenberg.org/files/35455/35455-0.txt", #A Flight with the Swallows; Or, Little Dorothy's Dream by Emma Marshall
+    "https://www.gutenberg.org/files/33465/33465-0.txt", #Little Miss Joy by Emma Marshall
+    "https://www.gutenberg.org/files/23797/23797-0.txt", #A True Friend: A Novel by Adeline Sergeant
+    "https://www.gutenberg.org/files/31106/31106-0.txt", #Brooke's Daughter: A Novel by Adeline Sergeant
+    "https://www.gutenberg.org/files/31375/31375-0.txt", #Under False Pretences: A Novel by Adeline Sergeant
+    "https://www.gutenberg.org/files/30110/30110-0.txt", #Name and Fame: A Novel by Adeline Sergeant
+    "https://www.gutenberg.org/files/31984/31984-0.txt", #A Life Sentence: A Novel by Adeline Sergeant
 
 
 ]
