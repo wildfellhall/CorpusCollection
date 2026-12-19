@@ -1205,6 +1205,14 @@ sources = [
     "https://www.gutenberg.org/files/76289/76289-0.txt", #The breath of slander : or, Virtue triumphs by Ida Reade Allen
     "https://www.gutenberg.org/files/77537/77537-0.txt", #Heart to heart : or, A race for love by Ida Reade Allen
     "https://www.gutenberg.org/files/20525/20525-0.txt", #Isabel Leicester : a romance by Maude Alma
+    "https://www.gutenberg.org/files/17913/17913-0.txt", #Clemence : the schoolmistress of Waveland by Retta B. Babcock
+    "https://www.gutenberg.org/files/67809/67809-0.txt", #The Climbers by Lizzie Bates
+    "https://www.gutenberg.org/files/67150/67150-0.txt", #"Bobbie", a Story of the Confederacy by Kate Langley Bosher
+    "https://www.gutenberg.org/files/15244/15244-0.txt", #Lewie; Or, The Bended Twig by Sarah H. Bradford
+    "https://www.gutenberg.org/files/54490/54490-0.txt", #Sweet Clover: A Romance of the White City by Clara Louise Burnham
+    "https://www.gutenberg.org/files/36313/36313-0.txt", #Witch Winnie's Mystery, or The Old Oak Cabinet: The Story of a King's Daughter
+    "https://www.gutenberg.org/files/34551/34551-0.txt", #Witch Winnie: The Story of a "King's Daughter" by Elizabeth W. Champney
+
     
 
 
