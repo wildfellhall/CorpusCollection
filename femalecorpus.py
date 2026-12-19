@@ -1224,6 +1224,10 @@ sources = [
     "https://www.gutenberg.org/files/18052/18052-0.txt", #Medoline Selwyn's Work by Mrs. J. J. Colter
     "https://www.gutenberg.org/files/31837/31837-0.txt", #Little Wolf: A Tale of the Western Frontier by Mary Ann Mann Cornelius
     "https://www.gutenberg.org/files/39709/39709-0.txt", #Mariposilla: A Novel by Mary Stewart Daggett
+    "https://www.gutenberg.org/files/18478/18478-0.txt", #John Ward, Preacher by Margaret Wade Campbell Deland
+    "https://www.gutenberg.org/files/53579/53579-0.txt", #The Wisdom of Fools by Margaret Wade Campbell Deland
+    "https://www.gutenberg.org/files/34232/34232-0.txt", #From Kingdom to Colony by Mary Devereux
+    "https://www.gutenberg.org/files/15402/15402-0.txt", #What Answer? by Anna E. Dickinson
     
 
 
