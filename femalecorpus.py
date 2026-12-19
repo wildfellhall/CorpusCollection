@@ -1204,6 +1204,7 @@ sources = [
     "https://www.gutenberg.org/files/56696/56696-0.txt", #Arqtiq: A Study of the Marvels at the North Pole by Anna Adolph
     "https://www.gutenberg.org/files/76289/76289-0.txt", #The breath of slander : or, Virtue triumphs by Ida Reade Allen
     "https://www.gutenberg.org/files/77537/77537-0.txt", #Heart to heart : or, A race for love by Ida Reade Allen
+    "https://www.gutenberg.org/files/20525/20525-0.txt", #Isabel Leicester : a romance by Maude Alma
     
 
 
