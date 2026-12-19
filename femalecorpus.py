@@ -1199,6 +1199,12 @@ sources = [
     "https://www.gutenberg.org/files/31375/31375-0.txt", #Under False Pretences: A Novel by Adeline Sergeant
     "https://www.gutenberg.org/files/30110/30110-0.txt", #Name and Fame: A Novel by Adeline Sergeant
     "https://www.gutenberg.org/files/31984/31984-0.txt", #A Life Sentence: A Novel by Adeline Sergeant
+    "https://www.gutenberg.org/files/69984/69984-0.txt", #The mystery of Central Park : A novel by Nellie Bly
+    "https://www.gutenberg.org/files/16144/16144-0.txt", #Harry by Fanny Wheeler Hart
+    "https://www.gutenberg.org/files/56696/56696-0.txt", #Arqtiq: A Study of the Marvels at the North Pole by Anna Adolph
+    "https://www.gutenberg.org/files/76289/76289-0.txt", #The breath of slander : or, Virtue triumphs by Ida Reade Allen
+    "https://www.gutenberg.org/files/77537/77537-0.txt", #Heart to heart : or, A race for love by Ida Reade Allen
+    
 
 
 ]
