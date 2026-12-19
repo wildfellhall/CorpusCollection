@@ -1148,6 +1148,31 @@ sources = [
     "https://www.gutenberg.org/files/77532/77532-0.txt", #Bessie and the squirrels by Madeline Leslie
     "https://www.gutenberg.org/files/73659/73659-0.txt", #Lily's birthday by Madeline Leslie
     "https://www.gutenberg.org/files/74545/74545-0.txt", #The golden rule by Madeline Leslie
+    "https://www.gutenberg.org/files/70977/70977-0.txt", #Good for evil : or, Rose Cottage by Madeline Leslie
+    "https://www.gutenberg.org/files/72640/72640-0.txt", #The pearl of patience : Or, Maurice, and Kitty Maynard by Madeline Leslie
+    "https://www.gutenberg.org/files/71493/71493-0.txt", #Diligent Dick : or, the young farmer by Madeline Leslie
+    "https://www.gutenberg.org/files/72019/72019-0.txt", #Frankie's dog Tony by Madeline Leslie
+    "https://www.gutenberg.org/files/73637/73637-0.txt", #White and black lies : Or, truth better than falsehood by Madeline Leslie
+    "https://www.gutenberg.org/files/76354/76354-0.txt", #The breach of trust : or, The professor and possessor of piety by Madeline Leslie
+    "https://www.gutenberg.org/files/71245/71245-0.txt", #The new buggy by Madeline Leslie
+    "https://www.gutenberg.org/files/57447/57447-0.txt", #The Romance of a Shop by Amy Levy
+    "https://www.gutenberg.org/files/74419/74419-0.txt", #Reuben Sachs : a sketch by Amy Levy
+    "https://www.gutenberg.org/files/59990/59990-0.txt", #Miss Meredith by Amy Levy
+    "https://www.gutenberg.org/files/68274/68274-0.txt", #Neva's three lovers: a novel by Harriet Lewis
+    "https://www.gutenberg.org/files/68439/68439-0.txt", #Neva's choice by Harriet Lewis
+    "https://www.gutenberg.org/files/56426/56426-0.txt", #The Mummy! A Tale of the Twenty-Second Century by Mrs. Loudon
+    "https://www.gutenberg.org/files/44018/44018-0.txt", #First Love: A Novel. Vol. 1 of 3 by Mrs. Loudon
+    "https://www.gutenberg.org/files/56566/56566-0.txt", #First Love: A Novel. Vol. 2 of 3 by Mrs. Loudon
+    "https://www.gutenberg.org/files/56935/56935-0.txt", #First Love: A Novel. Vol. 3 of 3 by Mrs. Loudon
+    "https://www.gutenberg.org/files/35769/35769-0.txt", #Dilemmas of Pride, (Vol 1 of 3) by Mrs. Loudon
+    "https://www.gutenberg.org/files/35057/35057-0.txt", #Dilemmas of Pride, (Vol 2 of 3) by Mrs. Loudon
+    "https://www.gutenberg.org/files/35058/35058-0.txt", #Dilemmas of Pride, (Vol 3 of 3) by Mrs. Loudon
+    "https://www.gutenberg.org/files/2007/2007-0.txt",   #We Two: A Novel by Edna Lyall
+    "https://www.gutenberg.org/files/54100/54100-0.txt", #Wayfaring Men: A Novel by Edna Lyall
+    "https://www.gutenberg.org/files/55825/55825-0.txt", #A Hardy Norseman by Edna Lyall
+    "https://www.gutenberg.org/files/1273/1273-0.txt",   #The Autobiography of a Slander by Edna Lyall
+    "https://www.gutenberg.org/files/1665/1665-0.txt",   #Derrick Vaughan, Novelist by Edna Lyall
+    "https://www.gutenberg.org/files/78660/78660-0.txt", #Knight-errant by Edna Lyall
 
 
 ]
