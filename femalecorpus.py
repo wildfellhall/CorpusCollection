@@ -1261,6 +1261,13 @@ sources = [
     "https://www.gutenberg.org/files/10848/10848-0.txt", #Natalie; Or, A Gem Among the Sea-Weeds by Emma V. Hallett
     "https://www.gutenberg.org/files/69466/69466-0.txt", #A few days in Athens by Frances Wright
     "https://www.gutenberg.org/files/3465/3465-0.txt",   #Under Two Flags by Ouida
+    "https://www.gutenberg.org/files/51487/51487-0.txt", #Othmar by Ouida
+    "https://www.gutenberg.org/files/7766/7766-0.txt",   #A Dog of Flanders by Ouida
+    "https://www.gutenberg.org/files/39745/39745-0.txt", #Folle-Farine by Ouida
+    "https://www.gutenberg.org/files/49305/49305-0.txt", #Princess Napraxine, Volume 1 (of 3) by Ouida
+    "https://www.gutenberg.org/files/50836/50836-0.txt", #Princess Napraxine, Volume 2 (of 3) by Ouida
+    "https://www.gutenberg.org/files/50849/50849-0.txt", #Princess Napraxine, Volume 3 (of 3) by Ouida
+    "https://www.gutenberg.org/files/13912/13912-0.txt", #Bébée; Or, Two Little Wooden Shoes by Ouida
     
 
 
