@@ -1228,6 +1228,17 @@ sources = [
     "https://www.gutenberg.org/files/53579/53579-0.txt", #The Wisdom of Fools by Margaret Wade Campbell Deland
     "https://www.gutenberg.org/files/34232/34232-0.txt", #From Kingdom to Colony by Mary Devereux
     "https://www.gutenberg.org/files/15402/15402-0.txt", #What Answer? by Anna E. Dickinson
+    "https://www.gutenberg.org/files/68833/68833-0.txt", #The entertaining story of King Brondé, his Lily and his Rosebud by Abby Morton Diaz
+    "https://www.gutenberg.org/files/764/764-0.txt",     #Hans Brinker; Or, The Silver Skates by Mary Mapes Dodge
+    "https://www.gutenberg.org/files/28856/28856-0.txt", #Donald and Dorothy by Mary Mapes Dodge
+    "https://www.gutenberg.org/files/8083/8083-0.txt",   #The Allis Family; or, Scenes of Western Life by Velda Allis Eddy
+    "https://www.gutenberg.org/files/16741/16741-0.txt", #Aunt Phillis's Cabin; Or, Southern Life As It Is by Mary H. Eastman
+    "https://www.gutenberg.org/files/18332/18332-0.txt", #The Harvest of Years by Martha Lewis Beckwith Ewell
+    "https://www.gutenberg.org/files/34402/34402-0.txt", #Phases of an Inferior Planet by Ellen Anderson Gholson Glasgow
+    "https://www.gutenberg.org/files/54708/54708-0.txt", #Camperdown; or, News from our neighbourhood by Mary Griffith
+    "https://www.gutenberg.org/files/2385/2385-0.txt",   #Gala-Days by Gail Hamilton
+    "https://www.gutenberg.org/files/54380/54380-0.txt", #A Battle of the Books, recorded by an unknown writer for the use of authors and…
+    "https://www.gutenberg.org/files/17559/17559-0.txt", #On the Church Steps by Sarah C. Hallowell
     
 
 
