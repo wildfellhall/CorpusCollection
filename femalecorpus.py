@@ -1278,6 +1278,9 @@ sources = [
     "https://www.gutenberg.org/files/73201/73201-0.txt", #An altruist by Ouida
     "https://www.gutenberg.org/files/42093/42093-0.txt", #Morag: A Tale of the Highlands of Scotland by Janet Milne Rae
     "https://www.gutenberg.org/files/12765/12765-0.txt", #Geordie's Tryst: A Tale of Scottish Life by Janet Milne Rae
+    "https://www.gutenberg.org/files/16300/16300-0.txt", #The History of Emily Montague by Frances Brooke
+    "https://www.gutenberg.org/files/19458/19458-0.txt", #The loyalists : an historical novel, Vol. 1-3 by Jane West
+
     
 
 
