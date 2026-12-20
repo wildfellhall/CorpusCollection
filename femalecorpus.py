@@ -1258,6 +1258,9 @@ sources = [
     "https://www.gutenberg.org/files/46610/46610-0.txt", #The Pastor's Fire-side Vol. 2 (of 4) by Jane Porter
     "https://www.gutenberg.org/files/46637/46637-0.txt", #The Pastor's Fire-side Vol. 3 (of 4) by Jane Porter
     "https://www.gutenberg.org/files/46697/46697-0.txt", #The Pastor's Fire-side Vol. 4 (of 4) by Jane Porter
+    "https://www.gutenberg.org/files/10848/10848-0.txt", #Natalie; Or, A Gem Among the Sea-Weeds by Emma V. Hallett
+    "https://www.gutenberg.org/files/69466/69466-0.txt", #A few days in Athens by Frances Wright
+    "https://www.gutenberg.org/files/3465/3465-0.txt",   #Under Two Flags by Ouida
     
 
 
