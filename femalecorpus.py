@@ -1239,6 +1239,15 @@ sources = [
     "https://www.gutenberg.org/files/2385/2385-0.txt",   #Gala-Days by Gail Hamilton
     "https://www.gutenberg.org/files/54380/54380-0.txt", #A Battle of the Books, recorded by an unknown writer for the use of authors and…
     "https://www.gutenberg.org/files/17559/17559-0.txt", #On the Church Steps by Sarah C. Hallowell
+    "https://www.gutenberg.org/files/79461/79461-0.txt", #Nora; vol. 1 [of 3] by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/79462/79462-0.txt", #Nora; vol. 2 [of 3] by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/79463/79463-0.txt", #Nora; vol. 3 [of 3] by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/79388/79388-0.txt", #The two brothers; vol. 1 [of 3] by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/79389/79389-0.txt", #The two brothers; vol. 2 [of 3] by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/79390/79390-0.txt", #The two brothers; vol. 3 [of 3] by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/77990/77990-0.txt", #Violet Osborne, Volume 1 (of 3) by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/77991/77991-0.txt", #Violet Osborne, Volume 2 (of 3) by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/77992/77992-0.txt", #Violet Osborne, Volume 3 (of 3) by Lady Emily Ponsonby
     
 
 
