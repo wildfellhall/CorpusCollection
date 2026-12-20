@@ -1273,6 +1273,11 @@ sources = [
     "https://www.gutenberg.org/files/52137/52137-0.txt", #Wanda, Vol. 3 (of 3) by Ouida
     "https://www.gutenberg.org/files/69446/69446-0.txt", #The Massarenes by Ouida
     "https://www.gutenberg.org/files/79472/79472-0.txt", #In a winter city : A story of the day by Ouida
+    "https://www.gutenberg.org/files/71730/71730-0.txt", #A Provence rose by Ouida
+    "https://www.gutenberg.org/files/77040/77040-0.txt", #Le Selve by Ouida
+    "https://www.gutenberg.org/files/73201/73201-0.txt", #An altruist by Ouida
+    "https://www.gutenberg.org/files/42093/42093-0.txt", #Morag: A Tale of the Highlands of Scotland by Janet Milne Rae
+    "https://www.gutenberg.org/files/12765/12765-0.txt", #Geordie's Tryst: A Tale of Scottish Life by Janet Milne Rae
     
 
 
