@@ -1268,6 +1268,11 @@ sources = [
     "https://www.gutenberg.org/files/50836/50836-0.txt", #Princess Napraxine, Volume 2 (of 3) by Ouida
     "https://www.gutenberg.org/files/50849/50849-0.txt", #Princess Napraxine, Volume 3 (of 3) by Ouida
     "https://www.gutenberg.org/files/13912/13912-0.txt", #Bébée; Or, Two Little Wooden Shoes by Ouida
+    "https://www.gutenberg.org/files/52135/52135-0.txt", #Wanda, Vol. 1 (of 3) by Ouida
+    "https://www.gutenberg.org/files/52136/52136-0.txt", #Wanda, Vol. 2 (of 3) by Ouida
+    "https://www.gutenberg.org/files/52137/52137-0.txt", #Wanda, Vol. 3 (of 3) by Ouida
+    "https://www.gutenberg.org/files/69446/69446-0.txt", #The Massarenes by Ouida
+    "https://www.gutenberg.org/files/79472/79472-0.txt", #In a winter city : A story of the day by Ouida
     
 
 
