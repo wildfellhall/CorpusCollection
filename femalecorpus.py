@@ -1252,6 +1252,12 @@ sources = [
     "https://www.gutenberg.org/files/79324/79324-0.txt", #Clare Abbey, volume 2 (of 2) : or, the trials of youth by Lady Emily Ponsonby
     "https://www.gutenberg.org/files/43529/43529-0.txt", #Secresy; or, Ruin on the Rock by E. Fenwick
     "https://www.gutenberg.org/files/43437/43437-0.txt", #Memoirs of Miss Sidney Biddulph by Frances Chamberlaine Sheridan
+    "https://www.gutenberg.org/files/6086/6086-0.txt",   #The Scottish Chiefs by Jane Porter
+    "https://www.gutenberg.org/files/6566/6566-0.txt",   #Thaddeus of Warsaw by Jane Porter
+    "https://www.gutenberg.org/files/46570/46570-0.txt", #The Pastor's Fire-side Vol. 1 (of 4) by Jane Porter
+    "https://www.gutenberg.org/files/46610/46610-0.txt", #The Pastor's Fire-side Vol. 2 (of 4) by Jane Porter
+    "https://www.gutenberg.org/files/46637/46637-0.txt", #The Pastor's Fire-side Vol. 3 (of 4) by Jane Porter
+    "https://www.gutenberg.org/files/46697/46697-0.txt", #The Pastor's Fire-side Vol. 4 (of 4) by Jane Porter
     
 
 
