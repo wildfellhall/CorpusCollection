@@ -1248,6 +1248,10 @@ sources = [
     "https://www.gutenberg.org/files/77990/77990-0.txt", #Violet Osborne, Volume 1 (of 3) by Lady Emily Ponsonby
     "https://www.gutenberg.org/files/77991/77991-0.txt", #Violet Osborne, Volume 2 (of 3) by Lady Emily Ponsonby
     "https://www.gutenberg.org/files/77992/77992-0.txt", #Violet Osborne, Volume 3 (of 3) by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/79321/79321-0.txt", #Clare Abbey, volume 1 (of 2) : or, the trials of youth by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/79324/79324-0.txt", #Clare Abbey, volume 2 (of 2) : or, the trials of youth by Lady Emily Ponsonby
+    "https://www.gutenberg.org/files/43529/43529-0.txt", #Secresy; or, Ruin on the Rock by E. Fenwick
+    "https://www.gutenberg.org/files/43437/43437-0.txt", #Memoirs of Miss Sidney Biddulph by Frances Chamberlaine Sheridan
     
 
 
