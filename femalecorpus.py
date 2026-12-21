@@ -1305,6 +1305,12 @@ sources = [
     "https://www.gutenberg.org/files/70479/70479-0.txt", #Geoffrey's victory; or, the double deception by Mrs. Georgie Sheldon
     "https://www.gutenberg.org/files/64559/64559-0.txt", #The Magic Cameo: A Love Story by Mrs. Georgie Sheldon
     "https://www.gutenberg.org/files/70696/70696-0.txt", #Stella Rosevelt : A novel by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/76066/76066-0.txt", #Wedded by fate : or, Sister Angela by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/11269/11269-0.txt", #Virgie's Inheritance by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/70862/70862-0.txt", #Earle Wayne's nobility by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/70252/70252-0.txt", #Threads gathered up : A sequel to "Virgie's Inheritance" by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/71118/71118-0.txt", #Brownie's triumph by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/70837/70837-0.txt", #Thrice wedded, but only once a wife by Mrs. Georgie Sheldon
 
     
 
