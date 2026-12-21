@@ -1295,6 +1295,14 @@ sources = [
     "https://www.gutenberg.org/files/49915/49915-0.txt", #By far Euphrates : A tale by Deborah Alcock
     "https://www.gutenberg.org/files/77324/77324-0.txt", #The dark year of Dundee : A tale of the Scottish Reformation by Deborah Alcock
     "https://www.gutenberg.org/files/77308/77308-0.txt", #Under the Southern Cross : A tale of the New World by Deborah Alcock
+    "https://www.gutenberg.org/files/66602/66602-0.txt", #At the Queen's Mercy by Mabel Fuller Blodgett
+    "https://www.gutenberg.org/files/29524/29524-0.txt", #The Masked Bridal by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/19259/19259-0.txt", #His Heart's Queen by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/14427/14427-0.txt", #True Love's Reward by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/14425/14425-0.txt", #Mona; Or, The Secret of a Royal Mirror by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/38006/38006-0.txt", #The Heatherford Fortune by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/50909/50909-0.txt", #The Golden Key; Or, A Heart's Silent Worship by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/70479/70479-0.txt", #Geoffrey's victory; or, the double deception by Mrs. Georgie Sheldon
 
     
 
