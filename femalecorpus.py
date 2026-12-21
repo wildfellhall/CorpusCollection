@@ -43,6 +43,7 @@ sources = [
     "https://www.gutenberg.org/files/8384/8384-0.txt",   #Pauline's Passion and Punishment by Louisa May Alcott
     "https://www.gutenberg.org/files/34920/34920-0.txt", #Silver Pitchers: and Independence, a Centennial Love Story by Louisa May Alcott
     "https://www.gutenberg.org/files/8694/8694-0.txt",   #The Abbot's Ghost, or Maurice Treherne's Temptation: A Christmas Story by Alcott
+    "https://www.gutenberg.org/files/8188/8188-0.txt",   #The Mysterious Key and What It Opened by Louisa May Alcott
     "https://www.gutenberg.org/files/84/84-0.txt",       #Frankenstein; or, the modern prometheus by Mary Wollstonecraft Shelley
     "https://www.gutenberg.org/files/18247/18247-0.txt", #The Last Man by Mary Wollstonecraft Shelley
     "https://www.gutenberg.org/files/64329/64329-0.txt", #Falkner: A Novel by Mary Wollstonecraft Shelley
