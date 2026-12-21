@@ -1280,6 +1280,9 @@ sources = [
     "https://www.gutenberg.org/files/12765/12765-0.txt", #Geordie's Tryst: A Tale of Scottish Life by Janet Milne Rae
     "https://www.gutenberg.org/files/16300/16300-0.txt", #The History of Emily Montague by Frances Brooke
     "https://www.gutenberg.org/files/19458/19458-0.txt", #The loyalists : an historical novel, Vol. 1-3 by Jane West
+    "https://www.gutenberg.org/files/40405/40405-0.txt", #Mary Seaham: A Novel. Volume 1 of 3 by Mrs. Grey
+    "https://www.gutenberg.org/files/40406/40406-0.txt", #Mary Seaham: A Novel. Volume 2 of 3 by Mrs. Grey
+    "https://www.gutenberg.org/files/40407/40407-0.txt", #Mary Seaham: A Novel. Volume 3 of 3 by Mrs. Grey
 
     
 
