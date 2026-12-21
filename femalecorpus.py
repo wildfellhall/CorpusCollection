@@ -38,6 +38,11 @@ sources = [
     "https://www.gutenberg.org/files/2786/2786-0.txt",   #Jack and Jill by Louisa May Alcott
     "https://www.gutenberg.org/files/2788/2788-0.txt",   #Little Men: Life at Plumfield With Jo's Boys by Louisa May Alcott
     "https://www.gutenberg.org/files/3499/3499-0.txt",   #Jo's Boys by Louisa May Alcott
+    "https://www.gutenberg.org/files/8677/8677-0.txt",   #Behind a Mask; or, a Woman's Power by Louisa May Alcott
+    "https://www.gutenberg.org/files/3795/3795-0.txt",   #Under the Lilacs by Louisa May Alcott
+    "https://www.gutenberg.org/files/8384/8384-0.txt",   #Pauline's Passion and Punishment by Louisa May Alcott
+    "https://www.gutenberg.org/files/34920/34920-0.txt", #Silver Pitchers: and Independence, a Centennial Love Story by Louisa May Alcott
+    "https://www.gutenberg.org/files/8694/8694-0.txt",   #The Abbot's Ghost, or Maurice Treherne's Temptation: A Christmas Story by Alcott
     "https://www.gutenberg.org/files/84/84-0.txt",       #Frankenstein; or, the modern prometheus by Mary Wollstonecraft Shelley
     "https://www.gutenberg.org/files/18247/18247-0.txt", #The Last Man by Mary Wollstonecraft Shelley
     "https://www.gutenberg.org/files/64329/64329-0.txt", #Falkner: A Novel by Mary Wollstonecraft Shelley
