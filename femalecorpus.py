@@ -1283,6 +1283,7 @@ sources = [
     "https://www.gutenberg.org/files/40405/40405-0.txt", #Mary Seaham: A Novel. Volume 1 of 3 by Mrs. Grey
     "https://www.gutenberg.org/files/40406/40406-0.txt", #Mary Seaham: A Novel. Volume 2 of 3 by Mrs. Grey
     "https://www.gutenberg.org/files/40407/40407-0.txt", #Mary Seaham: A Novel. Volume 3 of 3 by Mrs. Grey
+    "https://www.gutenberg.org/files/49663/49663-0.txt", #Adonijah: A Tale of the Jewish Dispersion. by Jane Margaret Strickland
 
     
 
