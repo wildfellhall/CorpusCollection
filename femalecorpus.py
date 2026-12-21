@@ -1303,6 +1303,8 @@ sources = [
     "https://www.gutenberg.org/files/38006/38006-0.txt", #The Heatherford Fortune by Mrs. Georgie Sheldon
     "https://www.gutenberg.org/files/50909/50909-0.txt", #The Golden Key; Or, A Heart's Silent Worship by Mrs. Georgie Sheldon
     "https://www.gutenberg.org/files/70479/70479-0.txt", #Geoffrey's victory; or, the double deception by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/64559/64559-0.txt", #The Magic Cameo: A Love Story by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/70696/70696-0.txt", #Stella Rosevelt : A novel by Mrs. Georgie Sheldon
 
     
 
