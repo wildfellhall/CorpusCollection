@@ -1290,6 +1290,11 @@ sources = [
     "https://www.gutenberg.org/files/40406/40406-0.txt", #Mary Seaham: A Novel. Volume 2 of 3 by Mrs. Grey
     "https://www.gutenberg.org/files/40407/40407-0.txt", #Mary Seaham: A Novel. Volume 3 of 3 by Mrs. Grey
     "https://www.gutenberg.org/files/49663/49663-0.txt", #Adonijah: A Tale of the Jewish Dispersion. by Jane Margaret Strickland
+    "https://www.gutenberg.org/files/44262/44262-0.txt", #The Spanish brothers : A tale of the sixteenth century by Deborah Alcock
+    "https://www.gutenberg.org/files/49782/49782-0.txt", #The Czar : A tale of the time of the first Napoleon by Deborah Alcock
+    "https://www.gutenberg.org/files/49915/49915-0.txt", #By far Euphrates : A tale by Deborah Alcock
+    "https://www.gutenberg.org/files/77324/77324-0.txt", #The dark year of Dundee : A tale of the Scottish Reformation by Deborah Alcock
+    "https://www.gutenberg.org/files/77308/77308-0.txt", #Under the Southern Cross : A tale of the New World by Deborah Alcock
 
     
 
