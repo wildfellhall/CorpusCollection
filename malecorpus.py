@@ -225,5 +225,31 @@ sources = [
     "https://www.gutenberg.org/cache/epub/33913/pg33913.txt", #The Wonderful Visit by H. G. Wells
     "https://www.gutenberg.org/cache/epub/9659/pg9659.txt",   #The Gentleman from Indiana by Booth Tarkington
     "https://www.gutenberg.org/cache/epub/3025/pg3025.txt",   #A Mountain Europa by Jr. John Fox
+    "https://www.gutenberg.org/cache/epub/1684/pg1684.txt",   #The Egoist: A Comedy in Narrative by George Meredith
+    "https://www.gutenberg.org/cache/epub/4443/pg4443.txt",   #Vittoria — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4460/pg4460.txt",   #Beauchamp's Career — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4452/pg4452.txt",   #The Adventures of Harry Richmond — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4412/pg4412.txt",   #The Ordeal of Richard Feverel — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4476/pg4476.txt",   #One of Our Conquerors — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4434/pg4434.txt",   #Evan Harrington — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4488/pg4488.txt",   #The Amazing Marriage — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4420/pg4420.txt",   #Sandra Belloni (originally Emilia in England) — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4470/pg4470.txt",   #Diana of the Crossways — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4426/pg4426.txt",   #Rhoda Fleming — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4482/pg4482.txt",   #Lord Ormont and His Aminta — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4405/pg4405.txt",   #The Shaving of Shagpat; an Arabian entertainment — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4464/pg4464.txt",   #The Tragic Comedians: A Study in a Well-known Story — Complete by George Meredith
+    "https://www.gutenberg.org/cache/epub/4494/pg4494.txt",   #The Tale of Chloe: An Episode in the History of Beau Beamish by George Meredith
+    "https://www.gutenberg.org/cache/epub/4492/pg4492.txt",   #Farina by George Meredith
+    "https://www.gutenberg.org/cache/epub/4495/pg4495.txt",   #The House on the Beach: A Realistic Tale by George Meredith
+    "https://www.gutenberg.org/cache/epub/308/pg308.txt",     #Three men in a boat (to say nothing of the dog) by Jerome K. Jerome
+    "https://www.gutenberg.org/cache/epub/2037/pg2037.txt",   #Novel Notes by Jerome K. Jerome
+    "https://www.gutenberg.org/cache/epub/40014/pg40014.txt", #John Burnet of Barns: A Romance by John Buchan
+    "https://www.gutenberg.org/cache/epub/46345/pg46345.txt", #Sir Quixote of the Moors by John Buchan
+    "https://www.gutenberg.org/cache/epub/2075/pg2075.txt",   #Crotchet Castle by Thomas Love Peacock
+    "https://www.gutenberg.org/cache/epub/21514/pg21514.txt", #Gryll Grange by Thomas Love Peacock
+    "https://www.gutenberg.org/cache/epub/966/pg966.txt",     #Maid Marian by Thomas Love Peacock
+    "https://www.gutenberg.org/cache/epub/75943/pg75943.txt", #Melincourt : or, Sir Oran Haut-Ton by Thomas Love Peacock
+    "https://www.gutenberg.org/cache/epub/24770/pg24770.txt", #A Prisoner of Morro; Or, In the Hands of the Enemy by Upton Sinclair
 
 ]
