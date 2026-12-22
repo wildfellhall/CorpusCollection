@@ -187,6 +187,17 @@ sources = [
     "https://www.gutenberg.org/cache/epub/1588/pg1588.txt",   #A Rogue's Life by Wilkie Collins
     "https://www.gutenberg.org/cache/epub/7891/pg7891.txt",   #The Dead Alive by Wilkie Collins
     "https://www.gutenberg.org/cache/epub/3634/pg3634.txt",   #The Guilty River by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/82/pg82.txt",       #Ivanhoe: A Romance by Walter Scott
+    "https://www.gutenberg.org/cache/epub/42389/pg42389.txt", #The Pirate by Walter Scott
+    "https://www.gutenberg.org/cache/epub/5998/pg5998.txt",   #Waverley; or, 'Tis sixty years since by Walter Scott
+    "https://www.gutenberg.org/cache/epub/7005/pg7005.txt",   #The Antiquary — Complete by Walter Scott
+    "https://www.gutenberg.org/cache/epub/471/pg471.txt",     #The Bride of Lammermoor by Walter Scott
+    "https://www.gutenberg.org/cache/epub/7025/pg7025.txt",   #Rob Roy — Complete by Walter Scott
+    "https://www.gutenberg.org/cache/epub/6944/pg6944.txt",   #The Heart of Mid-Lothian, Complete by Walter Scott
+    "https://www.gutenberg.org/cache/epub/1606/pg1606.txt",   #Kenilworth by Walter Scott
+    "https://www.gutenberg.org/cache/epub/2516/pg2516.txt",   #Redgauntlet: A Tale of the Eighteenth Century by Walter Scott
+    "https://www.gutenberg.org/cache/epub/1377/pg1377.txt",   #The Talisman by Walter Scott
+    "https://www.gutenberg.org/cache/epub/7853/pg7853.txt",   #Quentin Durward by Walter Scott
     
     
     
