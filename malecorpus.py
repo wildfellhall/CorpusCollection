@@ -251,5 +251,52 @@ sources = [
     "https://www.gutenberg.org/cache/epub/966/pg966.txt",     #Maid Marian by Thomas Love Peacock
     "https://www.gutenberg.org/cache/epub/75943/pg75943.txt", #Melincourt : or, Sir Oran Haut-Ton by Thomas Love Peacock
     "https://www.gutenberg.org/cache/epub/24770/pg24770.txt", #A Prisoner of Morro; Or, In the Hands of the Enemy by Upton Sinclair
+    "https://www.gutenberg.org/cache/epub/2664/pg2664.txt",   #Zanoni by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/1951/pg1951.txt",   #The Coming Race by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7684/pg7684.txt",   #Harold : the Last of the Saxon Kings — Complete by Lytton
+    "https://www.gutenberg.org/cache/epub/7671/pg7671.txt",   #What Will He Do with It? — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/1565/pg1565.txt",   #The Last Days of Pompeii by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/1396/pg1396.txt",   #Rienzi, the Last of the Roman Tribunes by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7623/pg7623.txt",   #Pelham — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7701/pg7701.txt",   #A Strange Story — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7735/pg7735.txt",   #Paul Clifford — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7605/pg7605.txt",   #The Caxtons: A Family Picture — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7749/pg7749.txt",   #The Parisians — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7727/pg7727.txt",   #The Last of the Barons — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7691/pg7691.txt",   #Lucretia — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7639/pg7639.txt",   #The Disowned — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/9774/pg9774.txt",   #Alice, or the Mysteries — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7614/pg7614.txt",   #Eugene Aram — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/9755/pg9755.txt",   #Night and Morning, Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7658/pg7658.txt",   #Kenelm Chillingly — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7630/pg7630.txt",   #Devereux — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7714/pg7714.txt",   #"My Novel" — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7649/pg7649.txt",   #Ernest Maltravers — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7756/pg7756.txt",   #Godolphin, Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/8206/pg8206.txt",   #The Pilgrims of the Rhine by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7608/pg7608.txt",   #Zicci: A Tale — Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/9761/pg9761.txt",   #Leila or, the Siege of Granada, Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/7761/pg7761.txt",   #Falkland, Complete by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/9762/pg9762.txt",   #Calderon the Courtier, a Tale by Baron Edward Bulwer Lytton Lytton
+    "https://www.gutenberg.org/cache/epub/708/pg708.txt",     #The Princess and the Goblin by George MacDonald
+    "https://www.gutenberg.org/cache/epub/325/pg325.txt",     #Phantastes: A Faerie Romance for Men and Women by George MacDonald
+    "https://www.gutenberg.org/cache/epub/225/pg225.txt",     #At the Back of the North Wind by George MacDonald
+    "https://www.gutenberg.org/cache/epub/18810/pg18810.txt", #Alec Forbes of Howglen by George MacDonald
+    "https://www.gutenberg.org/cache/epub/1640/pg1640.txt",   #Lilith: A Romance by George MacDonald
+    "https://www.gutenberg.org/cache/epub/36612/pg36612.txt", #The Princess and Curdie by George MacDonald
+    "https://www.gutenberg.org/cache/epub/2561/pg2561.txt",   #Robert Falconer by George MacDonald
+    "https://www.gutenberg.org/cache/epub/7127/pg7127.txt",   #Malcolm by George MacDonald
+    "https://www.gutenberg.org/cache/epub/2433/pg2433.txt",   #Donal Grant by George MacDonald
+    "https://www.gutenberg.org/cache/epub/2370/pg2370.txt",   #Sir Gibbie by George MacDonald
+    "https://www.gutenberg.org/cache/epub/6364/pg6364.txt",   #Warlock o' Glenwarlock: A Homely Romance by George MacDonald
+    "https://www.gutenberg.org/cache/epub/9155/pg9155.txt",   #Heather and Snow by George MacDonald
+    "https://www.gutenberg.org/cache/epub/7174/pg7174.txt",   #The Marquis of Lossie by George MacDonald
+    "https://www.gutenberg.org/cache/epub/9183/pg9183.txt",   #Wilfrid Cumbermede by George MacDonald
+    "https://www.gutenberg.org/cache/epub/5773/pg5773.txt",   #Annals of a Quiet Neighbourhood by George MacDonald
+    "https://www.gutenberg.org/cache/epub/2291/pg2291.txt",   #David Elginbrod by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8201/pg8201.txt",   #Mary Marston by George MacDonald
+    "https://www.gutenberg.org/cache/epub/9301/pg9301.txt",   #Ranald Bannerman's Boyhood by George MacDonald
+    "https://www.gutenberg.org/cache/epub/5676/pg5676.txt",   #A Double Story by George MacDonald
+    "https://www.gutenberg.org/cache/epub/12387/pg12387.txt", #Paul Faber, Surgeon by George MacDonald
 
 ]
