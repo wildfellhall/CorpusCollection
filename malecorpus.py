@@ -298,5 +298,55 @@ sources = [
     "https://www.gutenberg.org/cache/epub/9301/pg9301.txt",   #Ranald Bannerman's Boyhood by George MacDonald
     "https://www.gutenberg.org/cache/epub/5676/pg5676.txt",   #A Double Story by George MacDonald
     "https://www.gutenberg.org/cache/epub/12387/pg12387.txt", #Paul Faber, Surgeon by George MacDonald
+    "https://www.gutenberg.org/cache/epub/56176/pg56176.txt", #Guild Court: A London Story by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8886/pg8886.txt",   #A Rough Shaking by George MacDonald
+    "https://www.gutenberg.org/cache/epub/9154/pg9154.txt",   #Salted with Fire by George MacDonald
+    "https://www.gutenberg.org/cache/epub/5976/pg5976.txt",   #Thomas Wingfold, Curate by George MacDonald
+    "https://www.gutenberg.org/cache/epub/5969/pg5969.txt",   #What's Mine's Mine — Complete by George MacDonald
+    "https://www.gutenberg.org/cache/epub/9096/pg9096.txt",   #Weighed and Wanting by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8879/pg8879.txt",   #There & Back by George MacDonald
+    "https://www.gutenberg.org/cache/epub/9471/pg9471.txt",   #The Vicar's Daughter by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8562/pg8562.txt",   #The Seaboard Parish, Complete by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8902/pg8902.txt",   #The Flight of the Shadow by George MacDonald
+    "https://www.gutenberg.org/cache/epub/5753/pg5753.txt",   #St. George and St. Michael by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8944/pg8944.txt",   #The Elect Lady by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8924/pg8924.txt",   #Home Again by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8892/pg8892.txt",   #Adela Cathcart, Volume 1 by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8929/pg8929.txt",   #Adela Cathcart, Volume 2 by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8943/pg8943.txt",   #Adela Cathcart, Volume 3 by George MacDonald
+    "https://www.gutenberg.org/cache/epub/8955/pg8955.txt",   #Far Above Rubies by George MacDonald
+    "https://www.gutenberg.org/cache/epub/10093/pg10093.txt", #Gutta-Percha Willie by George MacDonald
+    "https://www.gutenberg.org/cache/epub/18859/pg18859.txt", #Cross Purposes and The Shadows by George MacDonald
+    "https://www.gutenberg.org/cache/epub/73/pg73.txt",       #The Red Badge of Courage: An Episode of the American Civil War by Stephen Crane
+    "https://www.gutenberg.org/cache/epub/19593/pg19593.txt", #The Third Violet by Stephen Crane
+    "https://www.gutenberg.org/cache/epub/2364/pg2364.txt",   #Active Service by Stephen Crane
+    "https://www.gutenberg.org/cache/epub/13515/pg13515.txt", #Bracebridge Hall, or The Humorists by Washington Irving
+    "https://www.gutenberg.org/cache/epub/6893/pg6893.txt",   #In the Quarter by Robert W. Chambers
+    "https://www.gutenberg.org/cache/epub/24181/pg24181.txt", #Lorraine: A Romance by Robert W. Chambers
+    "https://www.gutenberg.org/cache/epub/5231/pg5231.txt",   #The Way We Live Now by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/7381/pg7381.txt",   #The Eustace Diamonds by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/3045/pg3045.txt",   #The Last Chronicle of Barset by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/3409/pg3409.txt",   #Barchester Towers by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/619/pg619.txt",     #The Warden by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/3166/pg3166.txt",   #Doctor Thorne by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/5140/pg5140.txt",   #He Knew He Was Right by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/2158/pg2158.txt",   #The Prime Minister by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/19500/pg19500.txt", #Can You Forgive Her? by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/3622/pg3622.txt",   #The Duke's Children by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/23000/pg23000.txt", #Orley Farm by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/18000/pg18000.txt", #Phineas Finn by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/2860/pg2860.txt",   #Framley Parsonage by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/18640/pg18640.txt", #Phineas Redux by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/15766/pg15766.txt", #The Claverings by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/4599/pg4599.txt",   #The Small House at Allington by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/30100/pg30100.txt", #Marion Fay: A Novel by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/26001/pg26001.txt", #The Bertrams by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/25579/pg25579.txt", #Ralph the Heir by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/12234/pg12234.txt", #Mr. Scarborough's Family by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/4917/pg4917.txt",   #The Kellys and the O'Kellys by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/33500/pg33500.txt", #Ayala's Angel by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/7481/pg7481.txt",   #The Three Clerks by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/5118/pg5118.txt",   #The American Senator by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/24000/pg24000.txt", #Miss Mackenzie by Anthony Trollope
 
 ]
