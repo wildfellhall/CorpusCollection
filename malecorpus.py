@@ -348,5 +348,55 @@ sources = [
     "https://www.gutenberg.org/cache/epub/7481/pg7481.txt",   #The Three Clerks by Anthony Trollope
     "https://www.gutenberg.org/cache/epub/5118/pg5118.txt",   #The American Senator by Anthony Trollope
     "https://www.gutenberg.org/cache/epub/24000/pg24000.txt", #Miss Mackenzie by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/26541/pg26541.txt", #The Vicar of Bullhampton by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/5897/pg5897.txt",   #Castle Richmond by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/31274/pg31274.txt", #Lady Anna by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/11643/pg11643.txt", #John Caldigate by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/27067/pg27067.txt", #The Fixed Period by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/30606/pg30606.txt", #The Landleaguers by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/4969/pg4969.txt",   #The Belton Estate by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/29000/pg29000.txt", #The Macdermots of Ballycloran by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/29828/pg29828.txt", #Is He Popenjoy? by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/34000/pg34000.txt", #Rachel Ray by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/25001/pg25001.txt", #An Old Man's Love by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/27533/pg27533.txt", #The Struggles of Brown, Jones, and Robinson by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/5709/pg5709.txt",   #La Vendée by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/26002/pg26002.txt", #Linda Tressel by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/5642/pg5642.txt",   #Harry Heathcote of Gangoil: A Tale of Australian Bush-Life by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/16804/pg16804.txt", #An Eye for an Eye by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/27712/pg27712.txt", #Sir Harry Hotspur of Humblethwaite by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/22000/pg22000.txt", #Kept in the Dark by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/8897/pg8897.txt",   #Nina Balatka by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/24103/pg24103.txt", #Cousin Henry by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/21847/pg21847.txt", #Dr. Wortle's School by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/5202/pg5202.txt",   #The Golden Lion of Granpere by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/3700/pg3700.txt",   #The Courtship of Susan Bell by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/3720/pg3720.txt",   #Returning Home by Anthony Trollope
+    "https://www.gutenberg.org/cache/epub/154/pg154.txt",     #The Rise of Silas Lapham by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/8203/pg8203.txt",   #A Modern Instance by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/4600/pg4600.txt",   #A Hazard of New Fortunes — Complete by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/3374/pg3374.txt",   #The Entire March Family Trilogy by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/7359/pg7359.txt",   #Indian Summer by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/4645/pg4645.txt",   #The Landlord at Lion's Head — Complete by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/7797/pg7797.txt",   #The Lady of the Aroostook by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/22297/pg22297.txt", #The Coast of Bohemia by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/30108/pg30108.txt", #The Quality of Mercy by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/3404/pg3404.txt",   #April Hopes by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/3364/pg3364.txt",   #Dr. Breen's Practice by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/4270/pg4270.txt",   #Ragged Lady — Complete by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/7410/pg7410.txt",   #The Minister's Charge; Or, The Apprenticeship of Lemuel Barker by Howells
+    "https://www.gutenberg.org/cache/epub/8449/pg8449.txt",   #A Traveler from Altruria: Romance by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/7839/pg7839.txt",   #A Foregone Conclusion by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/7502/pg7502.txt",   #Annie Kilburn : a Novel by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/18555/pg18555.txt", #A Chance Acquaintance by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/20225/pg20225.txt", #The Story of a Play by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/66584/pg66584.txt", #The World of Chance by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/28727/pg28727.txt", #A Boy's Town by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/3051/pg3051.txt",   #An Open-Eyed Conspiracy; An Idyl of Saratoga by William Dean Howells
+    "https://www.gutenberg.org/cache/epub/521/pg521.txt",     #The Life and Adventures of Robinson Crusoe by Daniel Defoe
+    "https://www.gutenberg.org/cache/epub/376/pg376.txt",     #A Journal of the Plague Year by Daniel Defoe
+    "https://www.gutenberg.org/cache/epub/370/pg370.txt",     #The Fortunes and Misfortunes of the Famous Moll Flanders by Daniel Defoe
+    "https://www.gutenberg.org/cache/epub/561/pg561.txt",     #The Further Adventures of Robinson Crusoe by Daniel Defoe
+    "https://www.gutenberg.org/cache/epub/30344/pg30344.txt", #The Fortunate Mistress (Parts 1 and 2) by Daniel Defoe
 
 ]
