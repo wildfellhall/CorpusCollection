@@ -1,38 +1,3 @@
-"""
-Extremely inchoate and missing several key sources. 
-
-Deprecated version: 
-sources = [
-    "https://www.gutenberg.org/files/98/98-0.txt", #A Tale of Two Cities
-    "https://www.gutenberg.org/files/1400/1400-0.txt", #Great Expectations
-    "https://www.gutenberg.org/files/46/46-0.txt", #A Christmas Carol
-    "https://www.gutenberg.org/files/1023/1023-0.txt", #Bleak House
-    "https://www.gutenberg.org/files/730/730-0.txt", #Oliver Twist
-    "https://www.gutenberg.org/files/766/766-0.txt", #David Copperfield
-    "https://www.gutenberg.org/files/786/786-0.txt", #Hard Times
-    "https://www.gutenberg.org/files/564/564-0.txt", #The Mystery of Edwin Drood
-    "https://www.gutenberg.org/files/345/345-0.txt", #Dracula
-    "https://www.gutenberg.org/files/110/110-0.txt", #Tess of the D'Urbervilles
-    "https://www.gutenberg.org/files/107/107-0.txt", #Far From the Madding Crowd
-    "https://www.gutenberg.org/files/174/174-0.txt", #The Picture of Dorian Gray
-    "https://www.gutenberg.org/files/2701/2701-0.txt", #Moby Dick
-    "https://www.gutenberg.org/files/43/43-0.txt", #The Strange case of Dr. Jekyll and Mr. Hyde
-    "https://www.gutenberg.org/files/1661/1661-0.txt", #The Adventures of Sherlock Holmes
-    "https://www.gutenberg.org/files/76/76-0.txt", #Adventures of Huckleberry Finn
-    "https://www.gutenberg.org/files/74/74-0.txt", #The Adventures of Tom Sawyer
-    "https://www.gutenberg.org/files/25344/25344-0.txt", #The Scarlett Letter
-    "https://www.gutenberg.org/files/244/244-0.txt", #A Study in Scarlett
-    "https://www.gutenberg.org/files/219/219-0.txt", #Heart of Darkness
-    "https://www.gutenberg.org/files/120/120-0.txt", #Treasure Island
-    "https://www.gutenberg.org/files/1998/1998-0.txt", #Thus Spake Zarathustra:..
-    "https://www.gutenberg.org/files/209/209-0.txt", #The Turn of the Screw
-    "https://www.gutenberg.org/files/208/208-0.txt", #Daisy Miller
-    "https://www.gutenberg.org/files/2097/2097-0.txt", #The Sign of the Four
-    "https://www.gutenberg.org/files/35/35-0.txt", #The Time Machine
-    "https://www.gutenberg.org/files/36/36-0.txt", #The War of the Worlds
-    "https://www.gutenberg.org/files/599/599-0.txt", #Vanity Fair
-]
-"""
 sources = [
     "https://www.gutenberg.org/cache/epub/98/pg98.txt",       #A Tale of Two Cities by Charles Dickens
     "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",   #Great Expectations by Charles Dickens
@@ -198,8 +163,22 @@ sources = [
     "https://www.gutenberg.org/cache/epub/2516/pg2516.txt",   #Redgauntlet: A Tale of the Eighteenth Century by Walter Scott
     "https://www.gutenberg.org/cache/epub/1377/pg1377.txt",   #The Talisman by Walter Scott
     "https://www.gutenberg.org/cache/epub/7853/pg7853.txt",   #Quentin Durward by Walter Scott
-    
-    
-    
-    
+    "https://www.gutenberg.org/cache/epub/6406/pg6406.txt",   #The Monastery by Walter Scott
+    "https://www.gutenberg.org/cache/epub/6941/pg6941.txt",   #Old Mortality, Complete by Walter Scott
+    "https://www.gutenberg.org/cache/epub/5950/pg5950.txt",   #The Fortunes of Nigel by Walter Scott
+    "https://www.gutenberg.org/cache/epub/5999/pg5999.txt",   #Guy Mannering; or, The Astrologer — Complete by Walter Scott
+    "https://www.gutenberg.org/cache/epub/7987/pg7987.txt",   #The Fair Maid of Perth; Or, St. Valentine's Day by Walter Scott
+    "https://www.gutenberg.org/cache/epub/2034/pg2034.txt",   #Waverley; or, 'Tis sixty years since by Walter Scott
+    "https://www.gutenberg.org/cache/epub/5959/pg5959.txt",   #Peveril of the Peak by Walter Scott
+    "https://www.gutenberg.org/cache/epub/6407/pg6407.txt",   #The Abbot by Walter Scott
+    "https://www.gutenberg.org/cache/epub/20749/pg20749.txt", #St. Ronan's Well by Walter Scott
+    "https://www.gutenberg.org/cache/epub/9785/pg9785.txt",   #Woodstock; or, the Cavalier by Walter Scott
+    "https://www.gutenberg.org/cache/epub/1461/pg1461.txt",   #A Legend of Montrose by Walter Scott
+    "https://www.gutenberg.org/cache/epub/6490/pg6490.txt",   #The Betrothed by Walter Scott
+    "https://www.gutenberg.org/cache/epub/1460/pg1460.txt",   #The Black Dwarf by Walter Scott
+    "https://www.gutenberg.org/cache/epub/43678/pg43678.txt", #Anne of Geierstein; Or, The Maiden of the Mist. Volume 1 (of 2) by Walter Scott
+    "https://www.gutenberg.org/cache/epub/44247/pg44247.txt", #Anne of Geierstein; Or, The Maiden of the Mist. Volume 2 (of 2) by Walter Scott
+    "https://www.gutenberg.org/cache/epub/6428/pg6428.txt",   #The Surgeon's Daughter by Walter Scott
+    "https://www.gutenberg.org/cache/epub/6011/pg6011.txt",   #The Little Lady of Lagunitas: A Franco-Californian Romance by Richard Savage
+    "https://www.gutenberg.org/cache/epub/5972/pg5972.txt",   #A Fascinating Traitor: An Anglo-Indian Story by Richard Savage
 ]
