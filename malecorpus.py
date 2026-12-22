@@ -152,6 +152,41 @@ sources = [
     "https://www.gutenberg.org/cache/epub/7529/pg7529.txt",   #The Reverberator by Henry James
     "https://www.gutenberg.org/cache/epub/64599/pg64599.txt", #The Princess Casamassima: A Novel by Henry James
     "https://www.gutenberg.org/cache/epub/2720/pg2720.txt",   #The Pension Beaurepas by Henry James
+    "https://www.gutenberg.org/cache/epub/2720/pg2720.txt",   #Nona Vincent by Henry James
+    "https://www.gutenberg.org/cache/epub/2299/pg2299.txt",   #Pandora by Henry James
+    "https://www.gutenberg.org/cache/epub/2869/pg2869.txt",   #The Point of View by Henry James
+    "https://www.gutenberg.org/cache/epub/21771/pg21771.txt", #Georgina's Reasons by Henry James
+    "https://www.gutenberg.org/cache/epub/72355/pg72355.txt", #Watch and ward by Henry James
+    "https://www.gutenberg.org/cache/epub/2716/pg2716.txt",   #Sir Dominick Ferrand by Henry James
+    "https://www.gutenberg.org/cache/epub/2719/pg2719.txt",   #Greville Fane by Henry James
+    "https://www.gutenberg.org/cache/epub/65481/pg65481.txt", #Gabrielle de Bergerac by Henry James
+    "https://www.gutenberg.org/cache/epub/583/pg583.txt",     #The Woman in White by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/155/pg155.txt",     #The Moonstone by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1438/pg1438.txt",   #No Name by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1895/pg1895.txt",   #Armadale by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/170/pg170.txt",     #The Haunted Hotel: A Mystery of Modern Venice by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1622/pg1622.txt",   #The Law and the Lady by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1917/pg1917.txt",   #The Queen of Hearts by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1586/pg1586.txt",   #Man and Wife by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/3632/pg3632.txt",   #Poor Miss Finch by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/7893/pg7893.txt",   #Hide and Seek by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/43092/pg43092.txt", #The Dead Secret: A Novel by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/7892/pg7892.txt",   #Heart and Science: A Story of the Present Time by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1627/pg1627.txt",   #The Evil Genius: A Domestic Story by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1623/pg1623.txt",   #The New Magdalen by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/4605/pg4605.txt",   #Basil by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/3633/pg3633.txt",   #Jezebel's Daughter by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1587/pg1587.txt",   #The Black Robe by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/7894/pg7894.txt",   #The Fallen Leaves by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/3606/pg3606.txt",   #Antonina; Or, The Fall of Rome by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1628/pg1628.txt",   #My Lady's Money by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1624/pg1624.txt",   #The Two Destinies by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1975/pg1975.txt",   #The Legacy of Cain by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1621/pg1621.txt",   #Miss or Mrs.? by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1629/pg1629.txt",   #"I Say No" by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/1588/pg1588.txt",   #A Rogue's Life by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/7891/pg7891.txt",   #The Dead Alive by Wilkie Collins
+    "https://www.gutenberg.org/cache/epub/3634/pg3634.txt",   #The Guilty River by Wilkie Collins
     
     
     
