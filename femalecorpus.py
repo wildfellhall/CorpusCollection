@@ -1311,6 +1311,8 @@ sources = [
     "https://www.gutenberg.org/files/70252/70252-0.txt", #Threads gathered up : A sequel to "Virgie's Inheritance" by Mrs. Georgie Sheldon
     "https://www.gutenberg.org/files/71118/71118-0.txt", #Brownie's triumph by Mrs. Georgie Sheldon
     "https://www.gutenberg.org/files/70837/70837-0.txt", #Thrice wedded, but only once a wife by Mrs. Georgie Sheldon
+    "https://www.gutenberg.org/files/43465/43465-0.txt", #The Kangaroo Hunters; Or, Adventures in the Bush by active 19th century Anne Bowman
+    "https://www.gutenberg.org/files/4794/4794-0.txt",   #Dawn by Mrs. H. A. Adams
 
     
 
