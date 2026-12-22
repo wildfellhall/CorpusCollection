@@ -181,4 +181,21 @@ sources = [
     "https://www.gutenberg.org/cache/epub/6428/pg6428.txt",   #The Surgeon's Daughter by Walter Scott
     "https://www.gutenberg.org/cache/epub/6011/pg6011.txt",   #The Little Lady of Lagunitas: A Franco-Californian Romance by Richard Savage
     "https://www.gutenberg.org/cache/epub/5972/pg5972.txt",   #A Fascinating Traitor: An Anglo-Indian Story by Richard Savage
+    "https://www.gutenberg.org/cache/epub/71751/pg71751.txt", #In the swim : A story of currents and under-currents in gayest New York by Savage
+    "https://www.gutenberg.org/cache/epub/110/pg110.txt",     #Tess of the d'Urbervilles: A Pure Woman by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/107/pg107.txt",     #Far from the Madding Crowd by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/153/pg153.txt",     #Jude the Obscure by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/143/pg143.txt",     #The Mayor of Casterbridge by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/122/pg122.txt",     #The Return of the Native by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/224/pg224.txt",     #A pair of blue eyes by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/482/pg482.txt",     #The Woodlanders by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/2662/pg2662.txt",   #Under the Greenwood Tree; Or, The Mellstock Quire by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/3044/pg3044.txt",   #Desperate Remedies by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/3146/pg3146.txt",   #Two on a Tower by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/17500/pg17500.txt", #The Return of the Native by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/2864/pg2864.txt",   #The Trumpet-Major by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/3326/pg3326.txt",   #The Well-Beloved: A Sketch of a Temperament by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/3258/pg3258.txt",   #A Laodicean : A Story of To-day by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/3469/pg3469.txt",   #The Hand of Ethelberta: A Comedy in Chapters by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/2996/pg2996.txt",   #The Romantic Adventures of a Milkmaid by Thomas Hardy
 ]
