@@ -198,4 +198,32 @@ sources = [
     "https://www.gutenberg.org/cache/epub/3258/pg3258.txt",   #A Laodicean : A Story of To-day by Thomas Hardy
     "https://www.gutenberg.org/cache/epub/3469/pg3469.txt",   #The Hand of Ethelberta: A Comedy in Chapters by Thomas Hardy
     "https://www.gutenberg.org/cache/epub/2996/pg2996.txt",   #The Romantic Adventures of a Milkmaid by Thomas Hardy
+    "https://www.gutenberg.org/cache/epub/11/pg11.txt",       #Alice's Adventures in Wonderland by Lewis Carroll
+    "https://www.gutenberg.org/cache/epub/12/pg12.txt",       #Through the Looking-Glass by Lewis Carroll
+    "https://www.gutenberg.org/cache/epub/620/pg620.txt",     #Sylvie and Bruno by Lewis Carroll
+    "https://www.gutenberg.org/cache/epub/244/pg244.txt",     #A Study in Scarlet by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/2097/pg2097.txt",   #The Sign of the Four by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/903/pg903.txt",     #The White Company by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/9504/pg9504.txt",   #Micah Clarke by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/13152/pg13152.txt", #The Firm of Girdlestone by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/11413/pg11413.txt", #The Refugees by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/5148/pg5148.txt",   #Rodney Stone by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/290/pg290.txt",     #The Stark Munro Letters by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/356/pg356.txt",     #Beyond the City by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/5260/pg5260.txt",   #A Duet, with an Occasional Chorus by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/8394/pg8394.txt",   #The doings of Raffles Haw by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/7964/pg7964.txt",   #The mystery of Cloomber by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/10581/pg10581.txt", #Uncle Bernac: A Memory of the Empire by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/12555/pg12555.txt", #The tragedy of the Korosko by Arthur Conan Doyle
+    "https://www.gutenberg.org/cache/epub/34243/pg34243.txt", #The Headswoman by Kenneth Grahame
+    "https://www.gutenberg.org/cache/epub/35/pg35.txt",       #The Time Machine by H. G. Wells
+    "https://www.gutenberg.org/cache/epub/36/pg36.txt",       #The war of the worlds by H. G. Wells
+    "https://www.gutenberg.org/cache/epub/5230/pg5230.txt",   #The Invisible Man: A Grotesque Romance by H. G. Wells
+    "https://www.gutenberg.org/cache/epub/159/pg159.txt",     #The island of Doctor Moreau by H. G. Wells
+    "https://www.gutenberg.org/cache/epub/775/pg775.txt",     #When the Sleeper Wakes by H. G. Wells
+    "https://www.gutenberg.org/cache/epub/1264/pg1264.txt",   #The Wheels of Chance: A Bicycling Idyll by H. G. Wells
+    "https://www.gutenberg.org/cache/epub/33913/pg33913.txt", #The Wonderful Visit by H. G. Wells
+    "https://www.gutenberg.org/cache/epub/9659/pg9659.txt",   #The Gentleman from Indiana by Booth Tarkington
+    "https://www.gutenberg.org/cache/epub/3025/pg3025.txt",   #A Mountain Europa by Jr. John Fox
+
 ]
