@@ -398,5 +398,55 @@ sources = [
     "https://www.gutenberg.org/cache/epub/370/pg370.txt",     #The Fortunes and Misfortunes of the Famous Moll Flanders by Daniel Defoe
     "https://www.gutenberg.org/cache/epub/561/pg561.txt",     #The Further Adventures of Robinson Crusoe by Daniel Defoe
     "https://www.gutenberg.org/cache/epub/30344/pg30344.txt", #The Fortunate Mistress (Parts 1 and 2) by Daniel Defoe
+    "https://www.gutenberg.org/cache/epub/6422/pg6422.txt",   #The Life, Adventures & Piracies of the Famous Captain Singleton by Daniel Defoe
+    "https://www.gutenberg.org/cache/epub/52603/pg52603.txt", #The History and Remarkable Life of the Truly Honourable Colonel Jacque,…
+    "https://www.gutenberg.org/cache/epub/12259/pg12259.txt", #Memoirs of a Cavalier by Daniel Defoe
+    "https://www.gutenberg.org/cache/epub/7089/pg7089.txt",   #The Consolidator; or, Memoirs of Sundry Transactions from the World in the Moon
+    "https://www.gutenberg.org/cache/epub/7779/pg7779.txt",   #Of Captain Mission by Daniel Defoe
+    "https://www.gutenberg.org/cache/epub/1079/pg1079.txt",   #The life and opinions of Tristram Shandy, gentleman by Laurence Sterne
+    "https://www.gutenberg.org/cache/epub/804/pg804.txt",     #A Sentimental Journey Through France and Italy by Laurence Sterne
+    "https://www.gutenberg.org/cache/epub/1906/pg1906.txt",   #Erewhon; Or, Over the Range by Samuel Butler
+    "https://www.gutenberg.org/cache/epub/6124/pg6124.txt",   #Pamela, or Virtue Rewarded by Samuel Richardson
+    "https://www.gutenberg.org/cache/epub/9296/pg9296.txt",   #Clarissa Harlowe; or the history of a young lady — Volume 1 by Samuel Richardson
+    "https://www.gutenberg.org/cache/epub/9798/pg9798.txt",   #Clarissa Harlowe; or the history of a young lady — Volume 2 by Samuel Richardson
+    "https://www.gutenberg.org/cache/epub/9881/pg9881.txt",   #Clarissa Harlowe; or the history of a young lady — Volume 3 by Samuel Richardson
+    "https://www.gutenberg.org/cache/epub/10462/pg10462.txt", #Clarissa Harlowe; or the history of a young lady — Volume 4 by Samuel Richardson
+    "https://www.gutenberg.org/cache/epub/10799/pg10799.txt", #Clarissa Harlowe; or the history of a young lady — Volume 5 by Samuel Richardson
+    "https://www.gutenberg.org/cache/epub/11364/pg11364.txt", #Clarissa Harlowe; or the history of a young lady — Volume 6 by Samuel Richardson
+    "https://www.gutenberg.org/cache/epub/11889/pg11889.txt", #Clarissa Harlowe; or the history of a young lady — Volume 7 by Samuel Richardson
+    "https://www.gutenberg.org/cache/epub/12180/pg12180.txt", #Clarissa Harlowe; or the history of a young lady — Volume 8 by Samuel Richardson
+    "https://www.gutenberg.org/cache/epub/12398/pg12398.txt", #Clarissa Harlowe; or the history of a young lady — Volume 9 by Samuel Richardson
+    "https://www.gutenberg.org/cache/epub/601/pg601.txt",     #The Monk: A Romance by M. G. Lewis
+    "https://www.gutenberg.org/cache/epub/696/pg696.txt",     #The Castle of Otranto by Horace Walpole
+    "https://www.gutenberg.org/cache/epub/2166/pg2166.txt",   #King Solomon's Mines by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/3155/pg3155.txt",   #She by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/1207/pg1207.txt",   #Nada the Lily by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/711/pg711.txt",     #Allan Quatermain by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/1848/pg1848.txt",   #Montezuma's Daughter by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/2721/pg2721.txt",   #Eric Brighteyes by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/2769/pg2769.txt",   #Cleopatra by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/6769/pg6769.txt",   #The People of the Mist by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/10892/pg10892.txt", #Dawn by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/5898/pg5898.txt",   #Jess by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/3096/pg3096.txt",   #Beatrice by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/4074/pg4074.txt",   #Swallow: A Tale of the Great Trek by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/2893/pg2893.txt",   #The Wizard by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/2713/pg2713.txt",   #Maiwa's Revenge; Or, The War of the Little Hand by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/11882/pg11882.txt", #Colonel Quaritch, V.C.: A Tale of Country Life by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/11913/pg11913.txt", #Mr. Meeson's Will by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/5764/pg5764.txt",   #Doctor Therne by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/66528/pg66528.txt", #Joan Haste by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/65901/pg65901.txt", #Heart of the World by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/65998/pg65998.txt", #The Witch's Head by H. Rider Haggard
+    "https://www.gutenberg.org/cache/epub/10148/pg10148.txt", #The Merry Adventures of Robin Hood by Howard Pyle
+    "https://www.gutenberg.org/cache/epub/1557/pg1557.txt",   #Men of Iron by Howard Pyle
+    "https://www.gutenberg.org/cache/epub/2865/pg2865.txt",   #Otto of the Silver Hand by Howard Pyle
+    "https://www.gutenberg.org/cache/epub/49985/pg49985.txt", #The Story of Jack Ballister's Fortunes by Howard Pyle
+    "https://www.gutenberg.org/cache/epub/48444/pg48444.txt", #A Modern Aladdin; or, The Wonderful Adventures of Oliver Munier by Howard Pyle
+    "https://www.gutenberg.org/cache/epub/48521/pg48521.txt", #The Price of Blood: An Extravaganza of New York Life in 1807 by Howard Pyle
+    "https://www.gutenberg.org/cache/epub/48458/pg48458.txt", #Within the Capes by Howard Pyle
+    "https://www.gutenberg.org/cache/epub/31673/pg31673.txt", #The Rose of Paradise by Howard Pyle
+    "https://www.gutenberg.org/cache/epub/169/pg169.txt",     #The Well at the World's End: A Tale by William Morris
+    "https://www.gutenberg.org/cache/epub/2885/pg2885.txt",   #The House of the Wolfings by William Morris
 
 ]
