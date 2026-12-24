@@ -448,5 +448,13 @@ sources = [
     "https://www.gutenberg.org/cache/epub/31673/pg31673.txt", #The Rose of Paradise by Howard Pyle
     "https://www.gutenberg.org/cache/epub/169/pg169.txt",     #The Well at the World's End: A Tale by William Morris
     "https://www.gutenberg.org/cache/epub/2885/pg2885.txt",   #The House of the Wolfings by William Morris
-
+    "https://www.gutenberg.org/cache/epub/3261/pg3261.txt",   #News from Nowhere; Or, An Epoch of Rest by William Morris
+    "https://www.gutenberg.org/cache/epub/2885/pg2885.txt",   #The Water of the Wondrous Isles by William Morris
+    "https://www.gutenberg.org/cache/epub/2885/pg2885.txt",   #The Roots of the Mountains by William Morris
+    "https://www.gutenberg.org/cache/epub/2885/pg2885.txt",   #The Wood Beyond the World by William Morris
+    "https://www.gutenberg.org/cache/epub/234/pg234.txt",     #Child Christopher and Goldilind the Fair by William Morris
+    "https://www.gutenberg.org/cache/epub/357/pg357.txt",     #A Dream of John Ball; and, A King's Lesson by William Morris
+    "https://www.gutenberg.org/cache/epub/25547/pg25547.txt", #The Sundering Flood by William Morris
+    "https://www.gutenberg.org/cache/epub/2565/pg2565.txt",   #The Story of the Glittering Plain by William Morris
+    "https://www.gutenberg.org/cache/epub/15948/pg15948.txt", #The Hollow Land by William Morris
 ]
