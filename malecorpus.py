@@ -457,4 +457,46 @@ sources = [
     "https://www.gutenberg.org/cache/epub/25547/pg25547.txt", #The Sundering Flood by William Morris
     "https://www.gutenberg.org/cache/epub/2565/pg2565.txt",   #The Story of the Glittering Plain by William Morris
     "https://www.gutenberg.org/cache/epub/15948/pg15948.txt", #The Hollow Land by William Morris
+    "https://www.gutenberg.org/cache/epub/646/pg646.txt",     #The Coral Island: A Tale of the Pacific Ocean by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23493/pg23493.txt", #Under the Waves: Diving in Deep Waters by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/6357/pg6357txt",    #Snowflakes and Sunbeams; Or, The Young Fur-traders: A Tale of the Far North
+    "https://www.gutenberg.org/cache/epub/15348/pg15348.txt", #Blown to Bits; or, The Lonely Man of Rakata by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21758/pg21758.txt", #Hudson Bay by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21747/pg21747.txt", #The Lonely Island: The Refuge of the Mutineers by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21721/pg21721.txt", #The Coral Island by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21740/pg21740.txt", #The Iron Horse by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21694/pg21694.txt", #The Prairie Chief by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21733/pg21733.txt", #The Giant of the North: Pokings Round the Pole by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21748/pg21748.txt", #Black Ivory by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21733/pg21733.txt", #The Giant of the North: Pokings Round the Pole by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/11602/pg11602.txt", #The World of Ice by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21716/pg21716.txt", #The Battery and the Boiler: Adventures in Laying of Submarine Electric Cables
+    "https://www.gutenberg.org/cache/epub/21744/pg21744.txt", #The Lifeboat by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/15689/pg15689.txt", #Gascoyne, The Sandal-Wood Trader: A Tale of the Pacific by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21702/pg21702.txt", #Shifting Winds: A Tough Yarn by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21701/pg21701.txt", #The Settler and the Savage by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21730/pg21730.txt", #Erling the Bold by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21698/pg21698.txt", #Rivers of Ice by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21734/pg21734.txt", #The Golden Dream: Adventures in the Far West by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23372/pg23372.txt", #The Buffalo Runners: A Tale of the Red River Plains by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21706/pg21706.txt", #Twice Bought by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21720/pg21720.txt", #Charlie to the Rescue by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21714/pg21714.txt", #The Red Eric by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21726/pg21726.txt", #Deep Down, a Tale of the Cornish Mines by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21705/pg21705.txt", #In the Track of the Troops by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21736/pg21736.txt", #The Gorilla Hunters by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23505/pg23505.txt", #Freaks on the Fells: Three Months' Rustication by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21699/pg21699.txt", #The Rover of the Andes: A Tale of Adventure on South America by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21692/pg21692.txt", #The Pirate City: An Algerine Tale by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23373/pg23373.txt", #The Eagle Cliff by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23263/pg23263.txt", #The Fugitives: The Tyrant Queen of Madagascar by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21697/pg21697.txt", #The Red Man's Revenge: A Tale of The Red River Flood by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21751/pg21751.txt", #The Middy and the Moors: An Algerine Story by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21707/pg21707.txt", #Ungava by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21735/pg21735.txt", #The Floating Light of the Goodwin Sands by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21693/pg21693.txt", #Post Haste by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21728/pg21728.txt", #The Dog Crusoe and his Master by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21719/pg21719.txt", #Blue Lights: Hot Work in the Soudan by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21718/pg21718.txt", #The Big Otter by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21746/pg21746.txt", #The Lighthouse by R. M. Ballantyne
 ]
