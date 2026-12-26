@@ -499,4 +499,53 @@ sources = [
     "https://www.gutenberg.org/cache/epub/21719/pg21719.txt", #Blue Lights: Hot Work in the Soudan by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21718/pg21718.txt", #The Big Otter by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21746/pg21746.txt", #The Lighthouse by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21709/pg21709.txt", #The Walrus Hunters: A Romance of the Realms of Ice by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21712/pg21712.txt", #The Young Fur Traders by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21713/pg21713.txt", #The Young Trawler by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23380/pg23380.txt", #Fighting the Flames by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21696/pg21696.txt", #Red Rooney: The Last of the Crew by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21729/pg21729.txt", #Dusty Diamonds Cut and Polished: A Tale of City Arab Life and Adventure
+    "https://www.gutenberg.org/cache/epub/21725/pg21725.txt", #The Coxswain's Bride; also, Jack Frost and Sons; and, A Double Rescue by Ballantyne
+    "https://www.gutenberg.org/cache/epub/21753/pg21753.txt", #The Norsemen in the West by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23371/pg23371.txt", #Blown to Bits: The Lonely Man of Rakata, the Malay Archipelago by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/24617/pg24617.txt", #The Wild Man of the West: A Tale of the Rocky Mountains by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21813/pg21813.txt", #The Madman and the Pirate by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21738/pg21738.txt", #Hunted and Harried by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21757/pg21757.txt", #The Hot Swamp by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23492/pg23492.txt", #Fast in the Ice: Adventures in the Polar Regions by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23385/pg23385.txt", #Saved by the Lifeboat by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23377/pg23377.txt", #The Lively Poll: A Tale of the North Sea by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21737/pg21737.txt", #The Garret and the Garden; Or, Low Life High Up by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21741/pg21741.txt", #The Island Queen by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21742/pg21742.txt", #Jarwin and Cuffy by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23262/pg23262.txt", #Chasing the Sun by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23272/pg23272.txt", #The Story of the Rock by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/13290/pg13290.txt", #Martin Rattler by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21756/pg21756.txt", #Philosopher Jack by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23370/pg23370.txt", #The Battle and the Breeze by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21703/pg21703.txt", #Silver Lake by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23274/pg23274.txt", #Lost in the Forest: Wandering Will's Adventures in South America by Ballantyne
+    "https://www.gutenberg.org/cache/epub/21695/pg21695.txt", #Life in the Red Brigade: London Fire Brigade by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21710/pg21710.txt", #The Crew of the Water Wagtail by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23388/pg23388.txt", #Wrecked but not Ruined by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23381/pg23381.txt", #The Thorogood Family by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21691/pg21691.txt", #The Pioneers by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21739/pg21739.txt", #Hunting the Lions by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21715/pg21715.txt", #Away in the Wilderness by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/23271/pg23271.txt", #Sunk at Sea by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/24086/pg24086.txt", #Over the Rocky Mountains: Wandering Will in the Land of the Redskin by Ballantyne
+    "https://www.gutenberg.org/cache/epub/21727/pg21727.txt", #Digging for Gold: Adventures in California by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21731/pg21731.txt", #Fighting the Whales by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21743/pg21743.txt", #Jeff Benson, or the Young Coastguardsman by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/21745/pg21745.txt", #The Life of a Ship by R. M. Ballantyne
+    "https://www.gutenberg.org/cache/epub/34492/pg34492.txt", #The Master of the Ceremonies by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21366/pg21366.txt", #Sail Ho! A Boy at Sea by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21495/pg21495.txt", #To The West by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/25429/pg25429.txt", #The Peril Finders by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/23375/pg23375.txt", #Jack at Sea: All Work and No Play Made Him a Dull Boy by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21495/pg21495.txt", #To The West by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34140/pg34140.txt", #A Double Knot by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/44680/pg44680.txt", #Jungle and Stream; Or, The Adventures of Two Boys in Siam by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34141/pg34141.txt", #The Parson O' Dumford by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34609/pg34609.txt", #King of the Castle by George Manville Fenn
 ]
