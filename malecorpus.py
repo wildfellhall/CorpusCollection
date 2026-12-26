@@ -548,4 +548,54 @@ sources = [
     "https://www.gutenberg.org/cache/epub/44680/pg44680.txt", #Jungle and Stream; Or, The Adventures of Two Boys in Siam by George Manville Fenn
     "https://www.gutenberg.org/cache/epub/34141/pg34141.txt", #The Parson O' Dumford by George Manville Fenn
     "https://www.gutenberg.org/cache/epub/34609/pg34609.txt", #King of the Castle by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/35367/pg35367.txt", #Mad: A Story of Dust and Ashes by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/36723/pg36723.txt", #One Maid's Mischief by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/40676/pg40676.txt", #This Man's Wife by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21294/pg21294.txt", #Burr Junior by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21297/pg21297.txt", #Cutlass and Cudgel by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/36642/pg36642.txt", #Eli's Children: The Chronicles of an Unhappy Family by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21316/pg21316.txt", #The Adventures of Don Lavington: Nolens Volens by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21303/pg21303.txt", #Devon Boys: A Tale of the North Shore by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34244/pg34244.txt", #The Star-Gazers by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21299/pg21299.txt", #Blue Jackets: The Log of the Teaser by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21372/pg21372.txt", #Steve Young by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/32924/pg32924.txt", #The New Mistress: A Tale by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21295/pg21295.txt", #Cormorant Crag: A Tale of the Smuggling Days by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/30106/pg30106.txt", #The Vast Abyss by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21363/pg21363.txt", #Quicksilver: The Boy With No Skid to His Wheel by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21361/pg21361.txt", #Patience Wins: War in the Works by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/25449/pg25449.txt", #The Young Castellan: A Tale of the English Civil War by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/35527/pg35527.txt", #The Haute Noblesse: A Novel by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/35370/pg35370.txt", #The Vicar's People by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21319/pg21319.txt", #Three Boys; Or, The Chiefs of the Clan Mackhai by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/36852/pg36852.txt", #The Story of Antony Grace by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21301/pg21301.txt", #Bunyip Land: A Story of Adventure in New Guinea by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21320/pg21320.txt", #Mass' George: A Boy's Adventures in the Old Savannah by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21306/pg21306.txt", #Dick o' the Fens: A Tale of the Great East Swamp by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/24926/pg24926.txt", #In the Mahdi's Grasp by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21373/pg21373.txt", #Syd Belton: The Boy Who Would Not Go to Sea by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34143/pg34143.txt", #A Little World by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21357/pg21357.txt", #Nic Revel: A White Slave's Adventures in Alligator Land by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/27908/pg27908.txt", #Fix Bay'nets: The Regiment in the Hills by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21302/pg21302.txt", #Charge! A Story of Briton and Boer by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34490/pg34490.txt", #Sweet Mace: A Sussex Legend of the Iron Times by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21354/pg21354.txt", #Menhardoc by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21375/pg21375.txt", #The Weathercock: Being the Adventures of a Boy with a Bias by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21296/pg21296.txt", #Mother Carey's Chicken: Her Voyage to the Unknown Isle by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21293/pg21293.txt", #Brownsmith's Boy: A Romance in a Garden by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/23382/pg23382.txt", #Crown and Sceptre: A West Country Story by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/24821/pg24821.txt", #Diamond Dyke by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21311/pg21311.txt", #Gil the Gunner: The Youngest Officer in the East by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/24516/pg24516.txt", #The Crystal Hunters: A Boy's Adventures in the Higher Alps by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21355/pg21355.txt", #Middy and Ensign by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34142/pg34142.txt", #By Birth a Lady by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/25607/pg25607.txt", #Witness to the Deed by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21367/pg21367.txt", #Sappers and Miners: The Flood beneath the Sea by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21307/pg21307.txt", #Fire Island by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21308/pg21308.txt", #First in the Field: A Story of New South Wales by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/32917/pg32917.txt", #The Sapphire Cross by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34138/pg34138.txt", #Lady Maude's Mania by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/40673/pg40673.txt", #The Tiger Lily by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21364/pg21364.txt", #The Rajah of Dah by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34482/pg34482.txt", #The Rosery Folk by George Manville Fenn
 ]
