@@ -698,4 +698,54 @@ sources = [
     "https://www.gutenberg.org/cache/epub/31128/pg31128.txt", #Facing Death; Or, The Hero of the Vaughan Pit: A Tale of the Coal Mines by Henty
     "https://www.gutenberg.org/cache/epub/19154/pg19154.txt", #With Lee in Virginia: A Story of the American Civil War by G. A. Henty
     "https://www.gutenberg.org/cache/epub/33939/pg33939.txt", #Sturdy and Strong; Or, How George Andrews Made His Way by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/28190/pg28190.txt", #A Chapter of Adventures by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/24244/pg24244.txt", #A Girl of the Commune by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/53717/pg53717.txt", #Through the Sikh War: A Tale of the Conquest of the Punjaub by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/18357/pg18357.txt", #A Jacobite Exile by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/18356/pg18356.txt", #Orange and Green: A Tale of the Boyne and Limerick by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/30143/pg30143.txt", #Out on the Pampas; Or, The Young Settlers by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/32934/pg32934.txt", #The Young Colonists: A Story of the Zulu and Boer Wars by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/21979/pg21979.txt", #For Name and Fame; Or, Through Afghan Passes by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/54091/pg54091.txt", #All But Lost: A Novel. Vol. 1 of 3 by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/56255/pg56255.txt", #All But Lost: A Novel. Vol. 2 of 3 by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/59529/pg59529.txt", #All But Lost: A Novel. Vol. 3 of 3 by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/35012/pg35012.txt", #A Search For A Secret: A Novel. Vol. 1 by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/35265/pg35265.txt", #A Search For A Secret: A Novel. Vol. 2 by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/35266/pg35266.txt", #A Search For A Secret: A Novel. Vol. 3 by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/36103/pg36103.txt", #Dorothy's Double. Volume 1 (of 3) by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/36236/pg36236.txt", #Dorothy's Double. Volume 2 (of 3) by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/36359/pg36359.txt", #Dorothy's Double. Volume 3 (of 3) by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/26853/pg26853.txt", #Vice Versa; or, A Lesson to Fathers by F. Anstey
+    "https://www.gutenberg.org/cache/epub/24197/pg24197.txt", #The Tinted Venus: A Farcical Romance by F. Anstey
+    "https://www.gutenberg.org/cache/epub/27507/pg27507.txt", #The Giant's Robe by F. Anstey
+    "https://www.gutenberg.org/cache/epub/25129/pg25129.txt", #Baboo Jabberjee, B.A. by F. Anstey
+    "https://www.gutenberg.org/cache/epub/38657/pg38657.txt", #Love Among the Lions: A Matrimonial Experience by F. Anstey
+    "https://www.gutenberg.org/cache/epub/46173/pg46173.txt", #Tourmalin's Time Cheques by F. Anstey
+    "https://www.gutenberg.org/cache/epub/41589/pg41589.txt", #Lyre and Lancet: A Story in Scenes by F. Anstey
+    "https://www.gutenberg.org/cache/xepub/70686/pg70686.txt", #The Tallants of Barton, vol. 1 (of 3) : A tale of fortune and finance by Hatton
+    "https://www.gutenberg.org/cache/epub/70822/pg70822.txt", #The Tallants of Barton, vol. 2 (of 3) : A tale of fortune and finance by Hatton
+    "https://www.gutenberg.org/cache/epub/70827/pg70827.txt", #The Tallants of Barton, vol. 3 (of 3) : A tale of fortune and finance by Hatton
+    "https://www.gutenberg.org/cache/epub/42756/pg42756.txt", #An Isle of Surrey: A Novel by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42600/pg42600.txt", #Under St Paul's: A Romance by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42599/pg42599.txt", #The Duke's Sweetheart: A Romance by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/41552/pg41552.txt", #The Weird Sisters: A Romance. Volume 1 (of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/41553/pg41553.txt", #The Weird Sisters: A Romance. Volume 2 (of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/41554/pg41554.txt", #The Weird Sisters: A Romance. Volume 3 (of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42750/pg42750.txt", #Tempest-Driven: A Romance (Vol. 1 of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42751/pg42751.txt", #Tempest-Driven: A Romance (Vol. 2 of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42752/pg42752.txt", #Tempest-Driven: A Romance (Vol. 3 of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42498/pg42498.txt", #Miracle Gold: A Novel (Vol. 1 of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42496/pg42496.txt", #Miracle Gold: A Novel (Vol. 2 of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42499/pg42499.txt", #Miracle Gold: A Novel (Vol. 3 of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42595/pg42595.txt", #The Last Call: A Romance (Vol. 1 of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42596/pg42596.txt", #The Last Call: A Romance (Vol. 2 of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/42597/pg42597.txt", #The Last Call: A Romance (Vol. 3 of 3) by Richard Dowling
+    "https://www.gutenberg.org/cache/epub/47312/pg47312.txt", #The Mysteries of London, v. 1/4 by George W. M. Reynolds
+    "https://www.gutenberg.org/cache/epub/51294/pg51294.txt", #The Mysteries of London, v. 2/4 by George W. M. Reynolds
+    "https://www.gutenberg.org/cache/epub/52056/pg52056.txt", #The Mysteries of London, v. 3/4 by George W. M. Reynolds
+    "https://www.gutenberg.org/cache/epub/51649/pg51649.txt", #The Mysteries of London, v. 4/4 by George W. M. Reynolds
+    "https://www.gutenberg.org/cache/epub/27202/pg27202.txt", #Wagner, the Wehr-Wolf by George W. M. Reynolds
+    "https://www.gutenberg.org/cache/epub/1051/pg1051.txt",   #Sartor Resartus: The Life and Opinions of Herr Teufelsdröckh by Thomas Carlyle
+    "https://www.gutenberg.org/cache/epub/3760/pg3760.txt",   #Sybil, Or, The Two Nations by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/7412/pg7412.txt", #Coningsby; Or, The New Generation by Earl of Beaconsfield Benjamin Disraeli
 ]
