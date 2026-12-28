@@ -598,4 +598,54 @@ sources = [
     "https://www.gutenberg.org/cache/epub/40673/pg40673.txt", #The Tiger Lily by George Manville Fenn
     "https://www.gutenberg.org/cache/epub/21364/pg21364.txt", #The Rajah of Dah by George Manville Fenn
     "https://www.gutenberg.org/cache/epub/34482/pg34482.txt", #The Rosery Folk by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/24813/pg24813.txt", #The Queen's Scarlet by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/40674/pg40674.txt", #Sawn Off: A Tale of a Family Tree by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21378/pg21378.txt", #Yussuf the Guide; Or, the Mountain Bandits by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/24909/pg24909.txt", #The Golden Magnet by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34246/pg34246.txt", #Of High Descent by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/36873/pg36873.txt", #A Fluttered Dovecote by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21313/pg21313.txt", #In Honour's Cause: A Tale of the Days of George the First by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/32932/pg32932.txt", #Seven Frozen Sailors by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/40675/pg40675.txt", #Nurse Elisia by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/40672/pg40672.txt", #The White Virgin by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34139/pg34139.txt", #Real Gold: A Story of Adventure by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21314/pg21314.txt", #King o' the Beach: A Tropic Tale by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34248/pg34248.txt", #The Man with a Shadow by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21359/pg21359.txt", #Off to the Wilds: Being the Adventures of Two Brothers by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/23374/pg23374.txt", #The Dingo Boys: The Squatters of Wallaby Range by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21326/pg21326.txt", #The Black Bar by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21356/pg21356.txt", #Nat the Naturalist: A Boy's Adventures in the Eastern Seas by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21298/pg21298.txt", #The Black Tor: A Tale of the Reign of James the First by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34537/pg34537.txt", #Cursed by a Fortune by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21304/pg21304.txt", #Begumbagh: A Tale of the Indian Mutiny by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34663/pg34663.txt", #Commodore Junk by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21376/pg21376.txt", #Will of the Mill by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/11097/pg11097.txt", #Young Robin Hood by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21368/pg21368.txt", #The Silver Canyon: A Tale of the Western Plains by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/36875/pg36875.txt", #Midnight Webs by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/24918/pg24918.txt", #Hollowdell Grange: Holiday Hours in a Country Home by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/23502/pg23502.txt", #The New Forest Spy by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/36724/pg36724.txt", #Dutch the Diver; Or, A Man's Mistake by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/20544/pg20544.txt", #The Little Skipper: A Son of a Sailor by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/23386/pg23386.txt", #In the King's Name: The Cruise of the "Kestrel" by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/24871/pg24871.txt", #The Bag of Diamonds by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/34664/pg34664.txt", #The Mynns' Mystery by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/23497/pg23497.txt", #Through Forest and Stream: The Quest of the Quetzal by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/32929/pg32929.txt", #Thereby Hangs a Tale. Volume One by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/25637/pg25637.txt", #The Dark House: A Knot Unravelled by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21371/pg21371.txt", #Our Soldier Boy by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21317/pg21317.txt", #A Life's Eclipse by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/21382/pg21382.txt", #Son Philip by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/23376/pg23376.txt", #A Terrible Coward by George Manville Fenn
+    "https://www.gutenberg.org/cache/epub/4792/pg4792.txt",   #In Freedom's Cause : A Story of Wallace and Bruce by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/7037/pg7037.txt",   #Beric the Briton : a Story of the Roman Invasion by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/2805/pg2805.txt",   #With Lee in Virginia: A Story of the American Civil War by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/8576/pg8576.txt",   #By Sheer Pluck: A Tale of the Ashanti War by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/3674/pg3674.txt",   #The Dragon and the Raven; Or, The Days of King Alfred by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/21986/pg21986.txt", #The Dash for Khartoum: A Tale of the Nile Expedition by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/5128/pg5128.txt",   #The Young Carthaginian: A Story of The Times of Hannibal by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/21788/pg21788.txt", #Held Fast For England: A Tale of the Siege of Gibraltar (1779-83) by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/29756/pg29756.txt", #The Cat of Bubastes: A Tale of Ancient Egypt by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/3785/pg3785.txt",   #In the Reign of Terror: The Adventures of a Westminster Boy by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/6952/pg6952.txt", #By Pike and Dyke: a Tale of the Rise of the Dutch Republic by G. A. Henty
 ]
