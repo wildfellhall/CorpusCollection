@@ -747,5 +747,10 @@ sources = [
     "https://www.gutenberg.org/cache/epub/27202/pg27202.txt", #Wagner, the Wehr-Wolf by George W. M. Reynolds
     "https://www.gutenberg.org/cache/epub/1051/pg1051.txt",   #Sartor Resartus: The Life and Opinions of Herr Teufelsdröckh by Thomas Carlyle
     "https://www.gutenberg.org/cache/epub/3760/pg3760.txt",   #Sybil, Or, The Two Nations by Earl of Beaconsfield Benjamin Disraeli
-    "https://www.gutenberg.org/cache/epub/7412/pg7412.txt", #Coningsby; Or, The New Generation by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/7412/pg7412.txt",   #Coningsby; Or, The New Generation by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/9840/pg9840.txt",   #Vivian Grey by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/7835/pg7835.txt",   #Lothair by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/20004/pg20004.txt", #Tancred; Or, The New Crusade by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/7926/pg7926.txt",   #Endymion by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/20008/pg20008.txt", #The Young Duke by Earl of Beaconsfield Benjamin Disraeli
 ]
