@@ -647,5 +647,55 @@ sources = [
     "https://www.gutenberg.org/cache/epub/21788/pg21788.txt", #Held Fast For England: A Tale of the Siege of Gibraltar (1779-83) by G. A. Henty
     "https://www.gutenberg.org/cache/epub/29756/pg29756.txt", #The Cat of Bubastes: A Tale of Ancient Egypt by G. A. Henty
     "https://www.gutenberg.org/cache/epub/3785/pg3785.txt",   #In the Reign of Terror: The Adventures of a Westminster Boy by G. A. Henty
-    "https://www.gutenberg.org/cache/epub/6952/pg6952.txt", #By Pike and Dyke: a Tale of the Rise of the Dutch Republic by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/6952/pg6952.txt",   #By Pike and Dyke: a Tale of the Rise of the Dutch Republic by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/18833/pg18833.txt", #With Clive in India; Or, The Beginnings of an Empire by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/8670/pg8670.txt",   #In the Heart of the Rockies: A Story of Adventure in Colorado by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/7060/pg7060.txt",   #At Agincourt by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/45617/pg45617.txt", #Redskin and Cow-Boy: A Tale of the Western Plains by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/4932/pg4932.txt",   #A Knight of the White Cross: A Tale of the Siege of Rhodes by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/18813/pg18813.txt", #The Tiger of Mysore: A Story of the War with Tippoo Saib by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/7006/pg7006.txt",   #Bonnie Prince Charlie : a Tale of Fontenoy and Culloden by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/42276/pg42276.txt", #In Greek Waters: A Story of the Grecian War of Independence by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/26090/pg26090.txt", #Condemned as a Nihilist: A Story of Escape from Siberia by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/25993/pg25993.txt", #With Cochrane the Dauntless by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/8745/pg8745.txt",   #Wulf the Saxon: A Story of the Norman Conquest by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/8155/pg8155.txt",   #Colonel Thorndyke's Secret by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/11058/pg11058.txt", #Jack Archer: A Tale of the Crimea by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/7071/pg7071.txt",   #In Times of Peril: A Tale of India by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/7318/pg7318.txt",   #The Bravest of the Brave — or, with Peterborough in Spain by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/30457/pg30457.txt", #Through Russian Snows: A Story of Napoleon's Retreat from Moscow by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/5075/pg5075.txt",   #The Lion of the North: A Tale of the Times of Gustavus Adolphus by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/12308/pg12308.txt", #Winning His Spurs: A Tale of the Crusades by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/7831/pg7831.txt",   #When London Burned : a Story of Restoration Times and the Great Fire by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/8732/pg8732.txt",   #Through the Fray: A Tale of the Luddite Riots by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/17546/pg17546.txt", #The Lion of Saint Mark: A Story of Venice in the Fourteenth Century by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/7229/pg7229.txt",   #Rujub, the Juggler by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/8859/pg8859.txt",   #True to the Old Flag: A Tale of the American War of Independence by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/36975/pg36975.txt", #The Lost Heir by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/21614/pg21614.txt", #For the Temple: A Tale of the Fall of Jerusalem by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/19398/pg19398.txt", #By Right of Conquest; Or, With Cortez in Mexico by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/21242/pg21242.txt", #On the Irrawaddy: A Story of the First Burmese War by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/14313/pg14313.txt", #One of the 28th: A Tale of Waterloo by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/20092/pg20092.txt", #Saint Bartholomew's Eve: A Tale of the Huguenot Wars by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/20207/pg20207.txt", #Under Wellington's Command: A Tale of the Peninsular War by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/22224/pg22224.txt", #At Aboukir and Acre: A Story of Napoleon's Invasion of Egypt by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/19714/pg19714.txt", #With Frederick the Great: A Story of the Seven Years' War by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/19206/pg19206.txt", #Under Drake's Flag: A Tale of the Spanish Main by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/11565/pg11565.txt", #Friends, though divided: A Tale of the Civil War by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/19070/pg19070.txt", #Both Sides the Border: A Tale of Hotspur and Glendower by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/9613/pg9613.txt",   #The Young Buglers by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/33619/pg33619.txt", #Maori and Settler: A Story of The New Zealand War by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/7061/pg7061.txt",   #A March on London: Being a Story of Wat Tyler's Insurrection by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/3429/pg3429.txt",   #St. George for England by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/8679/pg8679.txt",   #By England's Aid; Or, the Freeing of the Netherlands, 1585-1604 by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/8651/pg8651.txt",   #With Moore at Corunna by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/17436/pg17436.txt", #The Queen's Cup by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/28857/pg28857.txt", #Captain Bayley's Heir: A Tale of the Gold Fields of California by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/7346/pg7346.txt",   #Among Malay Pirates : a Tale of Adventure and Peril by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/22060/pg22060.txt", #The Young Franc Tireurs, and Their Adventures in the Franco-Prussian War by Henty
+    "https://www.gutenberg.org/cache/epub/20031/pg20031.txt", #A Final Reckoning: A Tale of Bush Life in Australia by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/39374/pg39374.txt", #The Curse of Carne's Hold: A Tale of Adventure by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/31128/pg31128.txt", #Facing Death; Or, The Hero of the Vaughan Pit: A Tale of the Coal Mines by Henty
+    "https://www.gutenberg.org/cache/epub/19154/pg19154.txt", #With Lee in Virginia: A Story of the American Civil War by G. A. Henty
+    "https://www.gutenberg.org/cache/epub/33939/pg33939.txt", #Sturdy and Strong; Or, How George Andrews Made His Way by G. A. Henty
 ]
