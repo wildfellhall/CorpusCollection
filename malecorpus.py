@@ -898,4 +898,54 @@ sources = [
     "https://www.gutenberg.org/cache/epub/3067/pg3067.txt",   #Hard Cash by Charles Reade
     "https://www.gutenberg.org/cache/epub/4606/pg4606.txt",   #It Is Never Too Late to Mend by Charles Reade
     "https://www.gutenberg.org/cache/epub/2497/pg2497.txt",   #Put Yourself in His Place by Charles Reade
+    "https://www.gutenberg.org/cache/epub/7895/pg7895.txt",   #A Terrible Temptation: A Story of To-Day by Charles Reade
+    "https://www.gutenberg.org/cache/epub/2301/pg2301.txt",   #A Simpleton by Charles Reade
+    "https://www.gutenberg.org/cache/epub/4607/pg4607.txt",   #Love Me Little, Love Me Long by Charles Reade
+    "https://www.gutenberg.org/cache/epub/3669/pg3669.txt",   #A Woman-Hater by Charles Reade
+    "https://www.gutenberg.org/cache/epub/57685/pg57685.txt", #Griffith Gaunt; or, Jealousy by Charles Reade
+    "https://www.gutenberg.org/cache/epub/3671/pg3671.txt",   #Christie Johnstone: A Novel by Charles Reade
+    "https://www.gutenberg.org/cache/epub/2472/pg2472.txt",   #White Lies by Charles Reade
+    "https://www.gutenberg.org/cache/epub/3670/pg3670.txt",   #Peg Woffington by Charles Reade
+    "https://www.gutenberg.org/cache/epub/12470/pg12470.txt", #A Perilous Secret by Charles Reade
+    "https://www.gutenberg.org/cache/epub/17460/pg17460.txt", #Lorna Doone: A Romance of Exmoor by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/42529/pg42529.txt", #Dariel: A Romance of Surrey by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/46156/pg46156.txt", #The Maid of Sker by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/49075/pg49075.txt", #Alice Lorraine: A Tale of the South Downs by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/45038/pg45038.txt", #Perlycross: A Tale of the Western Hills by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/7112/pg7112.txt",   #Erema; Or, My Father's Sin by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/49520/pg49520.txt", #Kit and Kitty: A Story of West Middlesex by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/7435/pg7435.txt",   #Springhaven: A Tale of the Great War by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/6824/pg6824.txt",   #Mary Anerley: A Yorkshire Tale by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/47084/pg47084.txt", #Cradock Nowell: A Tale of the New Forest. Vol. 1 (of 3) by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/47085/pg47085.txt", #Cradock Nowell: A Tale of the New Forest. Vol. 2 (of 3) by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/47086/pg47086.txt", #Cradock Nowell: A Tale of the New Forest. Vol. 3 (of 3) by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/43281/pg43281.txt", #Cripps, the Carrier: A Woodland Tale by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/41020/pg41020.txt", #Clara Vaughan, Volume 1 (of 3) by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/41021/pg41021.txt", #Clara Vaughan, Volume 2 (of 3) by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/41022/pg41022.txt", #Clara Vaughan, Volume 3 (of 3) by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/22316/pg22316.txt", #Frida; or, the lover's leap: a legend of the West Country by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/46467/pg46467.txt", #The Remarkable History of Sir Thomas Upmore, bart., M.P., formerly known as…
+    "https://www.gutenberg.org/cache/epub/22318/pg22318.txt", #Crocker's Hole by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/22317/pg22317.txt", #George Bowring - A Tale Of Cader Idris by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/22315/pg22315.txt", #Slain By The Doones by R. D. Blackmore
+    "https://www.gutenberg.org/cache/epub/11323/pg11323.txt", #Caleb Williams; Or, Things as They Are by William Godwin
+    "https://www.gutenberg.org/cache/epub/53707/pg53707.txt", #St. Leon: A Tale of the Sixteenth Century by William Godwin
+    "https://www.gutenberg.org/cache/epub/9152/pg9152.txt",   #Imogen: A Pastoral Romance by William Godwin
+    "https://www.gutenberg.org/cache/epub/10318/pg10318.txt", #Damon and Delia: A Tale by William Godwin
+    "https://www.gutenberg.org/cache/epub/9299/pg9299.txt",   #Italian Letters, Vols. I and II; Or, The History of the Count de St. Julian
+    "https://www.gutenberg.org/cache/epub/4223/pg4223.txt",   #The Mystery of a Hansom Cab by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55689/pg55689.txt", #The Clock Struck One by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55571/pg55571.txt", #Whom God Hath Joined: A Question of Marriage by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/56241/pg56241.txt", #The Indian Bangle by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/4946/pg4946.txt",   #Madame Midas by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55457/pg55457.txt", #A Creature of the Night: An Italian Enigma by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55404/pg55404.txt", #The Man with a Secret: A Novel by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/56177/pg56177.txt", #The Island of Fantasy: A Romance by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/43288/pg43288.txt", #The Third Volume by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/43187/pg43187.txt", #The Harlequin Opal: A Romance. Vol. 1 (of 3) by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/43188/pg43188.txt", #The Harlequin Opal: A Romance. Vol. 2 (of 3) by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/43189/pg43189.txt", #The Harlequin Opal: A Romance. Vol. 3 (of 3) by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/56242/pg56242.txt", #The Gates of Dawn by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55348/pg55348.txt", #The Red-headed Man by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55783/pg55783.txt", #Tracked by a Tattoo: A Mystery by Fergus Hume
 ]
