@@ -948,4 +948,54 @@ sources = [
     "https://www.gutenberg.org/cache/epub/56242/pg56242.txt", #The Gates of Dawn by Fergus Hume
     "https://www.gutenberg.org/cache/epub/55348/pg55348.txt", #The Red-headed Man by Fergus Hume
     "https://www.gutenberg.org/cache/epub/55783/pg55783.txt", #Tracked by a Tattoo: A Mystery by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55378/pg55378.txt", #Miss Mephistopheles: A Novel by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55312/pg55312.txt", #The Rainbow Feather by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55420/pg55420.txt", #For the Defence by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55311/pg55311.txt", #The Girl from Malta by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55376/pg55376.txt", #The Piccadilly Puzzle: A Mysterious Story by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55617/pg55617.txt", #Monsieur Judas: A Paradox by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55417/pg55417.txt", #The Gentleman Who Vanished: A Psychological Phantasy by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/55310/pg55310.txt", #The Lone Inn: A Mystery by Fergus Hume
+    "https://www.gutenberg.org/cache/epub/940/pg940.txt",     #The Last of the Mohicans; A narrative of 1757 by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/2275/pg2275.txt",   #The Pioneers; Or, The Sources of the Susquehanna by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/3285/pg3285.txt",   #The Deerslayer by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/34916/pg34916.txt", #The Chainbearer; Or, The Littlepage Manuscripts by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/6450/pg6450.txt",   #The Prairie by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/1880/pg1880.txt",   #The Pathfinder; Or, The Inland Sea by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/20475/pg20475.txt", #The Two Admirals by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/11957/pg11957.txt", #The Wing-and-Wing; Or, Le Feu-Follet by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/9845/pg9845.txt",   #The Spy by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/8647/pg8647.txt",   #Afloat and Ashore: A Sea Tale by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/10363/pg10363.txt", #The Bravo: A Tale by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/12445/pg12445.txt", #The Water-Witch; Or, the Skimmer of the Seas: A Tale by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/8880/pg8880.txt",   #Satanstoe; Or, the Littlepage Manuscripts. A Tale of the Colony by Cooper
+    "https://www.gutenberg.org/cache/epub/7974/pg7974.txt",   #The Pilot: A Tale of the Sea by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/9826/pg9826.txt",   #Homeward Bound; Or, the Chase: A Tale of the Sea by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/4092/pg4092.txt",   #The Monikins by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/4215/pg4215.txt",   #Oak Openings by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/4796/pg4796.txt",   #Jack Tier; Or, The Florida Reef by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/11243/pg11243.txt", #Miles Wallingford by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/11409/pg11409.txt", #The Red Rover: A Tale by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/11573/pg11573.txt", #The Crater; Or, Vulcan's Peak: A Tale of the Pacific by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/36406/pg36406.txt", #Mercedes of Castile; Or, The Voyage to Cathay by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/10545/pg10545.txt", #The Sea Lions; Or, The Lost Sealers by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/10938/pg10938.txt", #The Headsman; Or, The Abbaye des Vignerons by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/2329/pg2329.txt",   #Autobiography of a Pocket-Handkerchief by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/10434/pg10434.txt", #Wyandotté; Or, The Hutted Knoll: A Tale by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/8888/pg8888.txt",   #The Wept of Wish-Ton-Wish by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/10365/pg10365.txt", #Precaution: A Novel by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/10149/pg10149.txt", #Home as Found by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/1927/pg1927.txt",   #Elinor Wyllys; Or, The Young Folk of Longbridge: A Tale. Volume 1 by Cooper
+    "https://www.gutenberg.org/cache/epub/1928/pg1928.txt",   #Elinor Wyllys; Or, The Young Folk of Longbridge: A Tale. Volume 2 by Cooper
+    "https://www.gutenberg.org/cache/epub/31210/pg31210.txt", #The Redskins; or, Indian and Injin, Volume 1. by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/75036/pg75036.txt", #The ways of the hour by James Fenimore Cooper
+    "https://www.gutenberg.org/cache/epub/5164/pg5164.txt",   #The Beetle: A Mystery by Richard Marsh
+    "https://www.gutenberg.org/cache/epub/40348/pg40348.txt", #The Crime and the Criminal by Richard Marsh
+    "https://www.gutenberg.org/cache/epub/40449/pg40449.txt", #The Woman with One Hand, and Mr. Ely's Engagement by Richard Marsh
+    "https://www.gutenberg.org/cache/epub/40353/pg40353.txt", #The Datchet Diamonds by Richard Marsh
+    "https://www.gutenberg.org/cache/epub/40453/pg40453.txt", #Tom Ossington's Ghost by Richard Marsh
+    "https://www.gutenberg.org/cache/epub/76920/pg76920.txt", #Expelled : Being the story of a young gentleman by Richard Marsh
+    "https://www.gutenberg.org/cache/epub/792/pg792.txt",     #Wieland; Or, The Transformation: An American Tale by Charles Brockden Brown
+    "https://www.gutenberg.org/cache/epub/8223/pg8223.txt",   #Edgar Huntly; or, Memoirs of a Sleep-Walker by Charles Brockden Brown
+    "https://www.gutenberg.org/cache/epub/18508/pg18508.txt", #Arthur Mervyn; Or, Memoirs of the Year 1793 by Charles Brockden Brown
 ]
