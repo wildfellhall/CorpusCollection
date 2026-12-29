@@ -1048,5 +1048,7 @@ sources = [
     "https://www.gutenberg.org/cache/epub/16097/pg16097.txt", #The Pursuit of the House-Boat by John Kendrick Bangs
     "https://www.gutenberg.org/cache/epub/35374/pg35374.txt", #The Dreamers: A Club by John Kendrick Bangs
     "https://www.gutenberg.org/cache/epub/3324/pg3324.txt",   #A Rebellious Heroine by John Kendrick Bangs
+    "https://www.gutenberg.org/cache/epub/3236/pg3236.txt",   #Mr. Bonaparte of Corsica by John Kendrick Bangs
+    "https://www.gutenberg.org/cache/epub/34171/pg34171.txt", #Toppleton's Client; Or, A Spirit in Exile by John Kendrick Bangs
   
 ]
