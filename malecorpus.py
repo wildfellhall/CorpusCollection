@@ -1105,4 +1105,12 @@ sources = [
     "https://www.gutenberg.org/cache/epub/34738/pg34738.txt", #The Ivory Gate, a new edition by Walter Besant
     "https://www.gutenberg.org/cache/epub/47098/pg47098.txt", #All Sorts and Conditions of Men: An Impossible Story by Walter Besant
     "https://www.gutenberg.org/cache/epub/48690/pg48690.txt", #The Revolt of Man by Walter Besant
+    "https://www.gutenberg.org/cache/epub/42125/pg42125.txt", #Armorel of Lyonesse: A Romance of To-day by Walter Besant
+    "https://www.gutenberg.org/cache/epub/49035/pg49035.txt", #The Changeling by Walter Besant
+    "https://www.gutenberg.org/cache/epub/41545/pg41545.txt", #The Orange Girl by Walter Besant
+    "https://www.gutenberg.org/cache/epub/44963/pg44963.txt", #For Faith and Freedom by Walter Besant
+    "https://www.gutenberg.org/cache/epub/52169/pg52169.txt", #The inner house by Walter Besant 
+    "https://www.gutenberg.org/cache/epub/16129/pg16129.txt", #In Luck at Last by Walter Besant
+    "https://www.gutenberg.org/cache/epub/76367/pg76367.txt", #The Master Craftsman by Walter Besant
+    "https://www.gutenberg.org/cache/epub/69717/pg69717.txt", #That Eurasian by Aleph Bey
 ]
