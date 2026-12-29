@@ -1015,5 +1015,38 @@ sources = [
     "https://www.gutenberg.org/cache/epub/54986/pg54986.txt", #March Hares by Harold Frederic
     "https://www.gutenberg.org/cache/epub/46124/pg46124.txt", #The Copperhead by Harold Frederic
     "https://www.gutenberg.org/cache/epub/50496/pg50496.txt", #Mrs Albert Grundy—Observations in Philistia by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/1198/pg1198.txt",   #Robbery under Arms by Rolf Boldrewood
+    "https://www.gutenberg.org/cache/epub/34240/pg34240.txt", #Nevermore by Rolf Boldrewood
+    "https://www.gutenberg.org/cache/epub/50411/pg50411.txt", #The Squatter's Dream: A Story of Australian Life by Rolf Boldrewood
+    "https://www.gutenberg.org/cache/epub/35431/pg35431.txt", #A Modern Buccaneer by Rolf Boldrewood
+    "https://www.gutenberg.org/cache/epub/54067/pg54067.txt", #A Colonial Reformer, Vol. 1 (of 3) by Rolf Boldrewood
+    "https://www.gutenberg.org/cache/epub/55652/pg55652.txt", #A Colonial Reformer, Vol. 2 (of 3) by Rolf Boldrewood
+    "https://www.gutenberg.org/cache/epub/54366/pg54366.txt", #A Colonial Reformer, Vol. 3 (of 3) by Rolf Boldrewood
+    "https://www.gutenberg.org/cache/epub/35165/pg35165.txt", #The Crooked Stick; Or, Pollie's Probation by Rolf Boldrewood
+    "https://www.gutenberg.org/cache/epub/51404/pg51404.txt", #Plain Living: A Bush Idyll by Rolf Boldrewood
+    "https://www.gutenberg.org/cache/epub/53358/pg53358.txt", #"War to the Knife;" or, Tangata Maori by Rolf Boldrewood
+    "https://www.gutenberg.org/cache/epub/33304/pg33304.txt", #Hair-Breadth Escapes: The Adventures of Three Boys in South Africa by H. C. Adams
+    "https://www.gutenberg.org/cache/epub/1948/pg1948.txt",   #The Story of a Bad Boy by Thomas Bailey Aldrich
+    "https://www.gutenberg.org/cache/epub/5435/pg5435.txt",   #The Stillwater Tragedy by Thomas Bailey Aldrich
+    "https://www.gutenberg.org/cache/epub/3791/pg3791.txt",   #The Reign of Law; a tale of the Kentucky hemp fields by James Lane Allen
+    "https://www.gutenberg.org/cache/epub/2316/pg2316.txt",   #The Choir Invisible by James Lane Allen
+    "https://www.gutenberg.org/cache/epub/13554/pg13554.txt", #Aftermath by James Lane Allen
+    "https://www.gutenberg.org/cache/epub/11532/pg11532.txt", #A Kentucky Cardinal: A Story by James Lane Allen
+    "https://www.gutenberg.org/cache/epub/34109/pg34109.txt", #Sister Dolorosa, and Posthumous Fame by James Lane Allen
+    "https://www.gutenberg.org/cache/epub/23117/pg23117.txt", #The Island Home by Richard Archer
+    "https://www.gutenberg.org/cache/epub/72170/pg72170.txt", #The sailor hero : or, The frigate and the lugger by F. C. Armstrong
+    "https://www.gutenberg.org/cache/epub/8802/pg8802.txt",   #Elizabeth: the Disinherited Daughter by Ebenezer Arnold
+    "https://www.gutenberg.org/cache/epub/29415/pg29415.txt", #Soldiers of the Queen by Harold Avery
+    "https://www.gutenberg.org/cache/epub/45098/pg45098.txt", #Boris the Bear-Hunter by Frederick Whishaw
+    "https://www.gutenberg.org/cache/epub/46813/pg46813.txt", #The Romance of the Woods by Frederick Whishaw
+    "https://www.gutenberg.org/cache/epub/42268/pg42268.txt", #Lone Pine: The Story of a Lost Mine by R. B. Townshend
+    "https://www.gutenberg.org/cache/epub/50246/pg50246.txt", #Running to Waste: The Story of a Tomboy by George M. Baker
+    "https://www.gutenberg.org/cache/epub/49170/pg49170.txt", #Summer Days by George M. Baker
+    "https://www.gutenberg.org/cache/epub/16134/pg16134.txt", #The First Christmas Tree: A Story of the Forest by Henry Van Dyke
+    "https://www.gutenberg.org/cache/epub/2618/pg2618.txt",   #A House-Boat on the Styx by John Kendrick Bangs
+    "https://www.gutenberg.org/cache/epub/18881/pg18881.txt", #The Idiot by John Kendrick Bangs
+    "https://www.gutenberg.org/cache/epub/16097/pg16097.txt", #The Pursuit of the House-Boat by John Kendrick Bangs
+    "https://www.gutenberg.org/cache/epub/35374/pg35374.txt", #The Dreamers: A Club by John Kendrick Bangs
+    "https://www.gutenberg.org/cache/epub/3324/pg3324.txt",   #A Rebellious Heroine by John Kendrick Bangs
   
 ]
