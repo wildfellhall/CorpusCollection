@@ -1098,5 +1098,11 @@ sources = [
     "https://www.gutenberg.org/cache/epub/44486/pg44486.txt", #Dodo: A Detail of the Day. Volumes 1 and 2 by E. F. Benson
     "https://www.gutenberg.org/cache/epub/57560/pg57560.txt", #Limitations: A Novel by E. F. Benson
     "https://www.gutenberg.org/cache/epub/56986/pg56986.txt", #The Babe, B.A. : being the uneventful history of a young gentleman at Cambridge…
-  
+    "https://www.gutenberg.org/cache/epub/46782/pg46782.txt", #The Vintage: A Romance of the Greek War of Independence by E. F. Benson
+    "https://www.gutenberg.org/cache/epub/49533/pg49533.txt", #The Capsina: An Historical Novel by E. F. Benson
+    "https://www.gutenberg.org/cache/epub/40797/pg40797.txt", #Mammon and Co. by E. F. Benson
+    "https://www.gutenberg.org/cache/epub/46431/pg46431.txt", #St. Bernard's: The Romance of a Medical Student by Edward Berdoe
+    "https://www.gutenberg.org/cache/epub/34738/pg34738.txt", #The Ivory Gate, a new edition by Walter Besant
+    "https://www.gutenberg.org/cache/epub/47098/pg47098.txt", #All Sorts and Conditions of Men: An Impossible Story by Walter Besant
+    "https://www.gutenberg.org/cache/epub/48690/pg48690.txt", #The Revolt of Man by Walter Besant
 ]
