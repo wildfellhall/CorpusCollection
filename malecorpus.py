@@ -1050,5 +1050,53 @@ sources = [
     "https://www.gutenberg.org/cache/epub/3324/pg3324.txt",   #A Rebellious Heroine by John Kendrick Bangs
     "https://www.gutenberg.org/cache/epub/3236/pg3236.txt",   #Mr. Bonaparte of Corsica by John Kendrick Bangs
     "https://www.gutenberg.org/cache/epub/34171/pg34171.txt", #Toppleton's Client; Or, A Spirit in Exile by John Kendrick Bangs
+    "https://www.gutenberg.org/cache/epub/53411/pg53411.txt", #Eve: A Novel by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54304/pg54304.txt", #Urith: A Tale of Dartmoor by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/48622/pg48622.txt", #Grettir the Outlaw: A Story of Iceland by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/30354/pg30354.txt", #The Broom-Squire by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/47832/pg47832.txt", #Perpetua. A Tale of Nimes in A.D. 213 by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/40631/pg40631.txt", #In the Roar of the Sea by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54779/pg54779.txt", #Cheap Jack Zita by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/42011/pg42011.txt", #Pabo, the Priest: A Novel by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54404/pg54404.txt", #Mehalah: A Story of the Salt Marshes by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/43985/pg43985.txt", #Domitia by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/44455/pg44455.txt", #Noémi by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54463/pg54463.txt", #John Herring: A West of England Romance. Volume 1 (of 3) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54464/pg54464.txt", #John Herring: A West of England Romance. Volume 2 (of 3) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54465/pg54465.txt", #John Herring: A West of England Romance. Volume 3 (of 3) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54310/pg54310.txt", #Kitty Alone: A Story of Three Fires (vol. 1 of 3) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54669/pg54669.txt", #Kitty Alone: A Story of Three Fires (vol. 2 of 3) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54901/pg54901.txt", #Kitty Alone: A Story of Three Fires (vol. 3 of 3) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/52555/pg52555.txt", #Arminell: A Social Romance, Vol. 1 by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/52567/pg52567.txt", #Arminell: A Social Romance, Vol. 2 by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/52568/pg52568.txt", #Arminell: A Social Romance, Vol. 3 by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54374/pg54374.txt", #Red Spider, Volume 1 (of 2) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/54375/pg54375.txt", #Red Spider, Volume 2 (of 2) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/48161/pg48161.txt", #The Pennycomequicks, Volume 1 (of 3) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/48162/pg48162.txt", #The Pennycomequicks, Volume 2 (of 3) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/48163/pg48163.txt", #The Pennycomequicks, Volume 3 (of 3) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/64964/pg64964.txt", #In exitu Israel : an historical novel, volume 1 (of 2) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/70270/pg70270.txt", #In exitu Israel : an historical novel, volume 2 (of 2) by S. Baring-Gould
+    "https://www.gutenberg.org/cache/epub/20807/pg20807.txt", #Better Dead by J. M. Barrie
+    "https://www.gutenberg.org/cache/epub/41031/pg41031.txt", #When a Man's Single: A Tale of Literary Life by J. M. Barrie
+    "https://www.gutenberg.org/cache/epub/20914/pg20914.txt", #A Window in Thrums by J. M. Barrie
+    "https://www.gutenberg.org/cache/epub/18934/pg18934.txt", #My Lady Nicotine: A Study in Smoke by J. M. Barrie
+    "https://www.gutenberg.org/cache/epub/33901/pg33901.txt", #The Little Minister by J. M. Barrie
+    "https://www.gutenberg.org/cache/epub/14961/pg14961.txt", #Sentimental Tommy by J. M. Barrie
+    "https://www.gutenberg.org/cache/epub/9379/pg9379.txt"  , #A Woman Intervenes by Robert Barr
+    "https://www.gutenberg.org/cache/epub/9312/pg9312.txt",   #From Whose Bourne by Robert Barr
+    "https://www.gutenberg.org/cache/epub/55326/pg55326.txt", #The Mutable Many: A Novel by Robert Barr
+    "https://www.gutenberg.org/cache/epub/51717/pg51717.txt", #Tekla: A Romance of Love and War by Robert Barr
+    "https://www.gutenberg.org/cache/epub/9263/pg9263.txt",   #In the Midst of Alarms by Robert Barr
+    "https://www.gutenberg.org/cache/epub/9300/pg9300.txt",   #Jennie Baxter, Journalist by Robert Barr
+    "https://www.gutenberg.org/cache/epub/8716/pg8716.txt",   #The Strong Arm by Robert Barr
+    "https://www.gutenberg.org/cache/epub/9305/pg9305.txt",   #One Day's Courtship, and The Heralds of Fame by Robert Barr
+    "https://www.gutenberg.org/cache/epub/4644/pg4644.txt",   #The Adventures of Mr. Verdant Green by Cuthbert Bede
+    "https://www.gutenberg.org/cache/epub/40338/pg40338.txt", #The Further Adventures of Mr. Verdant Green, an Oxford Under-Graduate by Bede
+    "https://www.gutenberg.org/cache/epub/11574/pg11574.txt", #Master Skylark: A Story of Shakspere's Time by John Bennett
+    "https://www.gutenberg.org/cache/epub/40793/pg40793.txt", #The Rubicon by E. F. Benson
+    "https://www.gutenberg.org/cache/epub/44486/pg44486.txt", #Dodo: A Detail of the Day. Volumes 1 and 2 by E. F. Benson
+    "https://www.gutenberg.org/cache/epub/57560/pg57560.txt", #Limitations: A Novel by E. F. Benson
+    "https://www.gutenberg.org/cache/epub/56986/pg56986.txt", #The Babe, B.A. : being the uneventful history of a young gentleman at Cambridge…
   
 ]
