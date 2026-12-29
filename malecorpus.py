@@ -848,4 +848,54 @@ sources = [
     "https://www.gutenberg.org/cache/epub/4299/pg4299.txt",   #The Whirlpool by George Gissing
     "https://www.gutenberg.org/cache/epub/4307/pg4307.txt",   #In the Year of Jubilee by George Gissing
     "https://www.gutenberg.org/cache/epub/4302/pg4302.txt",   #Thyrza by George Gissing
+    "https://www.gutenberg.org/cache/epub/4312/pg4312.txt",   #A Life's Morning by George Gissing
+    "https://www.gutenberg.org/cache/epub/4541/pg4541.txt",   #The Crown of Life by George Gissing
+    "https://www.gutenberg.org/cache/epub/4303/pg4303.txt",   #Denzil Quarrier by George Gissing
+    "https://www.gutenberg.org/cache/epub/4309/pg4309.txt",   #Demos by George Gissing
+    "https://www.gutenberg.org/cache/epub/4308/pg4308.txt",   #The Town Traveller by George Gissing
+    "https://www.gutenberg.org/cache/epub/4297/pg4297.txt",   #Eve's Ransom by George Gissing
+    "https://www.gutenberg.org/cache/epub/54431/pg54431.txt", #Isabel Clarendon, Vol. 1 (of 2) by George Gissing
+    "https://www.gutenberg.org/cache/epub/54432/pg54432.txt", #Isabel Clarendon, Vol. 2 (of 2) by George Gissing
+    "https://www.gutenberg.org/cache/epub/2667/pg2667.txt",   #The Vicar of Wakefield by Oliver Goldsmith
+    "https://www.gutenberg.org/cache/epub/39858/pg39858.txt", #Trilby by George Du Maurier
+    "https://www.gutenberg.org/cache/epub/27400/pg27400.txt", #The Martian: A Novel by George Du Maurier
+    "https://www.gutenberg.org/cache/epub/9817/pg9817.txt",   #Peter Ibbetson by George Du Maurier
+    "https://www.gutenberg.org/cache/epub/46153/pg46153.txt", #The Notting Hill Mystery by Charles Felix
+    "https://www.gutenberg.org/cache/epub/30970/pg30970.txt", #Miss Cayley's Adventures by Grant Allen
+    "https://www.gutenberg.org/cache/epub/48296/pg48296.txt", #Linnet: A Romance by Grant Allen
+    "https://www.gutenberg.org/cache/epub/6060/pg6060.txt",   #Philistia by Grant Allen
+    "https://www.gutenberg.org/cache/epub/4396/pg4396.txt",   #The Woman Who Did by Grant Allen
+    "https://www.gutenberg.org/cache/epub/4715/pg4715.txt",   #An African Millionaire: Episodes in the Life of the Illustrious Colonel Clay
+    "https://www.gutenberg.org/cache/epub/13876/pg13876.txt", #The Great Taboo by Grant Allen
+    "https://www.gutenberg.org/cache/epub/6010/pg6010.txt",   #What's Bred in the Bone by Grant Allen
+    "https://www.gutenberg.org/cache/epub/5832/pg5832.txt",   #Recalled to Life by Grant Allen
+    "https://www.gutenberg.org/cache/epub/5869/pg5869.txt",   #Michael's Crag by Grant Allen
+    "https://www.gutenberg.org/cache/epub/4340/pg4340.txt",   #The British Barbarians by Grant Allen
+    "https://www.gutenberg.org/cache/epub/34744/pg34744.txt", #The White Man's Foot by Grant Allen
+    "https://www.gutenberg.org/cache/epub/47431/pg47431.txt", #Babylon, Volume 1 by Grant Allen
+    "https://www.gutenberg.org/cache/epub/47432/pg47432.txt", #Babylon, Volume 2 by Grant Allen
+    "https://www.gutenberg.org/cache/epub/47433/pg47433.txt", #Babylon, Volume 3 by Grant Allen
+    "https://www.gutenberg.org/cache/epub/47426/pg47426.txt", #Blood Royal: A Novel by Grant Allen
+    "https://www.gutenberg.org/cache/epub/78662/pg78662.txt", #The type-writer girl by Grant Allen
+    "https://www.gutenberg.org/cache/epub/43688/pg43688.txt", #Wednesday the Tenth, A Tale of the South Pacific by Grant Allen
+    "https://www.gutenberg.org/cache/epub/15493/pg15493.txt", #The Lancashire Witches: A Romance of Pendle Forest by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/23564/pg23564.txt", #Rookwood by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/11082/pg11082.txt", #Old Saint Paul's: A Tale of the Plague and the Fire by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/49850/pg49850.txt", #The Tower of London: A Historical Romance, Illustrated by Ainsworth
+    "https://www.gutenberg.org/cache/epub/47348/pg47348.txt", #Boscobel; or, the royal oak: A tale of the year 1651 by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/37750/pg37750.txt", #Guy Fawkes; or, The Gunpowder Treason: An Historical Romance by Ainsworth
+    "https://www.gutenberg.org/cache/epub/2866/pg2866.txt",   #Windsor Castle by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/49681/pg49681.txt", #The Constable De Bourbon by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/16215/pg16215.txt", #Jack Sheppard: A Romance by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/49851/pg49851.txt", #Preston Fight; or, The Insurrection of 1715 by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/12396/pg12396.txt", #The Star-Chamber: An Historical Romance, Volume 1 by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/12397/pg12397.txt", #The Star-Chamber: An Historical Romance, Volume 2 by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/46398/pg46398.txt", #The Manchester Rebels of the Fatal '45 by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/49680/pg49680.txt", #Chetwynd Calverley by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/36481/pg36481.txt", #Auriol; or, The Elixir of Life by William Harrison Ainsworth
+    "https://www.gutenberg.org/cache/epub/54484/pg54484.txt", #Cardinal Pole; Or, The Days of Philip and Mary: An Historical Romance by Ainsworth
+    "https://www.gutenberg.org/cache/epub/1366/pg1366.txt",   #The Cloister and the Hearth by Charles Reade
+    "https://www.gutenberg.org/cache/epub/3067/pg3067.txt",   #Hard Cash by Charles Reade
+    "https://www.gutenberg.org/cache/epub/4606/pg4606.txt",   #It Is Never Too Late to Mend by Charles Reade
+    "https://www.gutenberg.org/cache/epub/2497/pg2497.txt",   #Put Yourself in His Place by Charles Reade
 ]
