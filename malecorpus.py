@@ -753,4 +753,50 @@ sources = [
     "https://www.gutenberg.org/cache/epub/20004/pg20004.txt", #Tancred; Or, The New Crusade by Earl of Beaconsfield Benjamin Disraeli
     "https://www.gutenberg.org/cache/epub/7926/pg7926.txt",   #Endymion by Earl of Beaconsfield Benjamin Disraeli
     "https://www.gutenberg.org/cache/epub/20008/pg20008.txt", #The Young Duke by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/11869/pg11869.txt", #Venetia by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/20002/pg20002.txt", #Alroy: The Prince of the Captivity by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/19771/pg19771.txt", #Henrietta Temple: A Love Story by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/20003/pg20003.txt", #The Infernal Marriage by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/7842/pg7842.txt",   #The Rise of Iskander by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/7816/pg7816.txt",   #The Voyage of Captain Popanilla by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/20009/pg20009.txt", #Ixion In Heaven by Earl of Beaconsfield Benjamin Disraeli
+    "https://www.gutenberg.org/cache/epub/95/pg95.txt",       #The prisoner of Zenda by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/1145/pg1145.txt",   #Rupert of Hentzau: From The Memoirs of Fritz Von Tarlenheim by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/428/pg428.txt",     #Frivolous Cupid by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/24034/pg24034.txt", #The King's Mirror by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/41438/pg41438.txt", #The Heart of Princess Osra by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/20328/pg20328.txt", #Simon Dale by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/40583/pg40583.txt", #The God in the Car: A Novel by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/14755/pg14755.txt", #Father Stafford by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/41822/pg41822.txt", #Phroso: A Romance by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/13909/pg13909.txt", #The Indiscretion of the Duchess by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/40570/pg40570.txt", #The Chronicles of Count Antonio by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/45749/pg45749.txt", #A Change of Air by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/11063/pg11063.txt", #A man of mark by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/28935/pg28935.txt", #Captain Dieppe by Anthony Hope
+    "https://www.gutenberg.org/cache/epub/16517/pg16517.txt", #Liza of Lambeth by W. Somerset Maugham
+    "https://www.gutenberg.org/cache/epub/39143/pg39143.txt", #The Making of a Saint by W. Somerset Maugham
+    "https://www.gutenberg.org/cache/epub/652/pg652.txt",     #Rasselas, Prince of Abyssinia by Samuel Johnson
+    "https://www.gutenberg.org/cache/epub/48938/pg48938.txt", #Ada, the Betrayed; Or, The Murder at the Old Smithy. A Romance of Passion by Rymer
+    "https://www.gutenberg.org/cache/epub/624/pg624.txt",     #Looking Backward, 2000 to 1887 by Edward Bellamy
+    "https://www.gutenberg.org/cache/epub/7303/pg7303.txt",   #Equality by Edward Bellamy
+    "https://www.gutenberg.org/cache/epub/6903/pg6903.txt",   #Miss Ludington's Sister by Edward Bellamy
+    "https://www.gutenberg.org/cache/epub/7052/pg7052.txt",   #Dr. Heidenhoff's Process by Edward Bellamy
+    "https://www.gutenberg.org/cache/epub/35517/pg35517.txt", #The Three Impostors; or, The Transmutations by Arthur Machen
+    "https://www.gutenberg.org/cache/epub/165/pg165.txt",     #McTeague: A Story of San Francisco by Frank Norris
+    "https://www.gutenberg.org/cache/epub/321/pg321.txt",     #Moran of the Lady Letty by Frank Norris
+    "https://www.gutenberg.org/cache/epub/401/pg401.txt",     #Blix by Frank Norris
+    "https://www.gutenberg.org/cache/epub/1480/pg1480.txt",   #Tom Brown's School Days by Thomas Hughes
+    "https://www.gutenberg.org/cache/epub/8374/pg8374.txt",   #Alton Locke, Tailor and Poet: An Autobiography by Charles Kingsley
+    "https://www.gutenberg.org/cache/epub/26851/pg26851.txt", #Tom Brown at Oxford by Thomas Hughes
+    "https://www.gutenberg.org/cache/epub/33777/pg33777.txt", #Tom Brown at Rugby by Thomas Hughes
+    "https://www.gutenberg.org/cache/epub/53241/pg53241.txt", #The Scouring of the White Horse; Or, The Long Vacation Ramble of a London Clerk
+    "https://www.gutenberg.org/cache/epub/1018/pg1018.txt",   #The Water-Babies by Charles Kingsley
+    "https://www.gutenberg.org/cache/epub/1860/pg1860.txt",   #Westward Ho! Or, The Voyages and Adventures of Sir Amyas Leigh, Knight, of…
+    "https://www.gutenberg.org/cache/epub/7815/pg7815.txt",   #Hereward, the Last of the English by Charles Kingsley
+    "https://www.gutenberg.org/cache/epub/6308/pg6308.txt",   #Hypatia — or New Foes with an Old Face by Charles Kingsley
+    "https://www.gutenberg.org/cache/epub/60479/pg60479.txt", #1900; or, The last President by Ingersoll Lockwood
+    "https://www.gutenberg.org/cache/epub/57426/pg57426txt",  #Baron Trump's Marvellous Underground Journey by Ingersoll Lockwood
+    "https://www.gutenberg.org/cache/epub/58566/pg58566.txt", #Travels and Adventures of Little Baron Trump and His Wonderful Dog Bulger
+    "https://www.gutenberg.org/cache/epub/427/pg427.txt",     #The Great War Syndicate by Frank R. Stockton
 ]
