@@ -1113,4 +1113,9 @@ sources = [
     "https://www.gutenberg.org/cache/epub/16129/pg16129.txt", #In Luck at Last by Walter Besant
     "https://www.gutenberg.org/cache/epub/76367/pg76367.txt", #The Master Craftsman by Walter Besant
     "https://www.gutenberg.org/cache/epub/69717/pg69717.txt", #That Eurasian by Aleph Bey
+    "https://www.gutenberg.org/cache/epub/68915/pg68915.txt", #Modern literature: a novel, Volume 1 (of 3) by Robert Bisset
+    "https://www.gutenberg.org/cache/epub/68916/pg68916.txt", #Modern literature: a novel, Volume 2 (of 3) by Robert Bisset
+    "https://www.gutenberg.org/cache/epub/68917/pg68917.txt", #Modern literature: a novel, Volume 3 (of 3) by Robert Bisset
+    "https://www.gutenberg.org/cache/epub/15587/pg15587.txt", #Macleod of Dare by William Black
+    "https://www.gutenberg.org/cache/epub/17308/pg17308.txt", #Sunrise by William Black
 ]
