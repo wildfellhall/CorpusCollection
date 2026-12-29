@@ -799,4 +799,53 @@ sources = [
     "https://www.gutenberg.org/cache/epub/57426/pg57426txt",  #Baron Trump's Marvellous Underground Journey by Ingersoll Lockwood
     "https://www.gutenberg.org/cache/epub/58566/pg58566.txt", #Travels and Adventures of Little Baron Trump and His Wonderful Dog Bulger
     "https://www.gutenberg.org/cache/epub/427/pg427.txt",     #The Great War Syndicate by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/2011/pg2011.txt",   #Rudder Grange by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/11106/pg11106.txt", #The Girl at Cobhurst by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/6127/pg6127.txt",   #The Great Stone of Sardis by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/20651/pg20651.txt", #A Jolly Fellowship by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/30848/pg30848.txt", #Mrs. Cliff's Yacht by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/10368/pg10368.txt", #The Vizier of the Two-Horned Alexander by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/10973/pg10973.txt", #The Late Mrs. Null by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/18822/pg18822.txt", #The House of Martha by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/28662/pg28662.txt", #The Squirrel Inn by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/18654/pg18654.txt", #What Might Have Been Expected by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/26895/pg26895.txt", #The Associate Hermits by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/35480/pg35480.txt", #The Dusantes by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/55532/pg55532.txt", #The Story of Viteau by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/71952/pg71952.txt", #The young master of Hyson Hall by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/69838/pg69838.txt", #Captain Chap; or, The Rolling Stones by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/23175/pg23175.txt", #My Terminal Moraine by Frank R. Stockton
+    "https://www.gutenberg.org/cache/epub/38075/pg38075.txt", #An Ambitious Woman: A Novel by Edgar Fawcett
+    "https://www.gutenberg.org/cache/epub/37185/pg37185.txt", #The Adventures of a Widow: A Novel by Edgar Fawcett
+    "https://www.gutenberg.org/cache/epub/52702/pg52702.txt", #Mrs Peixada by Henry Harland
+    "https://www.gutenberg.org/cache/epub/54854/pg54854.txt", #The Yoke of the Thorah by Henry Harland
+    "https://www.gutenberg.org/cache/epub/52704/pg52704.txt", #As It Was Written: A Jewish Musician's Story by Henry Harland
+    "https://www.gutenberg.org/cache/epub/50698/pg50698.txt", #My Uncle Florimond by Henry Harland
+    "https://www.gutenberg.org/cache/epub/51986/pg51986.txt", #Two Women or One? From the Mss. of Dr. Leonard Benary by Henry Harland
+    "https://www.gutenberg.org/cache/epub/55021/pg55021.txt", #Through Swamp and Glade: A Tale of the Seminole War by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/4393/pg4393.txt",   #Wakulla: a story of adventure in Florida by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/26993/pg26993.txt", #The Copper Princess: A Story of Lake Superior Mines by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/47810/pg47810.txt", #The White Conquerors: A Tale of Toltec and Aztec by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/33343/pg33343.txt", #Campmates: A Story of the Plains by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/22497/pg22497.txt", #Cab and Caboose: The Story of a Railroad Boy by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/19223/pg19223.txt", #At War with Pontiac; Or, The Totem of the Bear: A Tale of Redcoat and Redskin
+    "https://www.gutenberg.org/cache/epub/35652/pg35652.txt", #Rick Dale, A Story of the Northwest Coast by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/21863/pg21863.txt", #Derrick Sterling: A Story of the Mines by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/19303/pg19303.txt", #Raftmates: A Story of the Great River by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/15746/pg15746.txt", #The Flamingo Feather by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/61770/pg61770.txt", #Dorymates: A Tale of the Fishing Banks by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/62301/pg62301.txt", #Canoemates: A Story of the Florida Reef and Everglades by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/49492/pg49492.txt", #Under Orders: The story of a young reporter by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/16231/pg16231.txt", #"Forward, March": A Tale of the Spanish-American War by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/61969/pg61969.txt", #Prince Dusty: A Story of the Oil Regions by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/58577/pg58577.txt", #The Fur-Seal's Tooth: A Story of Alaskan Adventure by Kirk Munroe
+    "https://www.gutenberg.org/cache/epub/1709/pg1709.txt",   #New Grub Street by George Gissing
+    "https://www.gutenberg.org/cache/epub/4313/pg4313.txt",   #The Odd Women by George Gissing
+    "https://www.gutenberg.org/cache/epub/4526/pg4526.txt",   #Born in Exile by George Gissing
+    "https://www.gutenberg.org/cache/epub/4301/pg4301.txt",   #The Nether World by George Gissing
+    "https://www.gutenberg.org/cache/epub/4311/pg4311.txt",   #The Emancipated by George Gissing
+    "https://www.gutenberg.org/cache/epub/4305/pg4305.txt",   #The Unclassed by George Gissing
+    "https://www.gutenberg.org/cache/epub/4299/pg4299.txt",   #The Whirlpool by George Gissing
+    "https://www.gutenberg.org/cache/epub/4307/pg4307.txt",   #In the Year of Jubilee by George Gissing
+    "https://www.gutenberg.org/cache/epub/4302/pg4302.txt",   #Thyrza by George Gissing
 ]
