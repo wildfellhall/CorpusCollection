@@ -998,4 +998,22 @@ sources = [
     "https://www.gutenberg.org/cache/epub/792/pg792.txt",     #Wieland; Or, The Transformation: An American Tale by Charles Brockden Brown
     "https://www.gutenberg.org/cache/epub/8223/pg8223.txt",   #Edgar Huntly; or, Memoirs of a Sleep-Walker by Charles Brockden Brown
     "https://www.gutenberg.org/cache/epub/18508/pg18508.txt", #Arthur Mervyn; Or, Memoirs of the Year 1793 by Charles Brockden Brown
+    "https://www.gutenberg.org/cache/epub/8404/pg8404.txt",   #Jane Talbot by Charles Brockden Brown
+    "https://www.gutenberg.org/cache/epub/36289/pg36289.txt", #Ormond; Or, The Secret Witness. Volume 1 (of 3) by Charles Brockden Brown
+    "https://www.gutenberg.org/cache/epub/36290/pg36290.txt", #Ormond; Or, The Secret Witness. Volume 2 (of 3) by Charles Brockden Brown
+    "https://www.gutenberg.org/cache/epub/36291/pg36291.txt", #Ormond; Or, The Secret Witness. Volume 3 (of 3) by Charles Brockden Brown
+    "https://www.gutenberg.org/cache/epub/3424/pg3424.txt",   #For the Term of His Natural Life by Marcus Andrew Hislop Clarke
+    "https://www.gutenberg.org/cache/epub/285/pg285.txt",     #The Lost Continent by C. J. Cutcliffe Hyne
+    "https://www.gutenberg.org/cache/epub/133/pg133.txt",     #The Damnation of Theron Ware by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/298/pg298.txt",     #The Market-Place by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/54987/pg54987.txt", #Seth's Brother's Wife: A Study of Life in the Greater New York by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/9787/pg9787.txt",   #In the Valley by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/54764/pg54764.txt", #In the Sixties by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/55339/pg55339.txt", #The Lawton Girl by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/54988/pg54988.txt", #Gloria Mundi by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/54900/pg54900.txt", #The Return of the O'Mahony: A Novel by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/54986/pg54986.txt", #March Hares by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/46124/pg46124.txt", #The Copperhead by Harold Frederic
+    "https://www.gutenberg.org/cache/epub/50496/pg50496.txt", #Mrs Albert Grundy—Observations in Philistia by Harold Frederic
+  
 ]
