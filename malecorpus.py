@@ -1289,4 +1289,23 @@ sources = [
     "https://www.gutenberg.org/cache/epub/22252/pg22252.txt", #Rollo on the Atlantic by Jacob Abbott
     "https://www.gutenberg.org/cache/epub/25548/pg25548.txt", #Rollo's Museum by Jacob Abbott
     "https://www.gutenberg.org/cache/epub/23989/pg23989.txt", #Caleb in the Country by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/22511/pg22511.txt", #Rollo on the Rhine by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/24488/pg24488.txt", #Rollo in Naples by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/11140/pg11140.txt", #Rollo at Play; Or, Safe Amusements by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/25206/pg25206.txt", #Rollo's Philosophy. [Air] by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/24993/pg24993.txt", #Rollo's Experiments by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/12260/pg12260.txt", #Jonas on a Farm in Winter by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/22956/pg22956.txt", #Rollo in Paris by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/14475/pg14475.txt", #Mary Erskine by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/67601/pg67601.txt", #Cousin Lucy at Study by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/50793/pg50793.txt", #Cousin Lucy's Conversations by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/62726/pg62726.txt", #Rollo's Philosophy [Fire] by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/67689/pg67689.txt", #Cousin Lucy at Play by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/28776/pg28776.txt", #Stuyvesant: A Franconia Story by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/17955/pg17955.txt", #The Trials of the Soldier's Wife: A Tale of the Second American Revolution
+    "https://www.gutenberg.org/cache/epub/4677/pg4677.txt",   #Our World; Or, the Slaveholder's Daughter by F. Colburn Adams
+    "https://www.gutenberg.org/cache/epub/20745/pg20745.txt", #An Outcast; Or, Virtue and Faith by F. Colburn Adams
+    "https://www.gutenberg.org/cache/epub/4680/pg4680.txt",   #Manuel Pereira; Or, The Sovereign Rule of South Carolina by F. Colburn Adams
+    "https://www.gutenberg.org/cache/epub/4958/pg4958.txt",   #Justice in the By-Ways, a Tale of Life by F. Colburn Adams
+    "https://www.gutenberg.org/cache/epub/18549/pg18549.txt", #The Von Toodleburgs; Or, The History of a Very Distinguished Family by Adams
 ]
