@@ -1118,4 +1118,9 @@ sources = [
     "https://www.gutenberg.org/cache/epub/68917/pg68917.txt", #Modern literature: a novel, Volume 3 (of 3) by Robert Bisset
     "https://www.gutenberg.org/cache/epub/15587/pg15587.txt", #Macleod of Dare by William Black
     "https://www.gutenberg.org/cache/epub/17308/pg17308.txt", #Sunrise by William Black
+    "https://www.gutenberg.org/cache/epub/49786/pg49786.txt", #A Princess of Thule by William Black
+    "https://www.gutenberg.org/cache/epub/16217/pg16217.txt", #Prince Fortunatus by William Black
+    "https://www.gutenberg.org/cache/epub/40111/pg40111.txt", #In Silk Attire: A Novel by William Black
+    "https://www.gutenberg.org/cache/epub/24094/pg24094.txt", #The Beautiful Wretch; The Pupil of Aurelius; and The Four Macnicols by Black
+    "https://www.gutenberg.org/cache/epub/43828/pg43828.txt", #White Wings: A Yachting Romance, Volume I by William Black
 ]
