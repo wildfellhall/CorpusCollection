@@ -1198,4 +1198,54 @@ sources = [
     "https://www.gutenberg.org/cache/epub/16001/pg16001.txt", #Willy Reilly by William Carleton
     "https://www.gutenberg.org/cache/epub/16009/pg16009.txt", #Valentine M'Clutchy, The Irish Agent by William Carleton
     "https://www.gutenberg.org/cache/epub/16003/pg16003.txt", #The Black Baronet; or, The Chronicles Of Ballytrain by William Carleton
+    "https://www.gutenberg.org/cache/epub/16018/pg16018.txt", #The Black Prophet: A Tale Of Irish Famine by William Carleton
+    "https://www.gutenberg.org/cache/epub/16011/pg16011.txt", #The Emigrants Of Ahadarra by William Carleton
+    "https://www.gutenberg.org/cache/epub/16004/pg16004.txt", #The Evil Eye; Or, The Black Spector by William Carleton
+    "https://www.gutenberg.org/cache/epub/16002/pg16002.txt", #Fardorougha, The Miser by William Carleton
+    "https://www.gutenberg.org/cache/epub/16014/pg16014.txt", #The Hedge School; The Midnight Mass; The Donagh by William Carleton
+    "https://www.gutenberg.org/cache/epub/16010/pg16010.txt", #The Tithe-Proctor by William Carleton
+    "https://www.gutenberg.org/cache/epub/16017/pg16017.txt", #The Poor Scholar by William Carleton
+    "https://www.gutenberg.org/cache/epub/16016/pg16016.txt", #Going to Maynooth by William Carleton
+    "https://www.gutenberg.org/cache/epub/16005/pg16005.txt", #Jane Sinclair; Or, The Fawn Of Springvale by William Carleton
+    "https://www.gutenberg.org/cache/epub/16007/pg16007.txt", #The Dead Boxer by William Carleton
+    "https://www.gutenberg.org/cache/epub/16006/pg16006.txt", #Lha Dhu; Or, The Dark Day by William Carleton
+    "https://www.gutenberg.org/cache/epub/16008/pg16008.txt", #Ellen Duncan; And The Proctor's Daughter by William Carleton
+    "https://www.gutenberg.org/cache/epub/26045/pg26045.txt", #The Light of Scarthey: A Romance by Egerton Castle
+    "https://www.gutenberg.org/cache/epub/65882/pg65882.txt", #The Battle of Dorking by George Tomkyns Chesney
+    "https://www.gutenberg.org/cache/epub/76400/pg76400.txt", #Evelyn Manwaring : A tale of Hampton Court Palace by Greville John Chester
+    "https://www.gutenberg.org/cache/epub/8883/pg8883.txt",   #A Love Story by William Harvey Christie
+    "https://www.gutenberg.org/cache/epub/41471/pg41471.txt", #Callias: A Tale of the Fall of Athens by Alfred John Church
+    "https://www.gutenberg.org/cache/epub/60182/pg60182.txt", #A Young Macedonian in the Army of Alexander the Great by Alfred John Church
+    "https://www.gutenberg.org/cache/epub/42197/pg42197.txt", #With the King at Oxford: A Tale of the Great Rebellion by Alfred John Church
+    "https://www.gutenberg.org/cache/epub/41464/pg41464.txt", #Lords of the World: A story of the fall of Carthage and Corinth by Church
+    "https://www.gutenberg.org/cache/epub/58039/pg58039.txt", #The Foundling; or, The Child of Providence by J. Church
+    "https://www.gutenberg.org/cache/epub/40330/pg40330.txt", #Inchbracken: The Story of a Fama Clamosa by Robert Cleland
+    "https://www.gutenberg.org/cache/epub/40331/pg40331.txt", #A Rich Man's Relatives (Vol. 1 of 3) by Robert Cleland
+    "https://www.gutenberg.org/cache/epub/40332/pg40332.txt", #A Rich Man's Relatives (Vol. 2 of 3) by Robert Cleland
+    "https://www.gutenberg.org/cache/epub/40333/pg40333.txt", #A Rich Man's Relatives (Vol. 3 of 3) by Robert Cleland
+    "https://www.gutenberg.org/cache/epub/40324/pg40324.txt", #True to a Type, Vol. 1 (of 2) by Robert Cleland
+    "https://www.gutenberg.org/cache/epub/40325/pg40325.txt", #True to a Type, Vol. 2 (of 2) by Robert Cleland
+    "https://www.gutenberg.org/cache/epub/13931/pg13931.txt", #Master of His Fate by J. Maclaren Cobban
+    "https://www.gutenberg.org/cache/epub/39326/pg39326.txt", #The History of Margaret Catchpole, a Suffolk Girl by Richard Cobbold
+    "https://www.gutenberg.org/cache/epub/39115/pg39115.txt", #Geoffery Gambado : or, A simple remedy for hypochondriacism and melancholy…
+    "https://www.gutenberg.org/cache/epub/76999/pg76999.txt", #Freston Tower : A tale of the times of Cardinal Wolsey by Richard Cobbold
+    "https://www.gutenberg.org/cache/epub/49860/pg49860.txt", #The Smuggler of King's Cove; or, The Old Chapel Mystery by Sylvanus Cobb
+    "https://www.gutenberg.org/cache/epub/35528/pg35528.txt", #The Secret of the Sands; Or, The "Water Lily" and her Crew by Harry Collingwood
+    "https://www.gutenberg.org/cache/epub/46128/pg46128.txt", #Perseverance Island; Or, The Robinson Crusoe of the Nineteenth Century by Frazar
+    "https://www.gutenberg.org/cache/epub/21072/pg21072.txt", #The Pirate Island: A Story of the South Pacific by Harry Collingwood
+    "https://www.gutenberg.org/cache/epub/21068/pg21068.txt", #Under the Meteor Flag: Log of a Midshipman during the French Revolutionary War
+    "https://www.gutenberg.org/cache/epub/27906/pg27906.txt", #The Voyage of the Aurora by Harry Collingwood
+    "https://www.gutenberg.org/cache/epub/21060/pg21060.txt", #The Congo Rovers: A Story of the Slave Squadron by Harry Collingwood
+    "https://www.gutenberg.org/cache/epub/21057/pg21057.txt", #The Log of the Flying Fish: A Story of Aerial and Submarine Peril and Adventure 
+    "https://www.gutenberg.org/cache/epub/21071/pg21071.txt", #The Rover's Secret: A Tale of the Pirate Cays and Lagoons of Cuba by Collingwood
+    "https://www.gutenberg.org/cache/epub/21063/pg21063.txt", #The Missing Merchantman by Harry Collingwood
+    "https://www.gutenberg.org/cache/epub/25817/pg25817.txt", #The Cruise of the "Esmeralda" by Harry Collingwood
+    "https://www.gutenberg.org/cache/epub/23498/pg23498.txt", #The Pirate Slaver: A Story of the West African Coast by Harry Collingwood
+    "https://www.gutenberg.org/cache/epub/21065/pg21065.txt", #The Log of a Privateersman by Harry Collingwood
+    "https://www.gutenberg.org/cache/epub/21069/pg21069.txt", #For Treasure Bound by Harry Collingwood
+    "https://www.gutenberg.org/cache/epub/21073/pg21073.txt", #A Pirate of the Caribbees by Harry Collingwood
+    "https://www.gutenberg.org/cache/epub/5875/pg5875.txt",   #The Rover Boys on the Ocean; Or, A chase for a fortune by Edward Stratemeyer
+    "https://www.gutenberg.org/cache/epub/35213/pg35213.txt", #Afloat in the Forest; Or, A Voyage among the Tree-Tops by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35587/pg35587.txt", #The Headless Horseman: A Strange Tale of Texas by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/23140/pg23140.txt", #The Death Shot: A Story Retold by Mayne Reid
 ]
