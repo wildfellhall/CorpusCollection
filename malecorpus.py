@@ -1248,4 +1248,57 @@ sources = [
     "https://www.gutenberg.org/cache/epub/35213/pg35213.txt", #Afloat in the Forest; Or, A Voyage among the Tree-Tops by Mayne Reid
     "https://www.gutenberg.org/cache/epub/35587/pg35587.txt", #The Headless Horseman: A Strange Tale of Texas by Mayne Reid
     "https://www.gutenberg.org/cache/epub/23140/pg23140.txt", #The Death Shot: A Story Retold by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35295/pg35295.txt", #The Maroon by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/25164/pg25164.txt", #The Flag of Distress: A Story of the South Sea by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/23268/pg23268.txt", #The Scalp Hunters by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/23144/pg23144.txt", #The War Trail: The Hunt of the Wild Horse by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/23193/pg23193.txt", #The White Chief: A Legend of Northern Mexico by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35702/pg35702.txt", #The White Gauntlet by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/27913/pg27913.txt", #The Quadroon: Adventures in the Far West by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35620/pg35620.txt", #Osceola the Seminole; or, The Red Fawn of the Flower Land by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/21240/pg21240.txt", #The Lone Ranche by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/28033/pg28033.txt", #The Wild Huntress: Love in the Wilderness by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35913/pg35913.txt", #The Child Wife by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35784/pg35784.txt", #Gwen Wynn: A Romance of the Wye by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35670/pg35670.txt", #No Quarter! by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/21238/pg21238.txt", #The Castaways by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/24814/pg24814.txt", #The Forest Exiles: The Perils of a Peruvian Family in the Wilds of the Amazon
+    "https://www.gutenberg.org/cache/epub/27996/pg27996.txt", #The Free Lances: A Romance of the Mexican Valley by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/21241/pg21241.txt", #The Rifle Rangers by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/27911/pg27911.txt", #The Giraffe Hunters by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/34668/pg34668.txt", #The Young Yagers: A Narrative of Hunting Adventures in Southern Africa by Reid
+    "https://www.gutenberg.org/cache/epub/27982/pg27982.txt", #The Ocean Waifs: A Story of Adventure on Land and Sea by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/23648/pg23648.txt", #Gaspar the Gaucho: A Story of the Gran Chaco by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35443/pg35443.txt", #Lost Lenore: The Adventures of a Rolling Stone by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/27993/pg27993.txt", #Bruin: The Grand Bear Hunt by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/21236/pg21236.txt", #The Boy Hunters by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/27981/pg27981.txt", #The Plant Hunters: Adventures Among the Himalaya Mountains by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/24268/pg24268.txt", #The desert home : or, The adventures of a lost family in the wilderness by Reid
+    "https://www.gutenberg.org/cache/epub/23129/pg23129.txt", #The Young Voyageurs: Boy Hunters in the North by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/25127/pg25127.txt", #The Tiger Hunter by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35912/pg35912.txt", #The Finger of Fate: A Romance by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/21237/pg21237.txt", #The Bush Boys: History and Adventures of a Cape Farmer and his Family by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/27980/pg27980.txt", #Wood Rangers: The Trappers of Sonora by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/31410/pg31410.txt", #The Boy Slaves by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/25666/pg25666.txt", #The Boy Tar by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/23853/pg23853.txt", #Ran Away to Sea by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35649/pg35649.txt", #The Lost Mountain: A Tale of Sonora by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/21239/pg21239.txt", #The Cliff Climbers by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35195/pg35195.txt", #The Fatal Cord, and The Falcon Rover by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/25203/pg25203.txt", #The Land of Fire: A Tale of Adventure by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/34667/pg34667.txt", #The Vee-Boers: A Tale of Adventure in Southern Africa by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35197/pg35197.txt", #The Bandolero; Or, A Marriage among the Mountains by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/36603/pg36603.txt", #The Yellow Chief by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/36604/pg36604.txt", #The White Squaw by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/69036/pg69036.txt", #The island pirate, a tale of the Mississippi by Mayne Reid
+    "https://www.gutenberg.org/cache/epub/35821/pg35821.txt", #Leo the Circus Boy; or, Life under the great white canvas by Edward Stratemeyer
+    "https://www.gutenberg.org/cache/epub/4995/pg4995.txt",   #True to Himself; Or, Roger Strong's Struggle for Place by Edward Stratemeyer
+    "https://www.gutenberg.org/cache/epub/25355/pg25355.txt", #Rollo in Geneva by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/25174/pg25174.txt", #Rollo in Scotland by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/22377/pg22377.txt", #Rollo in Switzerland by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/25274/pg25274.txt", #Rollo at Work by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/22972/pg22972.txt", #Rollo in Holland by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/22252/pg22252.txt", #Rollo on the Atlantic by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/25548/pg25548.txt", #Rollo's Museum by Jacob Abbott
+    "https://www.gutenberg.org/cache/epub/23989/pg23989.txt", #Caleb in the Country by Jacob Abbott
 ]
