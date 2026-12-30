@@ -1148,4 +1148,54 @@ sources = [
     "https://www.gutenberg.org/cache/epub/21640/pg21640.txt", #A Bid for Fortune; Or, Dr. Nikola's Vendetta by Guy Boothby
     "https://www.gutenberg.org/cache/epub/33610/pg33610.txt", #Pharos, The Egyptian: A Romance by Guy Boothby
     "https://www.gutenberg.org/cache/epub/37081/pg37081.txt", #In Strange Company: A Story of Chili and the Southern Seas by Guy Boothby
+    "https://www.gutenberg.org/cache/epub/33004/pg33004.txt", #The Red Rat's Daughter by Guy Boothby
+    "https://www.gutenberg.org/cache/epub/37948/pg37948.txt", #The Beautiful White Devil by Guy Boothby
+    "https://www.gutenberg.org/cache/epub/39731/pg39731.txt", #The Marriage of Esther by Guy Boothby
+    "https://www.gutenberg.org/cache/epub/41269/pg41269.txt", #Sheilah McLeod: A Heroine of the Back Blocks by Guy Boothby
+    "https://www.gutenberg.org/cache/epub/452/pg452.txt",     #Lavengro: The Scholar, the Gypsy, the Priest by George Borrow
+    "https://www.gutenberg.org/cache/epub/422/pg422.txt",     #The Romany Rye by George Borrow
+    "https://www.gutenberg.org/cache/epub/32925/pg32925.txt", #The King's Assegai: A Matabili Story by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/32896/pg32896.txt", #'Tween Snow and Fire: A Tale of the Last Kafir War by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/36592/pg36592.txt", #The Fire Trumpet: A Romance of the Cape Frontier by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/32919/pg32919.txt", #Renshaw Fanning's Quest: A Tale of the High Veldt by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/36593/pg36593.txt", #Fordham's Feud by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/27476/pg27476.txt", #The Sign of the Spider by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/36599/pg36599.txt", #Golden Face: A Tale of the Wild West by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/32922/pg32922.txt", #A Veldt Official: A Novel of Circumstance by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/36606/pg36606.txt", #The Ruby Sword: A Romance of Baluchistan by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/32893/pg32893.txt", #The White Shield by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/32569/pg32569.txt", #The Luck of Gerard Ridgeley by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/32927/pg32927.txt", #The Induna's Wife by Bertram Mitford
+    "https://www.gutenberg.org/cache/epub/44900/pg44900.txt", #The Life of Sir John Falstaff by Robert B. Brough
+    "https://www.gutenberg.org/cache/epub/55338/pg55338.txt", #The Martyrdom of Madeline by Robert Williams Buchanan
+    "https://www.gutenberg.org/cache/epub/52459/pg52459.txt", #Saint Abe and His Seven Wives by Robert Williams Buchanan
+    "https://www.gutenberg.org/cache/epub/55337/pg55337.txt", #Lady Kilpatrick by Robert Williams Buchanan
+    "https://www.gutenberg.org/cache/epub/55325/pg55325.txt", #Matt: A Story of A Caravan by Robert Williams Buchanan
+    "https://www.gutenberg.org/cache/epub/54855/pg54855.txt", #The New Abelard: A Romance, Volume 1 (of 3) by Robert Williams Buchanan
+    "https://www.gutenberg.org/cache/epub/54856/pg54856.txt", #The New Abelard: A Romance, Volume 2 (of 3) by Robert Williams Buchanan
+    "https://www.gutenberg.org/cache/epub/54857/pg54857.txt", #The New Abelard: A Romance, Volume 3 (of 3) by Robert Williams Buchanan
+    "https://www.gutenberg.org/cache/epub/48471/pg48471.txt", #Foxglove Manor: A Novel, Volume 1 (of 3) by Robert Williams Buchanan
+    "https://www.gutenberg.org/cache/epub/48472/pg48472.txt", #Foxglove Manor: A Novel, Volume 2 (of 3) by Robert Williams Buchanan
+    "https://www.gutenberg.org/cache/epub/48473/pg48473.txt", #Foxglove Manor: A Novel, Volume 3 (of 3) by Robert Williams Buchanan
+    "https://www.gutenberg.org/cache/epub/1356/pg1356.txt",   #The Cruise of the "Cachalot" Round the World After Sperm Whales by Bullen
+    "https://www.gutenberg.org/cache/epub/26281/pg26281.txt", #Happy-Thought Hall by F. C. Burnand
+    "https://www.gutenberg.org/cache/epub/35140/pg35140.txt", #The Blind Mother, and The Last Confession by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/25570/pg25570.txt", #The Manxman : a novel by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/26088/pg26088.txt", #A Son of Hagar: A Romance of Our Time by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/14262/pg14262.txt", #The Shadow of a Crime: A Cumbrian Romance by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/35781/pg35781.txt", #The Deemster by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/33999/pg33999.txt", #The Bondman: A New Saga by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/8407/pg8407.txt",   #The Christian: A Story by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/1303/pg1303.txt",   #The Scapegoat by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/35786/pg35786.txt", #She's All the World to Me by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/25572/pg25572.txt", #Capt'n Davy's Honeymoon by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/35140/pg35140.txt", #The Blind Mother, and The Last Confession by Sir Hall Caine
+    "https://www.gutenberg.org/cache/epub/57624/pg57624.txt", #In savage Africa : or, The adventures of Frank Baldwin from the Gold Coast to…
+    "https://www.gutenberg.org/cache/epub/68688/pg68688.txt", #The mill of silence by Bernard Capes
+    "https://www.gutenberg.org/cache/epub/66415/pg66415.txt", #The Lake of Wine by Bernard Capes
+    "https://www.gutenberg.org/cache/epub/69579/pg69579.txt", #Adventures of the Comte de la Muette during the Reign of Terror by Bernard Capes
+    "https://www.gutenberg.org/cache/epub/66489/pg66489.txt", #Our Lady of Darkness by Bernard Capes
+    "https://www.gutenberg.org/cache/epub/16001/pg16001.txt", #Willy Reilly by William Carleton
+    "https://www.gutenberg.org/cache/epub/16009/pg16009.txt", #Valentine M'Clutchy, The Irish Agent by William Carleton
+    "https://www.gutenberg.org/cache/epub/16003/pg16003.txt", #The Black Baronet; or, The Chronicles Of Ballytrain by William Carleton
 ]
