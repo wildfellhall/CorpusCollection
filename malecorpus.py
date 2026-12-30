@@ -1123,4 +1123,29 @@ sources = [
     "https://www.gutenberg.org/cache/epub/40111/pg40111.txt", #In Silk Attire: A Novel by William Black
     "https://www.gutenberg.org/cache/epub/24094/pg24094.txt", #The Beautiful Wretch; The Pupil of Aurelius; and The Four Macnicols by Black
     "https://www.gutenberg.org/cache/epub/43828/pg43828.txt", #White Wings: A Yachting Romance, Volume I by William Black
+    "https://www.gutenberg.org/cache/epub/43829/pg43829.txt", #White Wings: A Yachting Romance, Volume II by William Black
+    "https://www.gutenberg.org/cache/epub/43830/pg43830.txt", #White Wings: A Yachting Romance, Volume III by William Black
+    "https://www.gutenberg.org/cache/epub/42729/pg42729.txt", #Stand Fast, Craig-Royston! (Volume I) by William Black
+    "https://www.gutenberg.org/cache/epub/42730/pg42730.txt", #Stand Fast, Craig-Royston! (Volume II) by William Black
+    "https://www.gutenberg.org/cache/epub/42731/pg42731.txt", #Stand Fast, Craig-Royston! (Volume III) by William Black
+    "https://www.gutenberg.org/cache/epub/43444/pg43444.txt", #White Heather: A Novel (Volume 1 of 3) by William Black
+    "https://www.gutenberg.org/cache/epub/43445/pg43445.txt", #White Heather: A Novel (Volume 2 of 3) by William Black
+    "https://www.gutenberg.org/cache/epub/43446/pg43446.txt", #White Heather: A Novel (Volume 3 of 3) by William Black
+    "https://www.gutenberg.org/cache/epub/43052/pg43052.txt", #Donald Ross of Heimra (Volume 1 of 3) by William Black
+    "https://www.gutenberg.org/cache/epub/43053/pg43053.txt", #Donald Ross of Heimra (Volume 2 of 3) by William Black
+    "https://www.gutenberg.org/cache/epub/43054/pg43054.txt", #Donald Ross of Heimra (Volume 3 of 3) by William Black
+    "https://www.gutenberg.org/cache/epub/77747/pg77747.txt", #A daughter of Heth by William Black
+    "https://www.gutenberg.org/cache/epub/41168/pg41168.txt", #The Siege of Norwich Castle: A story of the last struggle against the Conqueror
+    "https://www.gutenberg.org/cache/epub/52733/pg52733.txt", #Denounced: A Romance by John Bloundelle-Burton
+    "https://www.gutenberg.org/cache/epub/52734/pg52734.txt", #The Scourge of God: A Romance of Religious Persecution by John Bloundelle-Burton
+    "https://www.gutenberg.org/cache/epub/52586/pg52586.txt", #Clash of Arms: A Romance by John Bloundelle-Burton
+    "https://www.gutenberg.org/cache/epub/52956/pg52956.txt", #A Bitter Heritage: A Modern Story of Love and Adventure by John Bloundelle-Burton
+    "https://www.gutenberg.org/cache/epub/52102/pg52102.txt", #Across the Salt Seas: A Romance of the War of Succession by John Bloundelle-Burton
+    "https://www.gutenberg.org/cache/epub/33643/pg33643.txt", #In the Day of Adversity by John Bloundelle-Burton
+    "https://www.gutenberg.org/cache/epub/52210/pg52210.txt", #The Hispaniola Plate (1683-1893) by John Bloundelle-Burton
+    "https://www.gutenberg.org/cache/epub/52781/pg52781.txt", #Fortune's My Foe: A Romance by John Bloundelle-Burton
+    "https://www.gutenberg.org/cache/epub/52209/pg52209.txt", #The Silent Shore: A Romance by John Bloundelle-Burton
+    "https://www.gutenberg.org/cache/epub/21640/pg21640.txt", #A Bid for Fortune; Or, Dr. Nikola's Vendetta by Guy Boothby
+    "https://www.gutenberg.org/cache/epub/33610/pg33610.txt", #Pharos, The Egyptian: A Romance by Guy Boothby
+    "https://www.gutenberg.org/cache/epub/37081/pg37081.txt", #In Strange Company: A Story of Chili and the Southern Seas by Guy Boothby
 ]
