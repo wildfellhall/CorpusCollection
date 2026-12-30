@@ -47,6 +47,7 @@ sources = [
     "https://www.gutenberg.org/cache/epub/7183/pg7183.txt",   #Doctor Grimshawe's Secret — a Romance by Nathaniel Hawthorne
     "https://www.gutenberg.org/cache/epub/7372/pg7372.txt",   #Septimius Felton, or, the Elixir of Life by Nathaniel Hawthorne
     "https://www.gutenberg.org/cache/epub/7085/pg7085.txt",   #Fanshawe by Nathaniel Hawthorne
+    "https://www.gutenberg.org/cache/epub/2181/pg2181.txt",   #The Marble Faun; Or, The Romance of Monte Beni - Volume 1 by Nathaniel Hawthorne
     "https://www.gutenberg.org/cache/epub/2182/pg2182.txt",   #The Marble Faun; Or, The Romance of Monte Beni - Volume 2 by Nathaniel Hawthorne
     "https://www.gutenberg.org/cache/epub/345/pg345.txt",     #Dracula by Bram Stoker
     "https://www.gutenberg.org/cache/epub/68966/pg68966.txt", #The Snake's Pass by Bram Stoker
@@ -68,7 +69,6 @@ sources = [
     "https://www.gutenberg.org/cache/epub/848/pg848.txt",     #The Black Arrow: A Tale of the Two Roses by Robert Louis Stevenson
     "https://www.gutenberg.org/cache/epub/864/pg864.txt",     #The Master of Ballantrae: A Winter's Tale by Robert Louis Stevenson
     "https://www.gutenberg.org/cache/epub/322/pg322.txt",     #St. Ives: Being the Adventures of a French Prisoner in England by Stevenson
-    "https://www.gutenberg.org/cache/epub/14133/pg14133.txt", #David Balfour by Robert Louis Stevenson
     "https://www.gutenberg.org/cache/epub/372/pg372.txt",     #Prince Otto, a Romance by Robert Louis Stevenson
     "https://www.gutenberg.org/cache/epub/6593/pg6593.txt",   #History of Tom Jones, a Foundling by Henry Fielding
     "https://www.gutenberg.org/cache/epub/9611/pg9611.txt",   #Joseph Andrews, Vol. 1 by Henry Fielding
@@ -117,10 +117,9 @@ sources = [
     "https://www.gutenberg.org/cache/epub/7529/pg7529.txt",   #The Reverberator by Henry James
     "https://www.gutenberg.org/cache/epub/64599/pg64599.txt", #The Princess Casamassima: A Novel by Henry James
     "https://www.gutenberg.org/cache/epub/2720/pg2720.txt",   #The Pension Beaurepas by Henry James
-    "https://www.gutenberg.org/cache/epub/2720/pg2720.txt",   #Nona Vincent by Henry James
+    "https://www.gutenberg.org/cache/epub/2717/pg2717.txt",   #Nona Vincent by Henry James
     "https://www.gutenberg.org/cache/epub/2299/pg2299.txt",   #Pandora by Henry James
     "https://www.gutenberg.org/cache/epub/2869/pg2869.txt",   #The Point of View by Henry James
-    "https://www.gutenberg.org/cache/epub/21771/pg21771.txt", #Georgina's Reasons by Henry James
     "https://www.gutenberg.org/cache/epub/72355/pg72355.txt", #Watch and ward by Henry James
     "https://www.gutenberg.org/cache/epub/2716/pg2716.txt",   #Sir Dominick Ferrand by Henry James
     "https://www.gutenberg.org/cache/epub/2719/pg2719.txt",   #Greville Fane by Henry James
@@ -168,7 +167,6 @@ sources = [
     "https://www.gutenberg.org/cache/epub/5950/pg5950.txt",   #The Fortunes of Nigel by Walter Scott
     "https://www.gutenberg.org/cache/epub/5999/pg5999.txt",   #Guy Mannering; or, The Astrologer — Complete by Walter Scott
     "https://www.gutenberg.org/cache/epub/7987/pg7987.txt",   #The Fair Maid of Perth; Or, St. Valentine's Day by Walter Scott
-    "https://www.gutenberg.org/cache/epub/2034/pg2034.txt",   #Waverley; or, 'Tis sixty years since by Walter Scott
     "https://www.gutenberg.org/cache/epub/5959/pg5959.txt",   #Peveril of the Peak by Walter Scott
     "https://www.gutenberg.org/cache/epub/6407/pg6407.txt",   #The Abbot by Walter Scott
     "https://www.gutenberg.org/cache/epub/20749/pg20749.txt", #St. Ronan's Well by Walter Scott
@@ -192,7 +190,6 @@ sources = [
     "https://www.gutenberg.org/cache/epub/2662/pg2662.txt",   #Under the Greenwood Tree; Or, The Mellstock Quire by Thomas Hardy
     "https://www.gutenberg.org/cache/epub/3044/pg3044.txt",   #Desperate Remedies by Thomas Hardy
     "https://www.gutenberg.org/cache/epub/3146/pg3146.txt",   #Two on a Tower by Thomas Hardy
-    "https://www.gutenberg.org/cache/epub/17500/pg17500.txt", #The Return of the Native by Thomas Hardy
     "https://www.gutenberg.org/cache/epub/2864/pg2864.txt",   #The Trumpet-Major by Thomas Hardy
     "https://www.gutenberg.org/cache/epub/3326/pg3326.txt",   #The Well-Beloved: A Sketch of a Temperament by Thomas Hardy
     "https://www.gutenberg.org/cache/epub/3258/pg3258.txt",   #A Laodicean : A Story of To-day by Thomas Hardy
@@ -449,9 +446,9 @@ sources = [
     "https://www.gutenberg.org/cache/epub/169/pg169.txt",     #The Well at the World's End: A Tale by William Morris
     "https://www.gutenberg.org/cache/epub/2885/pg2885.txt",   #The House of the Wolfings by William Morris
     "https://www.gutenberg.org/cache/epub/3261/pg3261.txt",   #News from Nowhere; Or, An Epoch of Rest by William Morris
-    "https://www.gutenberg.org/cache/epub/2885/pg2885.txt",   #The Water of the Wondrous Isles by William Morris
-    "https://www.gutenberg.org/cache/epub/2885/pg2885.txt",   #The Roots of the Mountains by William Morris
-    "https://www.gutenberg.org/cache/epub/2885/pg2885.txt",   #The Wood Beyond the World by William Morris
+    "https://www.gutenberg.org/cache/epub/8778/pg8778.txt",   #The Water of the Wondrous Isles by William Morris
+    "https://www.gutenberg.org/cache/epub/6050/pg6050.txt",   #The Roots of the Mountains by William Morris
+    "https://www.gutenberg.org/cache/epub/3055/pg3055.txt",   #The Wood Beyond the World by William Morris
     "https://www.gutenberg.org/cache/epub/234/pg234.txt",     #Child Christopher and Goldilind the Fair by William Morris
     "https://www.gutenberg.org/cache/epub/357/pg357.txt",     #A Dream of John Ball; and, A King's Lesson by William Morris
     "https://www.gutenberg.org/cache/epub/25547/pg25547.txt", #The Sundering Flood by William Morris
@@ -459,16 +456,14 @@ sources = [
     "https://www.gutenberg.org/cache/epub/15948/pg15948.txt", #The Hollow Land by William Morris
     "https://www.gutenberg.org/cache/epub/646/pg646.txt",     #The Coral Island: A Tale of the Pacific Ocean by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/23493/pg23493.txt", #Under the Waves: Diving in Deep Waters by R. M. Ballantyne
-    "https://www.gutenberg.org/cache/epub/6357/pg6357txt",    #Snowflakes and Sunbeams; Or, The Young Fur-traders: A Tale of the Far North
+    "https://www.gutenberg.org/cache/epub/6357/pg6357.txt",   #Snowflakes and Sunbeams; Or, The Young Fur-traders: A Tale of the Far North
     "https://www.gutenberg.org/cache/epub/15348/pg15348.txt", #Blown to Bits; or, The Lonely Man of Rakata by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21758/pg21758.txt", #Hudson Bay by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21747/pg21747.txt", #The Lonely Island: The Refuge of the Mutineers by R. M. Ballantyne
-    "https://www.gutenberg.org/cache/epub/21721/pg21721.txt", #The Coral Island by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21740/pg21740.txt", #The Iron Horse by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21694/pg21694.txt", #The Prairie Chief by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21733/pg21733.txt", #The Giant of the North: Pokings Round the Pole by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21748/pg21748.txt", #Black Ivory by R. M. Ballantyne
-    "https://www.gutenberg.org/cache/epub/21733/pg21733.txt", #The Giant of the North: Pokings Round the Pole by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/11602/pg11602.txt", #The World of Ice by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21716/pg21716.txt", #The Battery and the Boiler: Adventures in Laying of Submarine Electric Cables
     "https://www.gutenberg.org/cache/epub/21744/pg21744.txt", #The Lifeboat by R. M. Ballantyne
@@ -500,14 +495,12 @@ sources = [
     "https://www.gutenberg.org/cache/epub/21718/pg21718.txt", #The Big Otter by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21746/pg21746.txt", #The Lighthouse by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21709/pg21709.txt", #The Walrus Hunters: A Romance of the Realms of Ice by R. M. Ballantyne
-    "https://www.gutenberg.org/cache/epub/21712/pg21712.txt", #The Young Fur Traders by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21713/pg21713.txt", #The Young Trawler by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/23380/pg23380.txt", #Fighting the Flames by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21696/pg21696.txt", #Red Rooney: The Last of the Crew by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21729/pg21729.txt", #Dusty Diamonds Cut and Polished: A Tale of City Arab Life and Adventure
     "https://www.gutenberg.org/cache/epub/21725/pg21725.txt", #The Coxswain's Bride; also, Jack Frost and Sons; and, A Double Rescue by Ballantyne
     "https://www.gutenberg.org/cache/epub/21753/pg21753.txt", #The Norsemen in the West by R. M. Ballantyne
-    "https://www.gutenberg.org/cache/epub/23371/pg23371.txt", #Blown to Bits: The Lonely Man of Rakata, the Malay Archipelago by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/24617/pg24617.txt", #The Wild Man of the West: A Tale of the Rocky Mountains by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21813/pg21813.txt", #The Madman and the Pirate by R. M. Ballantyne
     "https://www.gutenberg.org/cache/epub/21738/pg21738.txt", #Hunted and Harried by R. M. Ballantyne
@@ -543,7 +536,6 @@ sources = [
     "https://www.gutenberg.org/cache/epub/21495/pg21495.txt", #To The West by George Manville Fenn
     "https://www.gutenberg.org/cache/epub/25429/pg25429.txt", #The Peril Finders by George Manville Fenn
     "https://www.gutenberg.org/cache/epub/23375/pg23375.txt", #Jack at Sea: All Work and No Play Made Him a Dull Boy by George Manville Fenn
-    "https://www.gutenberg.org/cache/epub/21495/pg21495.txt", #To The West by George Manville Fenn
     "https://www.gutenberg.org/cache/epub/34140/pg34140.txt", #A Double Knot by George Manville Fenn
     "https://www.gutenberg.org/cache/epub/44680/pg44680.txt", #Jungle and Stream; Or, The Adventures of Two Boys in Siam by George Manville Fenn
     "https://www.gutenberg.org/cache/epub/34141/pg34141.txt", #The Parson O' Dumford by George Manville Fenn
@@ -696,7 +688,6 @@ sources = [
     "https://www.gutenberg.org/cache/epub/20031/pg20031.txt", #A Final Reckoning: A Tale of Bush Life in Australia by G. A. Henty
     "https://www.gutenberg.org/cache/epub/39374/pg39374.txt", #The Curse of Carne's Hold: A Tale of Adventure by G. A. Henty
     "https://www.gutenberg.org/cache/epub/31128/pg31128.txt", #Facing Death; Or, The Hero of the Vaughan Pit: A Tale of the Coal Mines by Henty
-    "https://www.gutenberg.org/cache/epub/19154/pg19154.txt", #With Lee in Virginia: A Story of the American Civil War by G. A. Henty
     "https://www.gutenberg.org/cache/epub/33939/pg33939.txt", #Sturdy and Strong; Or, How George Andrews Made His Way by G. A. Henty
     "https://www.gutenberg.org/cache/epub/28190/pg28190.txt", #A Chapter of Adventures by G. A. Henty
     "https://www.gutenberg.org/cache/epub/24244/pg24244.txt", #A Girl of the Commune by G. A. Henty
@@ -722,7 +713,7 @@ sources = [
     "https://www.gutenberg.org/cache/epub/38657/pg38657.txt", #Love Among the Lions: A Matrimonial Experience by F. Anstey
     "https://www.gutenberg.org/cache/epub/46173/pg46173.txt", #Tourmalin's Time Cheques by F. Anstey
     "https://www.gutenberg.org/cache/epub/41589/pg41589.txt", #Lyre and Lancet: A Story in Scenes by F. Anstey
-    "https://www.gutenberg.org/cache/xepub/70686/pg70686.txt", #The Tallants of Barton, vol. 1 (of 3) : A tale of fortune and finance by Hatton
+    "https://www.gutenberg.org/cache/epub/70686/pg70686.txt", #The Tallants of Barton, vol. 1 (of 3) : A tale of fortune and finance by Hatton
     "https://www.gutenberg.org/cache/epub/70822/pg70822.txt", #The Tallants of Barton, vol. 2 (of 3) : A tale of fortune and finance by Hatton
     "https://www.gutenberg.org/cache/epub/70827/pg70827.txt", #The Tallants of Barton, vol. 3 (of 3) : A tale of fortune and finance by Hatton
     "https://www.gutenberg.org/cache/epub/42756/pg42756.txt", #An Isle of Surrey: A Novel by Richard Dowling
@@ -796,7 +787,7 @@ sources = [
     "https://www.gutenberg.org/cache/epub/7815/pg7815.txt",   #Hereward, the Last of the English by Charles Kingsley
     "https://www.gutenberg.org/cache/epub/6308/pg6308.txt",   #Hypatia — or New Foes with an Old Face by Charles Kingsley
     "https://www.gutenberg.org/cache/epub/60479/pg60479.txt", #1900; or, The last President by Ingersoll Lockwood
-    "https://www.gutenberg.org/cache/epub/57426/pg57426txt",  #Baron Trump's Marvellous Underground Journey by Ingersoll Lockwood
+    "https://www.gutenberg.org/cache/epub/57426/pg57426.txt", #Baron Trump's Marvellous Underground Journey by Ingersoll Lockwood
     "https://www.gutenberg.org/cache/epub/58566/pg58566.txt", #Travels and Adventures of Little Baron Trump and His Wonderful Dog Bulger
     "https://www.gutenberg.org/cache/epub/427/pg427.txt",     #The Great War Syndicate by Frank R. Stockton
     "https://www.gutenberg.org/cache/epub/2011/pg2011.txt",   #Rudder Grange by Frank R. Stockton
@@ -985,8 +976,6 @@ sources = [
     "https://www.gutenberg.org/cache/epub/8888/pg8888.txt",   #The Wept of Wish-Ton-Wish by James Fenimore Cooper
     "https://www.gutenberg.org/cache/epub/10365/pg10365.txt", #Precaution: A Novel by James Fenimore Cooper
     "https://www.gutenberg.org/cache/epub/10149/pg10149.txt", #Home as Found by James Fenimore Cooper
-    "https://www.gutenberg.org/cache/epub/1927/pg1927.txt",   #Elinor Wyllys; Or, The Young Folk of Longbridge: A Tale. Volume 1 by Cooper
-    "https://www.gutenberg.org/cache/epub/1928/pg1928.txt",   #Elinor Wyllys; Or, The Young Folk of Longbridge: A Tale. Volume 2 by Cooper
     "https://www.gutenberg.org/cache/epub/31210/pg31210.txt", #The Redskins; or, Indian and Injin, Volume 1. by James Fenimore Cooper
     "https://www.gutenberg.org/cache/epub/75036/pg75036.txt", #The ways of the hour by James Fenimore Cooper
     "https://www.gutenberg.org/cache/epub/5164/pg5164.txt",   #The Beetle: A Mystery by Richard Marsh
@@ -1189,7 +1178,6 @@ sources = [
     "https://www.gutenberg.org/cache/epub/1303/pg1303.txt",   #The Scapegoat by Sir Hall Caine
     "https://www.gutenberg.org/cache/epub/35786/pg35786.txt", #She's All the World to Me by Sir Hall Caine
     "https://www.gutenberg.org/cache/epub/25572/pg25572.txt", #Capt'n Davy's Honeymoon by Sir Hall Caine
-    "https://www.gutenberg.org/cache/epub/35140/pg35140.txt", #The Blind Mother, and The Last Confession by Sir Hall Caine
     "https://www.gutenberg.org/cache/epub/57624/pg57624.txt", #In savage Africa : or, The adventures of Frank Baldwin from the Gold Coast to…
     "https://www.gutenberg.org/cache/epub/68688/pg68688.txt", #The mill of silence by Bernard Capes
     "https://www.gutenberg.org/cache/epub/66415/pg66415.txt", #The Lake of Wine by Bernard Capes
