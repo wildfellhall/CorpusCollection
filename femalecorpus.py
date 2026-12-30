@@ -1312,6 +1312,13 @@ sources = [
     "https://www.gutenberg.org/cache/epub/70837/pg70837.txt", #Thrice wedded, but only once a wife by Mrs. Georgie Sheldon
     "https://www.gutenberg.org/cache/epub/43465/pg43465.txt", #The Kangaroo Hunters; Or, Adventures in the Bush by active 19th century Anne Bowman
     "https://www.gutenberg.org/cache/epub/4794/pg4794.txt",   #Dawn by Mrs. H. A. Adams
+    "https://www.gutenberg.org/cache/epub/43149/pg43149.txt", #Waynflete by Christabel R. Coleridge
+    "https://www.gutenberg.org/cache/epub/43148/pg43148.txt", #An English Squire by Christabel R. Coleridge
+    "https://www.gutenberg.org/cache/epub/43121/pg43121.txt", #Amethyst: The Story of a Beauty by Christabel R. Coleridge
+    "https://www.gutenberg.org/cache/epub/43117/pg43117.txt", #Maud Florence Nellie; or, Don't care! by Christabel R. Coleridge
+    "https://www.gutenberg.org/cache/epub/43150/pg43150.txt", #The Constant Prince by Christabel R. Coleridge
+    "https://www.gutenberg.org/cache/epub/43162/pg43162.txt", #Hugh Crichton's Romance by Christabel R. Coleridge
+    "https://www.gutenberg.org/cache/epub/43158/pg43158.txt", #Kingsworth; or, The Aim of a Life by Christabel R. Coleridge
 
     
 
